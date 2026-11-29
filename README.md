@@ -57,14 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SPX Technologies](http://www.spx.com)** | **[Human Resources Intern Job Details / our team](https://jobright.ai/jobs/info/6af0504e7bf8e8b9eaf82203?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 29 |
+| **[Magnera Corporation](https://magnera.com/)** | **[Benefits & Payroll Intern](https://jobright.ai/jobs/info/6af76b4b824228640064507e?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Public Health Intern/volunteer - Volunteer Recruiter](https://jobright.ai/jobs/info/6b0bb6e92baa9fb07ea4b9df?utm_campaign=1054&utm_source=git)** | United States | Remote | Nov 28 |
 | **[Athena](https://athenapsych.com)** | **[Onboarding Intern (Unpaid)](https://jobright.ai/jobs/info/6b05be612cb8a4d8561c6456?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[Human Resources Intern (12 Months)](https://jobright.ai/jobs/info/6b0b587c35efce80a22a308e?utm_campaign=1054&utm_source=git)** | Richmond Hill, ON, Canada | On Site | Nov 28 |
 | **[UPS](http://www.ups.com)** | **[MHR Intern - Labor Relations](https://jobright.ai/jobs/info/6ad293065290d4375c453cc9?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 28 |
 | **[Piper Sandler](https://pipersandler.com)** | **[Campus Recruiting – 2027 Public Finance Special District Group Summer Quantitative Associate](https://jobright.ai/jobs/info/6a985ec5def18223c854f125?utm_campaign=1054&utm_source=git)** | Denver, CO, United States | On Site | Nov 28 |
 | **[Skanska](http://skanska.com)** | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dfd13e51a1e18a240b53e?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Nov 28 |
-| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdaecfd29770753881f?utm_campaign=1054&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Nov 28 |
 | ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dec9ae51a1e18a240af90?utm_campaign=1054&utm_source=git)** | Queens, NY, United States | On Site | Nov 28 |
+| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdaecfd29770753881f?utm_campaign=1054&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Nov 28 |
 | **[Overlake Medical Center & Clinics](https://www.overlakehospital.org/)** | **[MHA Healthcare Operations Intern (Summer 2027)](https://jobright.ai/jobs/info/6aee58bacaf8e660b87dec82?utm_campaign=1054&utm_source=git)** | Bellevue, WA, United States | On Site | Nov 28 |
 | **[BNSF Railway](http://www.bnsf.com/)** | **[Human Resources Summer Intern (Fort Worth, TX) 2027](https://jobright.ai/jobs/info/6a9e837f49f4604c7894f33d?utm_campaign=1054&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Nov 28 |
 | **[King Law Offices](https://kinglawoffices.com)** | **[Case Manager Intern/Hickory NC](https://jobright.ai/jobs/info/6a3d79ce4d047136e0933c74?utm_campaign=1054&utm_source=git)** | Hickory, NC, United States | Hybrid | Nov 28 |
@@ -84,8 +86,8 @@ For a complete list, click the following sortable link below:
 | **[McKinsey & Company](http://www.mckinsey.com)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6ad26ab083ada13a9da05b0a?utm_campaign=1054&utm_source=git)** | Charlotte, North Carolina, United States | On Site | Nov 28 |
 | **[Tenet Healthcare](http://tenethealth.com)** | **[HR Data & Analytics Intern – Summer 2027 – Onsite in Dallas, TX](https://jobright.ai/jobs/info/6aecee3aa2661405dc2c7bff?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Nov 28 |
 | **[ATI Physical Therapy](https://news.atipt.com)** | **[Skill Bridge - ATI Corporate Based Internship](https://jobright.ai/jobs/info/6b0a86cf62c6023db3024518?utm_campaign=1054&utm_source=git)** | Downers Grove, IL, United States | Remote | Nov 27 |
-| **[CN](http://www.cn.ca)** | **[Intern-Stage HRIS - SIRH](https://jobright.ai/jobs/info/6b0b636235efce80a22a3169?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Nov 27 |
-| ↳ | **[Intern-Stage People Analytics - Analytique des personnes](https://jobright.ai/jobs/info/6b0b6350ab74e9fc7aef0239?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Nov 27 |
+| **[CN](http://www.cn.ca)** | **[Intern-Stage People Analytics - Analytique des personnes](https://jobright.ai/jobs/info/6b0b6350ab74e9fc7aef0239?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Nov 27 |
+| ↳ | **[Intern-Stage HRIS - SIRH](https://jobright.ai/jobs/info/6b0b636235efce80a22a3169?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Nov 27 |
 | **[PT Indorama Petrochemical](http://www.indoramaventures.com)** | **[People Capability and Engagement Intern 2027](https://jobright.ai/jobs/info/6b0a648e62c6023db302437f?utm_campaign=1054&utm_source=git)** | Hilton Head Island, SC, United States | On Site | Nov 27 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Compensation Intern – Undergrad Internship - Summer 2027](https://jobright.ai/jobs/info/6b0a0f10dd884ad2cc58f35e?utm_campaign=1054&utm_source=git)** | Mooresville, NC, United States | On Site | Nov 27 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage HR Center - Centre RH](https://jobright.ai/jobs/info/6b0a621862c6023db3024360?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Nov 27 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Lucid Motors](http://lucidmotors.com)** | **[HR & Internal Communications Intern](https://jobright.ai/jobs/info/6b084548aa59d5ea1da50fd2?utm_campaign=1054&utm_source=git)** | Amsterdam, New Hampshire, United States | Hybrid | Nov 26 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern - Mishawaka/South Bend](https://jobright.ai/jobs/info/6acebaffba99f15ef41269ef?utm_campaign=1054&utm_source=git)** | Mishawaka, IN, United States | On Site | Nov 26 |
 | **[Cemex US](http://www.cemex.com/)** | **[Internship Summer 2027 Human Resources Job Details / Cemex](https://jobright.ai/jobs/info/6af8cbcc5c0a9086f36137a3?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Nov 26 |
-| **[Mountaire Farms](http://www.mountaire.com)** | **[Human Resources - Information Systems Intern](https://jobright.ai/jobs/info/6a9626574c22023a079386b2?utm_campaign=1054&utm_source=git)** | Millsboro, DE, United States | On Site | Nov 26 |
-| **[IMA Financial Group, Inc.](http://www.imacorp.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6aebb9f4fbe13dfb53df6dd1?utm_campaign=1054&utm_source=git)** | Denver, CO, United States | Hybrid | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
