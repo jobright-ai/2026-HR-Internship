@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Parkland Corporation](https://www.parkland.ca/)** | **[HR Intern - January 2027 (4-Month Term)](https://jobright.ai/jobs/info/6ad29f7725289a0b3bf57f31?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 29 |
 | **[Olin](http://www.olin.com/)** | **[Winchester HR/Labor Relations Intern - 2027](https://jobright.ai/jobs/info/6a9af611d5ff1f3f1c39c804?utm_campaign=1054&utm_source=git)** | Independence, MO, United States | On Site | Nov 29 |
 | **[SPX Technologies](http://www.spx.com)** | **[Human Resources Intern Job Details / our team](https://jobright.ai/jobs/info/6af0504e7bf8e8b9eaf82203?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 29 |
 | **[Magnera Corporation](https://magnera.com/)** | **[Benefits & Payroll Intern](https://jobright.ai/jobs/info/6af76b4b824228640064507e?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
@@ -65,9 +66,9 @@ For a complete list, click the following sortable link below:
 | **[BMW Group](http://www.bmwgroup.com)** | **[Human Resources Intern (12 Months)](https://jobright.ai/jobs/info/6b0b587c35efce80a22a308e?utm_campaign=1054&utm_source=git)** | Richmond Hill, ON, Canada | On Site | Nov 28 |
 | **[UPS](http://www.ups.com)** | **[MHR Intern - Labor Relations](https://jobright.ai/jobs/info/6ad293065290d4375c453cc9?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 28 |
 | **[Piper Sandler](https://pipersandler.com)** | **[Campus Recruiting – 2027 Public Finance Special District Group Summer Quantitative Associate](https://jobright.ai/jobs/info/6a985ec5def18223c854f125?utm_campaign=1054&utm_source=git)** | Denver, CO, United States | On Site | Nov 28 |
-| **[Skanska](http://skanska.com)** | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdaecfd29770753881f?utm_campaign=1054&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Nov 28 |
-| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dfd13e51a1e18a240b53e?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Nov 28 |
+| **[Skanska](http://skanska.com)** | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dfd13e51a1e18a240b53e?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Nov 28 |
 | ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dec9ae51a1e18a240af90?utm_campaign=1054&utm_source=git)** | Queens, NY, United States | On Site | Nov 28 |
+| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdaecfd29770753881f?utm_campaign=1054&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Nov 28 |
 | **[Overlake Medical Center & Clinics](https://www.overlakehospital.org/)** | **[MHA Healthcare Operations Intern (Summer 2027)](https://jobright.ai/jobs/info/6aee58bacaf8e660b87dec82?utm_campaign=1054&utm_source=git)** | Bellevue, WA, United States | On Site | Nov 28 |
 | **[BNSF Railway](http://www.bnsf.com/)** | **[Human Resources Summer Intern (Fort Worth, TX) 2027](https://jobright.ai/jobs/info/6a9e837f49f4604c7894f33d?utm_campaign=1054&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Nov 28 |
 | **[King Law Offices](https://kinglawoffices.com)** | **[Case Manager Intern/Hickory NC](https://jobright.ai/jobs/info/6a3d79ce4d047136e0933c74?utm_campaign=1054&utm_source=git)** | Hickory, NC, United States | Hybrid | Nov 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Procter & Gamble](https://us.pg.com)** | **[Intern, Talent Analytics & Assessment Science](https://jobright.ai/jobs/info/6aeb50f3765815f7d745eeac?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Nov 26 |
 | **[Lockton](https://global.lockton.com)** | **[Summer 2027 Internship](https://jobright.ai/jobs/info/6ab39a2d835ccf4a2811803e?utm_campaign=1054&utm_source=git)** | Omaha, NE, United States | On Site | Nov 26 |
 | **[Minitab](http://www.minitab.com/en-us/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6aeb7149765815f7d7460613?utm_campaign=1054&utm_source=git)** | State College, PA, United States | On Site | Nov 26 |
-| **[Lucid Motors](http://lucidmotors.com)** | **[HR & Internal Communications Intern](https://jobright.ai/jobs/info/6b084548aa59d5ea1da50fd2?utm_campaign=1054&utm_source=git)** | Amsterdam, New Hampshire, United States | Hybrid | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
