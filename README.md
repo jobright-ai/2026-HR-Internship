@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[International Institute of New England](https://iine.org/)** | **[Resource Center Northeastern University Internship](https://jobright.ai/jobs/info/6b0e2d8c4029c9324c3de13b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Nov 30 |
 | **[Los Angeles Regional Food Bank](https://www.lafoodbank.org/)** | **[HR Intern](https://jobright.ai/jobs/info/6b0e260aec821a4c6c714fcc?utm_campaign=1054&utm_source=git)** | City of Industry, CA, United States | On Site | Nov 30 |
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - Delaware Region 2026 – 2027](https://jobright.ai/jobs/info/6b0de3bb4ecd54c2a7ecbf5a?utm_campaign=1054&utm_source=git)** | Wilmington, DE, United States | On Site | Nov 30 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Summer Intern: People & Culture (HR)](https://jobright.ai/jobs/info/6b0de2fb2899ca384738b44c?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Nov 30 |
@@ -82,7 +83,6 @@ For a complete list, click the following sortable link below:
 | **[The LPX Group](http://www.loupaving.com/)** | **[2027 Internship, Human Resources](https://jobright.ai/jobs/info/6b0de14d621caf01dbd9f707?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | On Site | Nov 30 |
 | **[Overbrook School for the Blind](http://www.obs.org/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0dd9a84ecd54c2a7ecb69f?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | On Site | Nov 30 |
 | **[Career Launch Tech Initiative](www.careerslaunch.org)** | **[Recruiting Intern (Unpaid)](https://jobright.ai/jobs/info/6b0dd28ff91499900ee59bac?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Remote | Nov 30 |
-| ↳ | **[Recruiting Internship](https://jobright.ai/jobs/info/6b0dd241f91499900ee59b89?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Remote | Nov 30 |
 | **[Keeley Construction Group](https://www.keeleyconstruction.com/)** | **[Spring 2027 Talent Acquisition Co-Op (Full-Time)](https://jobright.ai/jobs/info/6ae92ee0a2a252e21942d65c?utm_campaign=1054&utm_source=git)** | St. Louis, MO, United States | On Site | Nov 30 |
 | **[Find Me](http://fyndme.co)** | **[Human Resource Internship - Unpaid](https://jobright.ai/jobs/info/6b0dcfde4ecd54c2a7ecb045?utm_campaign=1054&utm_source=git)** | United States | Remote | Nov 30 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6b0daef5c5b0bc482623d7f9?utm_campaign=1054&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Nov 30 |
@@ -97,11 +97,11 @@ For a complete list, click the following sortable link below:
 | **[S&T Bank](https://www.stbank.com/)** | **[Intern- Human Resources Technology & Compensation](https://jobright.ai/jobs/info/6b0d936e621caf01dbd9c507?utm_campaign=1054&utm_source=git)** | United States | On Site | Nov 30 |
 | **[ATI Physical Therapy](https://news.atipt.com)** | **[Skill Bridge - ATI Corporate Based Internship](https://jobright.ai/jobs/info/69bd006bb10602456281cdef?utm_campaign=1054&utm_source=git)** | Downers Grove, IL, United States | Remote | Nov 30 |
 | **[Advanced Behavioral Health Inc.](https://www.abhmaryland.com/)** | **[HR Internship (Spring 2027)](https://jobright.ai/jobs/info/6ae8a94e061d6d7ff3d7baf1?utm_campaign=1054&utm_source=git)** | Frederick, MD, United States | On Site | Nov 30 |
-| **[Segal](https://www.segalco.com)** | **[Spring 2027 Compensation Interns](https://jobright.ai/jobs/info/6b0dec594ecd54c2a7ecc3d1?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
-| ↳ | **[Spring 2027 Compensation Interns](https://jobright.ai/jobs/info/6b0dfa91c5b0bc4826240675?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
+| **[Segal](https://www.segalco.com)** | **[Spring 2027 Compensation Interns](https://jobright.ai/jobs/info/6b0dfa91c5b0bc4826240675?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
+| ↳ | **[Spring 2027 Compensation Interns](https://jobright.ai/jobs/info/6b0dec594ecd54c2a7ecc3d1?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[IMA Financial Group, Inc.](http://www.imacorp.com)** | **[Employee Benefits Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d931b39539c788e6d9d80?utm_campaign=1054&utm_source=git)** | Birmingham, AL, United States | Hybrid | Nov 30 |
-| ↳ | **[Employee Benefits Intern - Summer 2027](https://jobright.ai/jobs/info/6ae9351173d24ab055c5607f?utm_campaign=1054&utm_source=git)** | Pasadena, CA, United States | Hybrid | Nov 30 |
 | ↳ | **[Employee Benefits Intern - Summer 2027](https://jobright.ai/jobs/info/6ae4dabceab1f9673097d6e9?utm_campaign=1054&utm_source=git)** | Harrison, NY, United States | Hybrid | Nov 30 |
+| ↳ | **[Employee Benefits Intern - Summer 2027](https://jobright.ai/jobs/info/6ae9351173d24ab055c5607f?utm_campaign=1054&utm_source=git)** | Pasadena, CA, United States | Hybrid | Nov 30 |
 | ↳ | **[Employee Benefits Intern - Summer 2027](https://jobright.ai/jobs/info/6ae504f5d45dc30fb7d348bf?utm_campaign=1054&utm_source=git)** | Kansas City, MO, United States | Hybrid | Nov 30 |
 | **[BNSF Railway](http://www.bnsf.com/)** | **[Labor Relations Summer Intern 2027](https://jobright.ai/jobs/info/6a9e9f0168f82b403673aea2?utm_campaign=1054&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Nov 30 |
 | **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88a22899ca3847387c42?utm_campaign=1054&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
@@ -126,7 +126,7 @@ For a complete list, click the following sortable link below:
 | **[Victaulic](https://www.victaulic.com)** | **[HR Intern - Brampton, ON (On-site)](https://jobright.ai/jobs/info/6ab6db6462bb1fbd451dc307?utm_campaign=1054&utm_source=git)** | Brampton, ON, Canada | On Site | Nov 29 |
 | **[Interfor](http://www.interfor.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ab6f0953a2ec87116e24b56?utm_campaign=1054&utm_source=git)** | Chase, British Columbia, Canada | On Site | Nov 29 |
 | ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6aea3ecf440b469a1c0ac184?utm_campaign=1054&utm_source=git)** | Perry, GA, United States | On Site | Nov 29 |
-| **[KLA](https://www.kla.com)** | **[Human Resource Intern](https://jobright.ai/jobs/info/6a9976b6ad752e2ad54ffb24?utm_campaign=1054&utm_source=git)** | Ann Arbor, MI, United States | On Site | Nov 29 |
+| **[KLA](https://www.kla.com)** | **[Human Resource Intern](https://jobright.ai/jobs/info/6a99746fad752e2ad54ff978?utm_campaign=1054&utm_source=git)** | Ann Arbor, MI, United States | On Site | Nov 29 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[HR Intern - January 2027 (4-Month Term)](https://jobright.ai/jobs/info/6ad29f7725289a0b3bf57f31?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Nov 29 |
 | **[Olin](http://www.olin.com/)** | **[Winchester HR/Labor Relations Intern - 2027](https://jobright.ai/jobs/info/6a9af611d5ff1f3f1c39c804?utm_campaign=1054&utm_source=git)** | Independence, MO, United States | On Site | Nov 29 |
 | **[SPX Technologies](http://www.spx.com)** | **[Human Resources Intern Job Details / our team](https://jobright.ai/jobs/info/6af0504e7bf8e8b9eaf82203?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 29 |
