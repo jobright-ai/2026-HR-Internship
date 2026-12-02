@@ -57,11 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok](https://www.tiktok.com)** | **[Payroll Analyst Project Intern (HROP) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6b100729311724ec505f5a61?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 02 |
-| ↳ | **[HR Business Partner Project Intern (TikTok Shop) - 2026 Start](https://jobright.ai/jobs/info/6b1007284594df9bdec19f52?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 02 |
+| **[Coinbase](https://www.coinbase.com)** | **[Employee and Workplace Experience Intern](https://jobright.ai/jobs/info/6aa08bc15b2d5633ef3bf44b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
+| ↳ | **[People Analytics Intern](https://jobright.ai/jobs/info/6aa099e65b2d5633ef3bf9a0?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
+| **[SharkNinja France](http://www.sharkninja.com)** | **[SPRING 2027: HR OPERATIONS & AI INTERN](https://jobright.ai/jobs/info/6b1009d12359c0f0a54e7eeb?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | On Site | Dec 02 |
+| **[IDEMIA](https://www.idemia.com/)** | **[Human Resources Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6ad7a67c3dc655658d8ee938?utm_campaign=1054&utm_source=git)** | Reston, VA, United States | Hybrid | Dec 02 |
+| **[TikTok](https://www.tiktok.com)** | **[HR Business Partner Project Intern (TikTok Shop) - 2026 Start](https://jobright.ai/jobs/info/6b1007284594df9bdec19f52?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 02 |
 | **[Walmart](http://www.walmart.com)** | **[Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery](https://jobright.ai/jobs/info/6af37cff7c81de7a524c003b?utm_campaign=1054&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 02 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: HR Operations & AI Intern](https://jobright.ai/jobs/info/6b0f1bd2b92357529f920fe6?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 02 |
-| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af3514310c7aed77861952f?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
+| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af34a437c81de7a524be013?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 02 |
 | **[Olin](http://www.olin.com/)** | **[Human Resources Intern - 2027](https://jobright.ai/jobs/info/6aa03c38a2266b538d22ef6e?utm_campaign=1054&utm_source=git)** | Lake Jackson, TX, United States | On Site | Dec 02 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Talent & Organizational Development Intern](https://jobright.ai/jobs/info/6af34f7710c7aed7786193a0?utm_campaign=1054&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 02 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Univest](http://www.univest.net/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0dd02d621caf01dbd9eab9?utm_campaign=1054&utm_source=git)** | Souderton, PA, United States | On Site | Nov 30 |
 | **[International Institute of New England](https://iine.org/)** | **[Resource Center Northeastern University Internship](https://jobright.ai/jobs/info/6b0e2d8c4029c9324c3de13b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Nov 30 |
 | **[Los Angeles Regional Food Bank](https://www.lafoodbank.org/)** | **[HR Intern](https://jobright.ai/jobs/info/6b0e260aec821a4c6c714fcc?utm_campaign=1054&utm_source=git)** | City of Industry, CA, United States | On Site | Nov 30 |
-| **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - Delaware Region 2026 – 2027](https://jobright.ai/jobs/info/6b0de3bb4ecd54c2a7ecbf5a?utm_campaign=1054&utm_source=git)** | Wilmington, DE, United States | On Site | Nov 30 |
-| **[International Justice Mission](http://www.ijm.org)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e16f3c5b0bc48262412df?utm_campaign=1054&utm_source=git)** | United States | Remote | Nov 30 |
-| **[Loma Linda University Health](https://lluh.org/)** | **[Intern-Advancement Films](https://jobright.ai/jobs/info/6b0dd3ba621caf01dbd9ec6c?utm_campaign=1054&utm_source=git)** | San Bernardino, CA, United States | On Site | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
