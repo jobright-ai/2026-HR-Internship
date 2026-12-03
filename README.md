@@ -58,6 +58,11 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b112b8a277b2b5c22f4b0a6?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| **[GoAuto Insurance](https://get.goautoinsurance.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b113033a82eed946e877582?utm_campaign=1054&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 03 |
+| **[Urban League of Broward County](https://www.ulbroward.org/)** | **[Workforce Program Intern](https://jobright.ai/jobs/info/6b112fc921c4a2a667e95dfb?utm_campaign=1054&utm_source=git)** | Fort Lauderdale, Florida, United States | On Site | Dec 03 |
+| **[PAWS Chicago](https://www.pawschicago.org)** | **[Volunteer Program Internship](https://jobright.ai/jobs/info/6b112f8154b2ba99e32ce949?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
+| **[Lightpath](https://lightpathfiber.com/)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b112f3e54b2ba99e32ce8f1?utm_campaign=1054&utm_source=git)** | Wakefield, Massachusetts, United States | On Site | Dec 03 |
+| **[King Law Offices](https://kinglawoffices.com)** | **[HR Intern/Forest City NC](https://jobright.ai/jobs/info/6b112f163cc7346fb0b2b53e?utm_campaign=1054&utm_source=git)** | Forest City, NC, United States | Hybrid | Dec 03 |
 | **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b0749996c5083822fdc87ca?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | **[School Specialty](http://www.schoolspecialty.com)** | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10be3e7b95ec2d6bf95cdb?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | ↳ | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10a32f7b95ec2d6bf9502a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
@@ -85,8 +90,8 @@ For a complete list, click the following sortable link below:
 | **[Ingenics AG](http://www.ingenics.com/en/)** | **[HR Intern](https://jobright.ai/jobs/info/6b1069a92359c0f0a54eb98f?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 02 |
 | **[Qualus](https://qualuscorp.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6af249411116f6f0a076804e?utm_campaign=1054&utm_source=git)** | Lake Mary, FL, United States | On Site | Dec 02 |
 | **[FlatironDragados](https://www.fdcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6a8e0c0b581f2d7bfdfeac60?utm_campaign=1054&utm_source=git)** | Concord, CA, United States | On Site | Dec 02 |
-| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6ac7cd760e573df8adc744e9?utm_campaign=1054&utm_source=git)** | Chino, CA, United States | On Site | Dec 02 |
 | ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6af36a20769e9374033c62bc?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 02 |
+| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6ac7cd760e573df8adc744e9?utm_campaign=1054&utm_source=git)** | Chino, CA, United States | On Site | Dec 02 |
 | **[collana GmbH](https://www.collana.com/)** | **[Werkstudent (m/w/d) Recruiting](https://jobright.ai/jobs/info/6b1061e82359c0f0a54eb37e?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 02 |
 | **[The Lane Construction Corporation](https://laneconstruct.com)** | **[Corporate Intern - Early in Career Program](https://jobright.ai/jobs/info/6b105e122359c0f0a54eb037?utm_campaign=1054&utm_source=git)** | Cheshire, CT, United States | On Site | Dec 02 |
 | **[Toll Brothers](https://www.tollbrothers.com)** | **[2027 Internship Program: Human Resources Intern](https://jobright.ai/jobs/info/6af4a8d4cbd2ee75d155bec7?utm_campaign=1054&utm_source=git)** | Fort Washington, PA, United States | On Site | Dec 02 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Dayton Freight Lines, Inc.](https://www.daytonfreight.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0f37f13537ca63765f5803?utm_campaign=1054&utm_source=git)** | Dayton, OH, United States | On Site | Dec 01 |
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0f3406f9455b0083abfd35?utm_campaign=1054&utm_source=git)** | Red Oak, TX, United States | On Site | Dec 01 |
 | **[MaineHealth](https://mainehealth.org/)** | **[Intern- HR Vocational Services](https://jobright.ai/jobs/info/6b0f43cb1878ab7c82034312?utm_campaign=1054&utm_source=git)** | Portland, ME, United States | On Site | Dec 01 |
-| ↳ | **[Intern- HR Workforce Development](https://jobright.ai/jobs/info/6b0f43c81878ab7c82034311?utm_campaign=1054&utm_source=git)** | Westbrook, ME, United States | On Site | Dec 01 |
-| ↳ | **[Intern- HR Compensation](https://jobright.ai/jobs/info/6b0f43c6adb1c9c7ace6b93d?utm_campaign=1054&utm_source=git)** | Westbrook, ME, United States | Remote | Dec 01 |
-| **[SERVPRO](http://servpro.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6ae15d2d05a39c3e2c7124cf?utm_campaign=1054&utm_source=git)** | Gallatin, TN, United States | On Site | Dec 01 |
-| **[Quartz Health Solutions](https://quartzbenefits.com/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6b0f3a57f9455b0083ac0291?utm_campaign=1054&utm_source=git)** | Madison, WI, United States | On Site | Dec 01 |
-| **[Divisions Maintenance Group](https://divisionsmg.com)** | **[Organizational Development Intern](https://jobright.ai/jobs/info/6b0f249d1878ab7c820329d4?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
