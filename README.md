@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Genuine Parts Company](http://genpt.com)** | **[Talent and Experience Intern - Summer 2027](https://jobright.ai/jobs/info/6af4d2dacbd2ee75d155d5d0?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Blackmont Consulting New Delhi Branch](https://www.blackmontconsulting.com/)** | **[Recruitment Intern](https://jobright.ai/jobs/info/6b117f63ffcc4a68edc4e930?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Volunteer Recruiter for Public Health Program](https://jobright.ai/jobs/info/6b117dcfffcc4a68edc4e7dc?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
 | ↳ | **[Intern - Public Health nonprofit - Volunteer Recruiter](https://jobright.ai/jobs/info/6b117dbea7230599b17d8496?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
@@ -108,8 +109,8 @@ For a complete list, click the following sortable link below:
 | **[Ingenics AG](http://www.ingenics.com/en/)** | **[HR Intern](https://jobright.ai/jobs/info/6b1069a92359c0f0a54eb98f?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 02 |
 | **[Qualus](https://qualuscorp.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6af249411116f6f0a076804e?utm_campaign=1054&utm_source=git)** | Lake Mary, FL, United States | On Site | Dec 02 |
 | **[FlatironDragados](https://www.fdcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ac7cd760e573df8adc744e9?utm_campaign=1054&utm_source=git)** | Chino, CA, United States | On Site | Dec 02 |
-| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6af36a20769e9374033c62bc?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 02 |
 | ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6a8e0c0b581f2d7bfdfeac60?utm_campaign=1054&utm_source=git)** | Concord, CA, United States | On Site | Dec 02 |
+| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6af36a20769e9374033c62bc?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 02 |
 | **[collana GmbH](https://www.collana.com/)** | **[Werkstudent (m/w/d) Recruiting](https://jobright.ai/jobs/info/6b1061e82359c0f0a54eb37e?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 02 |
 | **[The Lane Construction Corporation](https://www.laneconstruct.com)** | **[Corporate Intern - Early in Career Program](https://jobright.ai/jobs/info/6b105e122359c0f0a54eb037?utm_campaign=1054&utm_source=git)** | Cheshire, CT, United States | On Site | Dec 02 |
 | **[Toll Brothers](https://www.tollbrothers.com)** | **[2027 Internship Program: Human Resources Intern](https://jobright.ai/jobs/info/6af4a8d4cbd2ee75d155bec7?utm_campaign=1054&utm_source=git)** | Fort Washington, PA, United States | On Site | Dec 02 |
@@ -131,6 +132,7 @@ For a complete list, click the following sortable link below:
 | **[Jetson](https://jetsonhome.com/us)** | **[Culture & Talent Co-op](https://jobright.ai/jobs/info/6b1041c09889c88010517917?utm_campaign=1054&utm_source=git)** | Kitchener, ON, Canada | On Site | Dec 02 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[2027 Claims College Internship - Indianapolis, IN](https://jobright.ai/jobs/info/6a51db138d7d3e6cf1cc3e38?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 02 |
 | **[EquipmentShare](https://www.equipmentshare.com)** | **[Intern: Human Resources Rotational](https://jobright.ai/jobs/info/6af3354b4ac248020e8ceb8c?utm_campaign=1054&utm_source=git)** | Columbia, MO, United States | On Site | Dec 02 |
+| **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 02 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 02 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6b1026159889c88010516bb6?utm_campaign=1054&utm_source=git)** | Wexford, PA, United States | On Site | Dec 02 |
 | **[Symetra](http://www.symetra.com)** | **[2027 Benefits Support Specialist Internship](https://jobright.ai/jobs/info/6af33207769e9374033c3c26?utm_campaign=1054&utm_source=git)** | Washington, United States | Remote | Dec 02 |
@@ -143,7 +145,7 @@ For a complete list, click the following sortable link below:
 | **[IDEMIA](https://www.idemia.com/)** | **[Human Resources Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6ad7a67c3dc655658d8ee938?utm_campaign=1054&utm_source=git)** | Reston, VA, United States | Hybrid | Dec 02 |
 | **[Walmart](http://www.walmart.com)** | **[Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery](https://jobright.ai/jobs/info/6af37cff7c81de7a524c003b?utm_campaign=1054&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 02 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: HR Operations & AI Intern](https://jobright.ai/jobs/info/6b0f1bd2b92357529f920fe6?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 02 |
-| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af34a437c81de7a524be013?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
+| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af3514310c7aed77861952f?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 02 |
 | **[Olin](http://www.olin.com/)** | **[Human Resources Intern - 2027](https://jobright.ai/jobs/info/6aa03c38a2266b538d22ef6e?utm_campaign=1054&utm_source=git)** | Lake Jackson, TX, United States | On Site | Dec 02 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Talent & Organizational Development Intern](https://jobright.ai/jobs/info/6af34f7710c7aed7786193a0?utm_campaign=1054&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 02 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Analytica](http://www.analytica.net)** | **[Recruiting Internship](https://jobright.ai/jobs/info/6b0f849c7f9bce3d56c5af65?utm_campaign=1054&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 01 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[2027 Intern - P&C Generalist](https://jobright.ai/jobs/info/6b0f1550bfbd3c7230fb6300?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[People & Culture Intern (Autism in the Workplace Program)](https://jobright.ai/jobs/info/6b0f42c3adb1c9c7ace6b8c5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
-| **[First Student](http://www.firststudentinc.com)** | **[HR Intern - Employment Eligibility Verification](https://jobright.ai/jobs/info/6b0f0f80ee8438c63c01813c?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 01 |
-| **[Metropolitan Family Services](https://www.metrofamily.org)** | **[Intern Adult Protective Services Program](https://jobright.ai/jobs/info/6a7356af1ce9647cdbca77d1?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
