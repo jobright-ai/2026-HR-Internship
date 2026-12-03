@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b112b8a277b2b5c22f4b0a6?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b0749996c5083822fdc87ca?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | **[School Specialty](http://www.schoolspecialty.com)** | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10be3e7b95ec2d6bf95cdb?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | ↳ | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10a32f7b95ec2d6bf9502a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | **[Corning Museum of Glass](http://www.cmog.org)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b10500e2359c0f0a54ea477?utm_campaign=1054&utm_source=git)** | Corning, NY, United States | On Site | Dec 02 |
@@ -98,7 +100,8 @@ For a complete list, click the following sortable link below:
 | **[Peabody Energy](http://www.peabodyenergy.com)** | **[Organizational Development Intern](https://jobright.ai/jobs/info/6b104d9c2359c0f0a54ea2f3?utm_campaign=1054&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 02 |
 | **[TransX Group of Companies](http://transx.com/)** | **[Intern](https://jobright.ai/jobs/info/6b104c3a9889c880105187c6?utm_campaign=1054&utm_source=git)** | Winnipeg, MB, Canada | On Site | Dec 02 |
 | **[Jabil](https://www.jabil.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b102a769889c88010516e14?utm_campaign=1054&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 02 |
-| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern -Summer 2027](https://jobright.ai/jobs/info/6a9eb0ba68f82b403673b237?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 02 |
+| **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Intern Fort Worth](https://jobright.ai/jobs/info/6abaa839be5f1e9325116a36?utm_campaign=1054&utm_source=git)** | Keller, TX, United States | On Site | Dec 02 |
+| ↳ | **[Management Trainee Intern -Summer 2027](https://jobright.ai/jobs/info/6a9eb0ba68f82b403673b237?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 02 |
 | **[Jetson](https://jetsonhome.com/us)** | **[Culture & Talent Co-op](https://jobright.ai/jobs/info/6b1041c09889c88010517917?utm_campaign=1054&utm_source=git)** | Kitchener, ON, Canada | On Site | Dec 02 |
 | **[Barnes & Thornburg](http://www.btlaw.com/)** | **[2027 BT RISE Internship - Human Resources](https://jobright.ai/jobs/info/6b1033f42359c0f0a54e8bb1?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 02 |
 | **[Federated Insurance](https://www.federatedinsurance.com/)** | **[2027 Claims College Internship - Indianapolis, IN](https://jobright.ai/jobs/info/6a51db138d7d3e6cf1cc3e38?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 02 |
@@ -117,7 +120,7 @@ For a complete list, click the following sortable link below:
 | **[IDEMIA](https://www.idemia.com/)** | **[Human Resources Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6ad7a67c3dc655658d8ee938?utm_campaign=1054&utm_source=git)** | Reston, VA, United States | Hybrid | Dec 02 |
 | **[Walmart](http://www.walmart.com)** | **[Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery](https://jobright.ai/jobs/info/6af37cff7c81de7a524c003b?utm_campaign=1054&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 02 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: HR Operations & AI Intern](https://jobright.ai/jobs/info/6b0f1bd2b92357529f920fe6?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 02 |
-| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af34a437c81de7a524be013?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
+| **[DP World](https://www.dpworld.com/)** | **[AI & Analytics (Talent Management) Intern](https://jobright.ai/jobs/info/6af3514310c7aed77861952f?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 02 |
 | **[Olin](http://www.olin.com/)** | **[Human Resources Intern - 2027](https://jobright.ai/jobs/info/6aa03c38a2266b538d22ef6e?utm_campaign=1054&utm_source=git)** | Lake Jackson, TX, United States | On Site | Dec 02 |
 | **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Talent & Organizational Development Intern](https://jobright.ai/jobs/info/6af34f7710c7aed7786193a0?utm_campaign=1054&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 02 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[SERVPRO](http://servpro.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6ae15d2d05a39c3e2c7124cf?utm_campaign=1054&utm_source=git)** | Gallatin, TN, United States | On Site | Dec 01 |
 | **[Quartz Health Solutions](https://quartzbenefits.com/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6b0f3a57f9455b0083ac0291?utm_campaign=1054&utm_source=git)** | Madison, WI, United States | On Site | Dec 01 |
 | **[Divisions Maintenance Group](https://divisionsmg.com)** | **[Organizational Development Intern](https://jobright.ai/jobs/info/6b0f249d1878ab7c820329d4?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 01 |
-| **[Wilder Research](https://www.wilder.org/wilder-research/about-wilder-research)** | **[Volunteer Engagement and Events Intern](https://jobright.ai/jobs/info/6b0f22c93537ca63765f420b?utm_campaign=1054&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 01 |
-| **[SAP](https://www.sap.com)** | **[SAP iXp - HR Business Partner Intern](https://jobright.ai/jobs/info/6af7e7d435427cce9bb2a935?utm_campaign=1054&utm_source=git)** | Newtown Square, Pennsylvania, United States | Hybrid | Dec 01 |
-| **[Kenworth Truck Co.](http://www.kenworth.com/)** | **[Summer 2027 - Human Resources Intern Job Details / PACCAR](https://jobright.ai/jobs/info/6aff274eaea17e3f50eadd6b?utm_campaign=1054&utm_source=git)** | Kirkland, WA, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
