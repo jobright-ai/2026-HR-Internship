@@ -57,11 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok](https://www.tiktok.com)** | **[Talent Acquisition Project Intern (E-Commerce) - 2026 Summer (BS/MS)](https://jobright.ai/jobs/info/6b11530f3e3468f6f3db64d6?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Leave of Absence Analyst Project Intern (HROP) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6b11530d3a8d78505c9ba815?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[HR Business Partner Project Intern (GMPT) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6b1152f3a7230599b17d7830?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Talent Acquisition Project Intern (E-Commerce) - 2026 Summer (BS/MS)](https://jobright.ai/jobs/info/6b1152e71ea92104b5f80c83?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 03 |
-| ↳ | **[HRBP Project Intern (TikTok LIVE) - 2026 Fall](https://jobright.ai/jobs/info/6b1152e03a8d78505c9ba7db?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 03 |
 | **[Barnes & Thornburg](http://www.btlaw.com/)** | **[2027 BT RISE Internship - Human Resources](https://jobright.ai/jobs/info/6b1033f42359c0f0a54e8bb1?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 03 |
 | **[Associated Insurance and Risk Management Advisors](https://assocagencies.com/)** | **[Insurance and Risk Management Internship 2027 - Human Resources](https://jobright.ai/jobs/info/6af4ec191b2c5dcbbcd65752?utm_campaign=1054&utm_source=git)** | Rolling Meadows, IL, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[Talent Acquisition Intern (Global Business Solutions) - 2027 Summer](https://jobright.ai/jobs/info/6a71a42bcb96192a3684999f?utm_campaign=1054&utm_source=git)** | New York | On Site | Dec 03 |
@@ -130,7 +125,7 @@ For a complete list, click the following sortable link below:
 | **[Google](https://www.google.com)** | **[People Analytics Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6accb4abe7a1d9333210e75b?utm_campaign=1054&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 02 |
 | **[Coinbase](https://www.coinbase.com)** | **[Employee and Workplace Experience Intern](https://jobright.ai/jobs/info/6aa08bc15b2d5633ef3bf44b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
 | ↳ | **[People Analytics Intern](https://jobright.ai/jobs/info/6aa099e65b2d5633ef3bf9a0?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
-| **[DP World](https://www.dpworld.com/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6af34a3bf6053e296fc7af3c?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
+| **[DP World](https://www.dpworld.com/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6af3513b769e9374033c52d2?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[HR Operations Intern (January 2027)](https://jobright.ai/jobs/info/6ad78f0c54bbabbab06ff8ad?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 02 |
 | **[SharkNinja France](http://www.sharkninja.com)** | **[SPRING 2027: HR OPERATIONS & AI INTERN](https://jobright.ai/jobs/info/6b1009d12359c0f0a54e7eeb?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | On Site | Dec 02 |
 | **[TikTok](https://www.tiktok.com)** | **[HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6b1007284594df9bdec19f52?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 02 |
@@ -157,4 +152,9 @@ For a complete list, click the following sortable link below:
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 01 |
 | **[Trace3](http://trace3.com)** | **[Workforce & Community Engagement Intern](https://jobright.ai/jobs/info/6b0f5f92e67c242f77941338?utm_campaign=1054&utm_source=git)** | Irvine, CA, United States | On Site | Dec 01 |
 | **[Walmart](http://www.walmart.com)** | **[Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery](https://jobright.ai/jobs/info/6afccb5ce8a9612f4e0dba57?utm_campaign=1054&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 01 |
+| **[Technical College System of Georgia](https://www.tcsg.edu/)** | **[HRA Paid Intern - Recruitment and Retention](https://jobright.ai/jobs/info/6b10445f2359c0f0a54e9543?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 01 |
+| **[Marsh People Solutions](http://www.mercer.com)** | **[Workforce and Rewards Summer Intern - Seattle - College Program 2027](https://jobright.ai/jobs/info/6b106e632359c0f0a54ebc03?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 01 |
+| **[Proofpoint](http://www.proofpoint.com)** | **[HR Shared Services Intern](https://jobright.ai/jobs/info/6b0f62e0adb1c9c7ace6cc12?utm_campaign=1054&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 01 |
+| **[Children's Healthcare of Atlanta](http://www.choa.org)** | **[HR Operations Intern](https://jobright.ai/jobs/info/6b09b887aaf0c31c7c96fcbf?utm_campaign=1054&utm_source=git)** | Brookhaven, GA, United States | On Site | Dec 01 |
+| **[IRP Medical](https://irpmedical.com)** | **[Human Resources Intern (Spring)](https://jobright.ai/jobs/info/6b0f50f931395938f8c402e2?utm_campaign=1054&utm_source=git)** | San Fernando, CA, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
