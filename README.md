@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[KKR](http://www.kkr.com)** | **[2027 Summer Analyst Program - Human Capital](https://jobright.ai/jobs/info/6b119f44ffcc4a68edc4faa4?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Dec 03 |
+| **[Hershey Entertainment & Resorts Company](http://www.HersheyEntertainmentandResorts.com)** | **[Recruiting Intern (Spring 2027)](https://jobright.ai/jobs/info/6b119638ffcc4a68edc4f55b?utm_campaign=1054&utm_source=git)** | Hershey, PA, United States | On Site | Dec 03 |
+| **[SageSure](https://www.sagesure.com)** | **[Intern (Learning & Culture)](https://jobright.ai/jobs/info/6b119421ffcc4a68edc4f447?utm_campaign=1054&utm_source=git)** | Jersey City, NJ, United States | On Site | Dec 03 |
 | **[Genuine Parts Company](http://genpt.com)** | **[Talent and Experience Intern - Summer 2027](https://jobright.ai/jobs/info/6af4d2dacbd2ee75d155d5d0?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Blackmont Consulting New Delhi Branch](https://www.blackmontconsulting.com/)** | **[Recruitment Intern](https://jobright.ai/jobs/info/6b117f63ffcc4a68edc4e930?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Volunteer Recruiter for Public Health Program](https://jobright.ai/jobs/info/6b117dcfffcc4a68edc4e7dc?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
@@ -86,7 +89,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10a32f7b95ec2d6bf9502a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | **[Corning Museum of Glass](http://www.cmog.org)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b10500e2359c0f0a54ea477?utm_campaign=1054&utm_source=git)** | Corning, NY, United States | On Site | Dec 02 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[ADMINISTRATIVE INTERN (NON-CAREER) - HUMAN RESOURCES](https://jobright.ai/jobs/info/6b1080984594df9bdec1e569?utm_campaign=1054&utm_source=git)** | Long Beach, CA, United States | Hybrid | Dec 02 |
-| ↳ | **[HUMAN RESOURCES INTERN](https://jobright.ai/jobs/info/6b10aa6d277b2b5c22f48c0a?utm_campaign=1054&utm_source=git)** | Iowa, United States | On Site | Dec 02 |
+| **[UFP Industries](https://www.ufpi.com/)** | **[HR Shared Services Intern](https://jobright.ai/jobs/info/6b11a04b3a8d78505c9bc7ba?utm_campaign=1054&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 02 |
+| **[Sedgwick](http://www.sedgwick.com)** | **[College Intern - Talent Acquisition (Part-Time)](https://jobright.ai/jobs/info/6b11a0942334ce8f253bf94f?utm_campaign=1054&utm_source=git)** | New Albany, OH, United States | Remote | Dec 02 |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[HUMAN RESOURCES INTERN](https://jobright.ai/jobs/info/6b10aa6d277b2b5c22f48c0a?utm_campaign=1054&utm_source=git)** | Iowa, United States | On Site | Dec 02 |
 | **[JEVS Human Services](https://www.jevshumanservices.org/)** | **[Internship - Human Resources/Recruiting](https://jobright.ai/jobs/info/6b10a80e54b2ba99e32cc083?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 02 |
 | **[Enerpac](https://www.enerpac.com)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b10a2ca277b2b5c22f48785?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 02 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 02 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[AMETEK](http://www.ametek.com)** | **[Human Resources Intern Job Details / Ametek, Inc.](https://jobright.ai/jobs/info/6af860974ddfc50167b97798?utm_campaign=1054&utm_source=git)** | Woodstock, NY, United States | On Site | Dec 02 |
 | **[Hilmar](https://www.hilmarcheese.com)** | **[Intern - Human Resources & Marketing (1 Opening)](https://jobright.ai/jobs/info/6abb0cb31acb8fc6f09c2aca?utm_campaign=1054&utm_source=git)** | Hilmar, CA, United States | On Site | Dec 02 |
 | **[DeVry University](http://www.devry.edu)** | **[FWS Student Worker III, Off Campus (Talent Solutions Intern)](https://jobright.ai/jobs/info/6b0fb55b7f9bce3d56c5c100?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
-| ↳ | **[FWS Student Worker III, Off Campus (Recruitment & Admissions Intern)](https://jobright.ai/jobs/info/6b0fb5505f38f8f66eaa2abe?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
-| **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Human Resources (HR) Compliance Intern – Undergraduate Internship – Summer 2027](https://jobright.ai/jobs/info/6b0f1b248da39f9dd1b9610c?utm_campaign=1054&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 01 |
-| **[Analytica](http://www.analytica.net)** | **[Recruiting Internship](https://jobright.ai/jobs/info/6b0f849c7f9bce3d56c5af65?utm_campaign=1054&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 01 |
-| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[2027 Intern - P&C Generalist](https://jobright.ai/jobs/info/6b0f1550bfbd3c7230fb6300?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
-| **[Simons Foundation](https://www.simonsfoundation.org)** | **[People & Culture Intern (Autism in the Workplace Program)](https://jobright.ai/jobs/info/6b0f42c3adb1c9c7ace6b8c5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
