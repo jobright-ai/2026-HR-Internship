@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Spectrum](https://www.spectrum.com)** | **[2027 Summer Intern: Human Resources - Corporate](https://jobright.ai/jobs/info/6b129027d9699dd7c0d94246?utm_campaign=1054&utm_source=git)** | Stamford, CT, United States | On Site | Dec 04 |
 | **[Cider](https://shop.shopcider.com)** | **[Global Talent Recruitment & Administrative Support Intern](https://jobright.ai/jobs/info/6b128e91cb4e76ecee6404b2?utm_campaign=1054&utm_source=git)** | San Francisco Bay Area, United States | On Site | Dec 04 |
 | **[Michelin](http://www.michelin.com/)** | **[2027 Summer Inclusion Strategy & Business Integration Intern](https://jobright.ai/jobs/info/6abbe20e3217d1d13329b67c?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 04 |
 | **[Teradata](https://www.teradata.com)** | **[HR Innovation and Automation Intern](https://jobright.ai/jobs/info/6b11ce7dffcc4a68edc52c00?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 04 |
@@ -68,8 +69,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6a706e56d4735b7dbbcce65c?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | ↳ | **[Human Resources Intern (Global Business Solutions) - 2027 Summer](https://jobright.ai/jobs/info/6abe19ab4ac55253f5d5f861?utm_campaign=1054&utm_source=git)** | New York | On Site | Dec 03 |
 | ↳ | **[Talent Acquisition Intern (Global Functions) - 2027 Summer](https://jobright.ai/jobs/info/6a8f85a42e254e06fb9ed986?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
-| ↳ | **[Talent Acquisition - Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6aba7b0cee0b348be7299b92?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | ↳ | **[Talent Acquisition Intern (Global Business Solutions) - 2027 Summer](https://jobright.ai/jobs/info/6a71a42bcb96192a3684999f?utm_campaign=1054&utm_source=git)** | New York | On Site | Dec 03 |
+| ↳ | **[Talent Acquisition - Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6aba7b0cee0b348be7299b92?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | ↳ | **[Talent Acquisition Intern (Global Functions) - 2027 Summer](https://jobright.ai/jobs/info/6ab3c6170e0ae54eeea44b2c?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[HR Lowe’s Foundation Intern – Undergraduate Internship – Summer 2027](https://jobright.ai/jobs/info/6b122d94d9699dd7c0d925ca?utm_campaign=1054&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 03 |
 | **[GlobalFoundries](https://gf.com/)** | **[Commercial Onboarding & Enablement Intern (Summer 2027)](https://jobright.ai/jobs/info/6b120559cb4e76ecee63d865?utm_campaign=1054&utm_source=git)** | Austin, TX, United States | On Site | Dec 03 |
@@ -108,12 +109,12 @@ For a complete list, click the following sortable link below:
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (OFFICE OF INTERNAL AUDIT)](https://jobright.ai/jobs/info/6b11c50d3a8d78505c9bf127?utm_campaign=1054&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | ↳ | **[INTERN (HUMAN RESOURCES - RECRUITING)](https://jobright.ai/jobs/info/6b11a9752334ce8f253c0f20?utm_campaign=1054&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | ↳ | **[INTERN (EQUAL EMPLOYMENT OPPORTUNITY)](https://jobright.ai/jobs/info/6b11a97c3a8d78505c9bddfe?utm_campaign=1054&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 03 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 03 |
 | **[King Law Offices](https://kinglawoffices.com)** | **[Case Manager Intern/Forest City NC](https://jobright.ai/jobs/info/6a8fc41dd96ad228f125e88a?utm_campaign=1054&utm_source=git)** | Forest City, NC, United States | Hybrid | Dec 03 |
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (HUMAN RESOURCES - TRAINING)](https://jobright.ai/jobs/info/6b11a9752334ce8f253c0f1f?utm_campaign=1054&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | **[Helix Electric](http://www.helixelectric.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0067c8e0dc9619592809ab?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 03 |
-| **[The Hillman Group](http://www.hillmangroup.com)** | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b2ffffcc4a68edc51a4b?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
-| ↳ | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b1f42334ce8f253c165c?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
+| **[The Hillman Group](http://www.hillmangroup.com)** | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b1f42334ce8f253c165c?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
+| ↳ | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b2ffffcc4a68edc51a4b?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
 | **[Hendrickson](https://hencdn.com)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6abc27d1a9a644f96568aab6?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 03 |
 | **[UFP Industries](https://www.ufpi.com/)** | **[HR Shared Services Intern](https://jobright.ai/jobs/info/6b11a04b3a8d78505c9bc7ba?utm_campaign=1054&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 03 |
 | **[Enerpac Tool Group](https://www.enerpactoolgroup.com/)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b11b058a7230599b17db47d?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 03 |
@@ -155,6 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship](https://jobright.ai/jobs/info/6a9e972d2c964816f65edc77?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | ↳ | **[Summer 2027 Management Trainee Intern - Lubbock, TX](https://jobright.ai/jobs/info/6ad69e763dc655658d8e7f6a?utm_campaign=1054&utm_source=git)** | Lubbock, TX, United States | On Site | Dec 02 |
 | **[LG Energy Solution](https://www.lgensol.com)** | **[Human Resources Internship (Culture & Development)](https://jobright.ai/jobs/info/6b12644116fb26a9adf30b77?utm_campaign=1054&utm_source=git)** | Holland, MI, United States | On Site | Dec 02 |
-| **[School Specialty](http://www.schoolspecialty.com)** | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10a32f7b95ec2d6bf9502a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | **[Corning Museum of Glass](http://www.cmog.org)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b10500e2359c0f0a54ea477?utm_campaign=1054&utm_source=git)** | Corning, NY, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
