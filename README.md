@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Matriosh](Matriosh.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b126f9c16fb26a9adf3115e?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 03 |
+| **[American Industrial Transport - AITX](https://aitx.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b126a36d9699dd7c0d93780?utm_campaign=1054&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 03 |
 | **[City of South Bend](https://southbendin.gov/board/redevelopment-commission/)** | **[Intern -  Diversity & Inclusion - S](https://jobright.ai/jobs/info/6b1263b359467c9f3c09ac85?utm_campaign=1054&utm_source=git)** | South Bend, IN, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6b1253edceef8eadd2d740e3?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 03 |
 | ↳ | **[Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6a706e56d4735b7dbbcce65c?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
@@ -109,8 +111,9 @@ For a complete list, click the following sortable link below:
 | **[King Law Offices](https://kinglawoffices.com)** | **[Case Manager Intern/Forest City NC](https://jobright.ai/jobs/info/6a8fc41dd96ad228f125e88a?utm_campaign=1054&utm_source=git)** | Forest City, NC, United States | Hybrid | Dec 03 |
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (HUMAN RESOURCES - TRAINING)](https://jobright.ai/jobs/info/6b11a9752334ce8f253c0f1f?utm_campaign=1054&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | **[Helix Electric](http://www.helixelectric.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0067c8e0dc9619592809ab?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 03 |
-| **[The Hillman Group](http://www.hillmangroup.com)** | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b1f42334ce8f253c165c?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
-| ↳ | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b2ffffcc4a68edc51a4b?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
+| **[The Hillman Group](http://www.hillmangroup.com)** | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b2ffffcc4a68edc51a4b?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
+| ↳ | **[Compensation Intern](https://jobright.ai/jobs/info/6b11b1f42334ce8f253c165c?utm_campaign=1054&utm_source=git)** | Parkdale, OH, United States | On Site | Dec 03 |
+| **[Hendrickson](https://hencdn.com)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6abc27d1a9a644f96568aab6?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 03 |
 | **[UFP Industries](https://www.ufpi.com/)** | **[HR Shared Services Intern](https://jobright.ai/jobs/info/6b11a04b3a8d78505c9bc7ba?utm_campaign=1054&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 03 |
 | **[Enerpac Tool Group](https://www.enerpactoolgroup.com/)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b11b058a7230599b17db47d?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 03 |
 | **[Versiti Blood Center of Illinois](https://www.versiti.org/)** | **[Summer 2027 Student Internship - HR/Talent Development](https://jobright.ai/jobs/info/6b11af5a3a8d78505c9be292?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 03 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[School Specialty](http://www.schoolspecialty.com)** | **[HR Intern (Onsite- Mansfield)](https://jobright.ai/jobs/info/6b10a32f7b95ec2d6bf9502a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | Hybrid | Dec 02 |
 | **[Corning Museum of Glass](http://www.cmog.org)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b10500e2359c0f0a54ea477?utm_campaign=1054&utm_source=git)** | Corning, NY, United States | On Site | Dec 02 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[ADMINISTRATIVE INTERN (NON-CAREER) - HUMAN RESOURCES](https://jobright.ai/jobs/info/6b1080984594df9bdec1e569?utm_campaign=1054&utm_source=git)** | Long Beach, CA, United States | Hybrid | Dec 02 |
-| **[TIAA](https://www.tiaa.org)** | **[2027 Early Talent Internship: Marketing & Communications, Sports Sponsorships, Folds of Honor](https://jobright.ai/jobs/info/6b11e6b259467c9f3c097782?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 02 |
-| ↳ | **[2027 Early Talent Internship: Marketing & Communications, Sports Sponsorships, Folds of Honor](https://jobright.ai/jobs/info/6b11e80259467c9f3c0978dc?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 02 |
-| **[Signet Jewelers](http://www.signetjewelers.com)** | **[Human Resources Business Partner Intern](https://jobright.ai/jobs/info/6b1233fd16fb26a9adf2ff18?utm_campaign=1054&utm_source=git)** | Akron, OH, United States | Hybrid | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
