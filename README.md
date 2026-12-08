@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Formlabs](http://www.formlabs.com)** | **[Campus Recruiting Intern (Winter/Spring 2027)](https://jobright.ai/jobs/info/6b04f80c2d88b678f117ab5b?utm_campaign=1054&utm_source=git)** | Somerville, MA, United States | On Site | Dec 07 |
 | **[BrightSpring Health Services](https://www.brightspringhealth.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ad5d8e7361c015bf0cfc2e5?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | On Site | Dec 07 |
 | **[Strive Solutions](strive-solutions.org)** | **[People Analytics and Reporting Intern](https://jobright.ai/jobs/info/6b17717ab9f85466568f63b0?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 07 |
 | ↳ | **[Early Careers Talent Programs Intern](https://jobright.ai/jobs/info/6b177173846376c5e53cb7c4?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 07 |
@@ -80,8 +81,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Early Careers: Health and Benefits Internship - Midwest - Summer 2027](https://jobright.ai/jobs/info/6ac4403b064da25272e122c0?utm_campaign=1054&utm_source=git)** | Southfield, MI, United States | Hybrid | Dec 07 |
 | **[Houchens Insurance Group](https://www.higusa.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6b11bbc73e3468f6f3dba9c7?utm_campaign=1054&utm_source=git)** | Franklin, TN, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b170e34b9f85466568f290f?utm_campaign=1054&utm_source=git)** | North Carolina, United States | Hybrid | Dec 07 |
-| **[Allan Myers Inc.](http://www.allanmyers.com/)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718c1cdbb1ec8fa4ab7fc?utm_campaign=1054&utm_source=git)** | Worcester, PA, United States | On Site | Dec 07 |
-| ↳ | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718cabacfefb9f725c4e7?utm_campaign=1054&utm_source=git)** | Worcester, Pennsylvania, United States | On Site | Dec 07 |
+| **[Allan Myers Inc.](http://www.allanmyers.com/)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718cabacfefb9f725c4e7?utm_campaign=1054&utm_source=git)** | Worcester, Pennsylvania, United States | On Site | Dec 07 |
+| ↳ | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718c1cdbb1ec8fa4ab7fc?utm_campaign=1054&utm_source=git)** | Worcester, PA, United States | On Site | Dec 07 |
 | **[CEVA SANTE ANIMALE](https://www.ceva.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b16f5a4cdbb1ec8fa4a9ecf?utm_campaign=1054&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 07 |
 | **[Plains](https://www.plains.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6aff7fa5865dbcc3f26fd486?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 07 |
 | **[Covenant Case Management Services](https://www.covenanttoserve.com/)** | **[Human Resources & Operations Intern](https://jobright.ai/jobs/info/6b16c7ec6bbb371406baa341?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | Remote | Dec 07 |
@@ -140,6 +141,7 @@ For a complete list, click the following sortable link below:
 | **[Sedgwick](http://www.sedgwick.com)** | **[College Intern - Talent Acquisition (Part-Time)](https://jobright.ai/jobs/info/6b11a0942334ce8f253bf94f?utm_campaign=1054&utm_source=git)** | New Albany, OH, United States | Remote | Dec 06 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Office of Human Resource Management](https://jobright.ai/jobs/info/6afa9d21948d1faa554e05f8?utm_campaign=1054&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 06 |
 | **[Strive Solutions](strive-solutions.org)** | **[Total Rewards Intern](https://jobright.ai/jobs/info/6b162c2da0ce988b34cf4297?utm_campaign=1054&utm_source=git)** | North Liberty, IA, United States | On Site | Dec 06 |
+| **[Magna International](http://www.magna.com/)** | **[HR Intern- Summer 2026](https://jobright.ai/jobs/info/69871e6e0f6f7e7a2ce26259?utm_campaign=1054&utm_source=git)** | Troy, MI, United States | On Site | Dec 06 |
 | **[Summit County Public Health](https://www.scph.org/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1652429f42096f7bd8d656?utm_campaign=1054&utm_source=git)** | Akron, OH, United States | On Site | Dec 06 |
 | **[Schweitzer Engineering Laboratories (SEL)](http://www.selinc.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1717b1de7588c096caf9d3?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 06 |
 | **[Marmon Holdings, Inc.](http://www.marmon.com/)** | **[HR Intern (Learning & Development)](https://jobright.ai/jobs/info/6b170bddcdbb1ec8fa4aaf2b?utm_campaign=1054&utm_source=git)** | Hartselle, AL, United States | On Site | Dec 06 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Overland Park, KS)](https://jobright.ai/jobs/info/6a6b8ac95c54bc4752ce99f7?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 06 |
 | **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6aa55435930bff471a29e41c?utm_campaign=1054&utm_source=git)** | Edgerton, WI, United States | On Site | Dec 06 |
 | **[Merjent](http://merjent.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b11ecfacb4e76ecee63c5ff?utm_campaign=1054&utm_source=git)** | Minneapolis, MN, United States | Remote | Dec 06 |
-| **[Enterprise](https://www.enterprise.com)** | **[Fall/Winter Internship - Anniston, AL](https://jobright.ai/jobs/info/6ac03817372c01f6cd72b571?utm_campaign=1054&utm_source=git)** | Anniston, AL, United States | On Site | Dec 06 |
-| **[DLA Piper](https://www.dlapiper.com/)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
