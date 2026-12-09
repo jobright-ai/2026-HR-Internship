@@ -57,11 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Arkansas Children's](https://www.archildrens.org/locations/arkansas-childrens-nw)** | **[Human Resource Intern- Summer 2027](https://jobright.ai/jobs/info/6ae8e56da2a252e21942a9db?utm_campaign=1054&utm_source=git)** | Springdale, Arkansas, United States | On Site | Dec 08 |
+| ↳ | **[Human Resource Intern- Summer 2027](https://jobright.ai/jobs/info/6ae8ab8dfb2cd420ace676f4?utm_campaign=1054&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 08 |
 | **[Leland](https://www.joinleland.com)** | **[Growth & Ops Intern: Expert Recruiting](https://jobright.ai/jobs/info/6b18935ca54f2b9c74e68b94?utm_campaign=1054&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 08 |
 | **[REGENXBIO](http://regenxbio.com)** | **[People Intern](https://jobright.ai/jobs/info/6abd05478ff3fb9b3bc6e0cd?utm_campaign=1054&utm_source=git)** | Rockville, MD, United States | Hybrid | Dec 08 |
 | **[Posillico Civil, Inc.](http://posillicoinc.com)** | **[Human Resources Intern - Martins](https://jobright.ai/jobs/info/6b18713acba916cb1a637856?utm_campaign=1054&utm_source=git)** | Falls Church, VA, United States | On Site | Dec 08 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[Compensation & Benefits Intern (Summer 2027)](https://jobright.ai/jobs/info/6b18a277cba916cb1a639248?utm_campaign=1054&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 08 |
-| **[GoAuto Insurance](https://get.goautoinsurance.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b113033a82eed946e877582?utm_campaign=1054&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 08 |
+| **[GoAuto Insurance](https://get.goautoinsurance.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b0dfeee2899ca384738c504?utm_campaign=1054&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 08 |
 | **[Samaritan's Purse Canada](http://www.samaritanspurse.ca)** | **[Volunteer Coordinator Intern](https://jobright.ai/jobs/info/6b189ce0cba916cb1a638ddb?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 08 |
 | **[Swiss Re](http://www.swissre.com)** | **[Summer Internship 2027 - Early Talent](https://jobright.ai/jobs/info/6b18709e2577beec1bc1745c?utm_campaign=1054&utm_source=git)** | Armonk, NY, United States | On Site | Dec 08 |
 | **[IHG Hotels & Resorts](https://www.ihgplc.com/)** | **[Intern, People + Culture (HR) - InterContinental San Francisco](https://jobright.ai/jobs/info/6b18883c125a56f8b6ca42b2?utm_campaign=1054&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 08 |
@@ -151,10 +153,8 @@ For a complete list, click the following sortable link below:
 | **[Milwaukee Brewers](https://www.mlb.com/brewers)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b1735fd846376c5e53c98df?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 07 |
 | **[HUGO BOSS](https://www.hugoboss.com/)** | **[Spring Internship 2027 - HR, Talent Intern](https://jobright.ai/jobs/info/6b173ca237079c74d5585a07?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 07 |
 | **[Astemo Ltd.](https://astemo.com)** | **[HR Intern - J0052622](https://jobright.ai/jobs/info/6b173ddc37079c74d5585ab5?utm_campaign=1054&utm_source=git)** | Rock Spring, GA, United States | On Site | Dec 07 |
-| **[WTW](https://www.wtwco.com)** | **[Early Careers: Health and Benefits Internship - Midwest - Summer 2027](https://jobright.ai/jobs/info/6ac4403b064da25272e122c0?utm_campaign=1054&utm_source=git)** | Southfield, MI, United States | Hybrid | Dec 07 |
-| ↳ | **[Early Careers: Health and Benefits Internship - Midwest - Summer 2027](https://jobright.ai/jobs/info/6b16f632846376c5e53c6a0c?utm_campaign=1054&utm_source=git)** | Southfield, MI, United States | Hybrid | Dec 07 |
+| **[WTW](https://www.wtwco.com)** | **[Early Careers: Health and Benefits Internship - Midwest - Summer 2027](https://jobright.ai/jobs/info/6b16f632846376c5e53c6a0c?utm_campaign=1054&utm_source=git)** | Southfield, MI, United States | Hybrid | Dec 07 |
+| ↳ | **[Early Careers: Health and Benefits Internship - Midwest - Summer 2027](https://jobright.ai/jobs/info/6ac4403b064da25272e122c0?utm_campaign=1054&utm_source=git)** | Southfield, MI, United States | Hybrid | Dec 07 |
 | **[Houchens Insurance Group](https://www.higusa.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6b11bbc73e3468f6f3dba9c7?utm_campaign=1054&utm_source=git)** | Franklin, TN, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b170e34b9f85466568f290f?utm_campaign=1054&utm_source=git)** | North Carolina, United States | Hybrid | Dec 07 |
-| **[Allan Myers Inc.](http://www.allanmyers.com/)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718cabacfefb9f725c4e7?utm_campaign=1054&utm_source=git)** | Worcester, Pennsylvania, United States | On Site | Dec 07 |
-| ↳ | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1718c1cdbb1ec8fa4ab7fc?utm_campaign=1054&utm_source=git)** | Worcester, PA, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
