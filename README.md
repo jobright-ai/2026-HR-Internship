@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Secretariat](http://secretariat-intl.com/)** | **[Intern, Human Resources](https://jobright.ai/jobs/info/6aff56f4b88323bd981bdfda?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 11 |
+| **[River Oaks Hospital](https://riveroakshospital.com)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b304b8a4d453428b007de?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 11 |
+| **[Marsh People Solutions](http://www.mercer.com)** | **[2027 Summer Internship Program: Construction/Surety Specialty Practice](https://jobright.ai/jobs/info/6ae509e9fb2cd420ace5c47e?utm_campaign=1054&utm_source=git)** | Spokane, WA, United States | On Site | Dec 11 |
+| **[WTW](https://www.wtwco.com)** | **[Early Careers: Health and Benefits Internship - Central - Summer 2027](https://jobright.ai/jobs/info/6ac44049372c01f6cd734fa5?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 11 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Human Resources (Summer 2027)](https://jobright.ai/jobs/info/6aff84c3865dbcc3f26fd65f?utm_campaign=1054&utm_source=git)** | Montgomery, AL, United States | Remote | Dec 11 |
 | **[Matriosh](Matriosh.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1ba80e2e0b99a6b3344407?utm_campaign=1054&utm_source=git)** | San Ramon, CA, United States | On Site | Dec 10 |
 | **[Soven Developer](https://sovendeveloper.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1ba5991a9ac3eb60fbb2ce?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 10 |
@@ -88,7 +92,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Early Talent Internship: Nuveen Operations](https://jobright.ai/jobs/info/6b1b357e8a4d453428b00a36?utm_campaign=1054&utm_source=git)** | Iselin, NJ, United States | Hybrid | Dec 10 |
 | **[Mayhill Hospital](https://mayhillhospital.com)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b31be1cfd1407e7fe152a?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 10 |
 | **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b0749996c5083822fdc87ca?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
-| **[River Oaks Hospital](https://riveroakshospital.com)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b304b8a4d453428b007de?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 10 |
 | **[Government of Nunavut](https://www.gov.nu.ca)** | **[Intern Manager, Return to Work](https://jobright.ai/jobs/info/6b1af3531cfd1407e7fdf51f?utm_campaign=1054&utm_source=git)** | Nunavut, Canada | On Site | Dec 10 |
 | **[UHS](https://uhs.com)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b2f48cff1146cbfb4a711?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 10 |
 | **[UHS Physician Careers](https://www.uhsinc.com/careers/physician-career-opportunities/)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b2d4f4bab701e690cc6d3?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 10 |
@@ -114,7 +117,7 @@ For a complete list, click the following sortable link below:
 | **[Boys & Girls Clubs of Greater Scottsdale](https://bgcs.org/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1af4df5eb9f35750a9898b?utm_campaign=1054&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 10 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer Internship Management Trainee](https://jobright.ai/jobs/info/6b1af4af5eb9f35750a98972?utm_campaign=1054&utm_source=git)** | Greater Sudbury, ON, Canada | On Site | Dec 10 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Talent Summer Internship Program](https://jobright.ai/jobs/info/6b1acf3949662caa721ad973?utm_campaign=1054&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 10 |
-| **[Avient Corporation](https://www.avient.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6a8c9670d34f700f87fd17d4?utm_campaign=1054&utm_source=git)** | Avon Lake, OH, United States | On Site | Dec 10 |
+| **[Avient Corporation](https://www.avient.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6afbbab9be8589f0b74c061c?utm_campaign=1054&utm_source=git)** | Avon Lake, OH, United States | On Site | Dec 10 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[2027 Summer Internship](https://jobright.ai/jobs/info/6a725b9271acd469eeda7aa5?utm_campaign=1054&utm_source=git)** | Taylor, TX, United States | On Site | Dec 10 |
 | **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Houston](https://jobright.ai/jobs/info/6a8bdf404afae74a08351a5e?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Labor Relations](https://jobright.ai/jobs/info/6b1ace1dc431073053251d26?utm_campaign=1054&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 10 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1a816433da2cbc90ec16b2?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | Hybrid | Dec 10 |
 | **[Badger Meter](http://badgermeter.com)** | **[HR Generalist Intern](https://jobright.ai/jobs/info/6ac5445d0e027c0f3b3addb6?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 10 |
 | **[Glatfelter](https://magnera.com/)** | **[Corporate HR Intern](https://jobright.ai/jobs/info/6ae0d09e05a39c3e2c70cab4?utm_campaign=1054&utm_source=git)** | Evansville, IN, United States | On Site | Dec 10 |
-| **[Lockton](https://global.lockton.com)** | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e0ae69d7730385d6cc2d?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e170af954907d6570c5e?utm_campaign=1054&utm_source=git)** | Saint Louis, MO, United States | On Site | Dec 10 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
