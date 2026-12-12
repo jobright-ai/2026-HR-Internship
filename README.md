@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[RC Willey](http://www.rcwilley.com/)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6aea2e00913589212b1f44ca?utm_campaign=1054&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 12 |
 | **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b1d03a575a7562d0085e6ee?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 12 |
 | **[R. J. Corman Railroad Group, LLC](http://www.rjcorman.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6afdb906f3e7976cc610814f?utm_campaign=1054&utm_source=git)** | Nicholasville, KY, United States | On Site | Dec 11 |
 | **[Valorantum Capital](valorantumcapital.com)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b1cf46890b92e4d0cd58e4a?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
@@ -108,10 +109,10 @@ For a complete list, click the following sortable link below:
 | **[Loureiro Engineering Associates, Inc.](http://www.Loureiro.com)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1c0ca1c556152b409205bd?utm_campaign=1054&utm_source=git)** | Plainville, CT, United States | On Site | Dec 11 |
 | **[Hilb Group](http://hilbgroup.com)** | **[Property & Casualty and Benefits Intern](https://jobright.ai/jobs/info/6ad2954c810010ec72f58d97?utm_campaign=1054&utm_source=git)** | Irmo, SC, United States | On Site | Dec 11 |
 | **[Feldco Windows, Siding, Doors and Roofing](http://4feldco.com)** | **[HR Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c0c804818b9566e318412?utm_campaign=1054&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 11 |
-| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29537f04335fc70ed652a?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 11 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 11 |
+| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c1?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 11 |
+| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ae51718fb2cd420ace5ca60?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af388687c81de7a524c0a39?utm_campaign=1054&utm_source=git)** | Shelton, CT, United States | On Site | Dec 11 |
 | **[Vertex Pharmaceuticals](http://www.vrtx.com)** | **[Spring 2027 Co-op, Business Process Excellence, HR Transformation](https://jobright.ai/jobs/info/6ac70202744463a18c9309f2?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Dec 11 |
 | **[Advanced Management USA, LLC](https://www.advancedmanagement.org)** | **[HR Recruiter Intern](https://jobright.ai/jobs/info/6b1ce1bc8765b02ed79b8ad4?utm_campaign=1054&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 11 |
@@ -121,8 +122,8 @@ For a complete list, click the following sortable link below:
 | **[Badger Liquor Co., Inc.](http://badgerliquor.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ae43f9777c09cb3bd4abe04?utm_campaign=1054&utm_source=git)** | Fond du Lac, WI, United States | On Site | Dec 11 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 11 |
 | **[Fenner Precision Polymers](https://www.fennerppd.com/)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6aa9c1553387a3d9b67d69ac?utm_campaign=1054&utm_source=git)** | Lititz, PA, United States | On Site | Dec 11 |
-| **[Bank of China USA](https://www.bocusa.com)** | **[Human Resources Department - Expatriate Management Team Intern](https://jobright.ai/jobs/info/6a58e221c8e3a473cb8a3909?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Human Resources Department - Expatriate Management Team Intern](https://jobright.ai/jobs/info/6a1dbde1b524ae49285a8164?utm_campaign=1054&utm_source=git)** | US-NY-New York | On Site | Dec 11 |
+| **[Bank of China USA](https://www.bocusa.com)** | **[Human Resources Department - Expatriate Management Team Intern](https://jobright.ai/jobs/info/6a1dbde1b524ae49285a8164?utm_campaign=1054&utm_source=git)** | US-NY-New York | On Site | Dec 11 |
+| ↳ | **[Human Resources Department - Expatriate Management Team Intern](https://jobright.ai/jobs/info/6a58e221c8e3a473cb8a3909?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Marsh People Solutions](http://www.mercer.com)** | **[2027 Summer Internship Program: Construction/Surety Specialty Practice](https://jobright.ai/jobs/info/6ae509ca77c09cb3bd4b15a9?utm_campaign=1054&utm_source=git)** | Boise, ID, United States | On Site | Dec 11 |
 | **[Amgen](http://www.amgen.com)** | **[Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://jobright.ai/jobs/info/6b15dfce9f42096f7bd8bfa2?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 11 |
 | **[Marsh McLennan](https://www.marshmclennan.com)** | **[2027 Summer Internship Program](https://jobright.ai/jobs/info/6aec8568465e3d237137f50e?utm_campaign=1054&utm_source=git)** | Spokane, WA, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Management Trainee Intern Houma, LA](https://jobright.ai/jobs/info/6b1b417f1cfd1407e7fe1c6a?utm_campaign=1054&utm_source=git)** | Houma, LA, United States | On Site | Dec 10 |
 | ↳ | **[Summer 2027 Management Trainee Intern - Lafayette, LA](https://jobright.ai/jobs/info/6b1b415a4bab701e690cd04f?utm_campaign=1054&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 10 |
 | **[Markel](https://www.markel.com)** | **[HR Internship 2027: Talent, Analytics, & Operations](https://jobright.ai/jobs/info/6b1cb1e5f37a0e9d31bf8657?utm_campaign=1054&utm_source=git)** | Richmond, VA, United States | On Site | Dec 10 |
-| **[Evolve](http://evolve.com)** | **[Human Resources Intern (Summer 27')](https://jobright.ai/jobs/info/6b1c6f6ef37a0e9d31bf77e8?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
