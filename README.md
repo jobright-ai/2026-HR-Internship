@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[HII](https://hii.com)** | **[2027 COLLEGE SUMMER INTERN- HUMAN RESOURCES](https://jobright.ai/jobs/info/6b1cd9cdbe37db81c2bc95f9?utm_campaign=1054&utm_source=git)** | Pascagoula, MS, United States | On Site | Dec 11 |
 | **[Strive Solutions](strive-solutions.org)** | **[Culture and Belonging Intern](https://jobright.ai/jobs/info/6b1cc2b3be37db81c2bc940d?utm_campaign=1054&utm_source=git)** | North Liberty, IA, United States | On Site | Dec 11 |
 | ↳ | **[Total Rewards Intern](https://jobright.ai/jobs/info/6b1cc2acbe37db81c2bc9409?utm_campaign=1054&utm_source=git)** | North Liberty, IA, United States | On Site | Dec 11 |
 | ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1cc2a390b92e4d0cd58942?utm_campaign=1054&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 11 |
@@ -101,9 +102,9 @@ For a complete list, click the following sortable link below:
 | **[Hilb Group](http://hilbgroup.com)** | **[Property & Casualty and Benefits Intern](https://jobright.ai/jobs/info/6ad2954c810010ec72f58d97?utm_campaign=1054&utm_source=git)** | Irmo, SC, United States | On Site | Dec 11 |
 | **[Feldco Windows, Siding, Doors and Roofing](http://4feldco.com)** | **[HR Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c0c804818b9566e318412?utm_campaign=1054&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 11 |
 | **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ae51718fb2cd420ace5ca60?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 11 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c1?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 11 |
+| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 11 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af388687c81de7a524c0a39?utm_campaign=1054&utm_source=git)** | Shelton, CT, United States | On Site | Dec 11 |
 | **[Vertex Pharmaceuticals](http://www.vrtx.com)** | **[Spring 2027 Co-op, Business Process Excellence, HR Transformation](https://jobright.ai/jobs/info/6ac70202744463a18c9309f2?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Dec 11 |
 | **[Corning Museum of Glass](http://www.cmog.org)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b10500e2359c0f0a54ea477?utm_campaign=1054&utm_source=git)** | Corning, NY, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[TIAA](https://www.tiaa.org)** | **[2027 Early Talent Internship: Nuveen Operations](https://jobright.ai/jobs/info/6b1b358849662caa721b0af3?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 10 |
 | ↳ | **[2027 Early Talent Internship: Nuveen Operations](https://jobright.ai/jobs/info/6b1b35818a4d453428b00a37?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
 | ↳ | **[2027 Early Talent Internship: Nuveen Operations](https://jobright.ai/jobs/info/6b1b357e8a4d453428b00a36?utm_campaign=1054&utm_source=git)** | Iselin, NJ, United States | Hybrid | Dec 10 |
-| **[Mayhill Hospital](https://mayhillhospital.com)** | **[Human Resources - Student Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b31be1cfd1407e7fe152a?utm_campaign=1054&utm_source=git)** | New Orleans, Louisiana, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
