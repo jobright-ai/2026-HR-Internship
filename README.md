@@ -57,6 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AutoNation Mobile Service](https://www.repairsmith.com/)** | **[Human Resources Intern Summer 2027](https://jobright.ai/jobs/info/6b2050885db7d5b78193ba98?utm_campaign=1054&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 14 |
+| **[Overbrook School for the Blind](http://www.obs.org/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0dd9a84ecd54c2a7ecb69f?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 14 |
+| **[Stratagem One](stratagemone.com)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b204f08e336e7f922a2c58c?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
+| **[Cardata](http://www.cardata.co)** | **[People & Culture Coordinator (Internship)](https://jobright.ai/jobs/info/6b204e11e336e7f922a2c53d?utm_campaign=1054&utm_source=git)** | Canada | Remote | Dec 14 |
+| **[Emterra Group](https://www.emterra.ca)** | **[Human Resources Student](https://jobright.ai/jobs/info/6b204b9622255db1d5b2acb2?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 14 |
+| **[City of South Bend](https://southbendin.gov/board/redevelopment-commission/)** | **[Intern - Diversity & Inclusion](https://jobright.ai/jobs/info/6b204a40a3e8a71b2c7df8b6?utm_campaign=1054&utm_source=git)** | South Bend, IN, United States | On Site | Dec 14 |
 | **[Cemstone](https://cemstone.com/)** | **[Human Resources Internship - Summer 2027 / Company Hiring](https://jobright.ai/jobs/info/6b2047efa3e8a71b2c7df804?utm_campaign=1054&utm_source=git)** | Ramsey County, MN, United States | On Site | Dec 14 |
 | **[Inter Miami CF and Nu Stadium](https://www.intermiamicf.com)** | **[Intern, Communications / Sprint Season](https://jobright.ai/jobs/info/6b2046e1a3e8a71b2c7df775?utm_campaign=1054&utm_source=git)** | Miami, FL, United States | On Site | Dec 14 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern - Summer 2027](https://jobright.ai/jobs/info/6b2044e45db7d5b78193b684?utm_campaign=1054&utm_source=git)** | St. Catharines, ON, Canada | On Site | Dec 14 |
@@ -86,8 +92,8 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)](https://jobright.ai/jobs/info/6b200e2ccc9b43b09beb3722?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[City of Seattle](http://www.seattle.gov/)** | **[HR Business Partner Intern (Graduate)](https://jobright.ai/jobs/info/6b2010298c0267a494462486?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
 | ↳ | **[Utility Account Services Intern](https://jobright.ai/jobs/info/6b20062be8907145b65b4a9f?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
-| **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
-| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
+| **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
+| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
 | ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a615a19886486676274b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Fair Oaks Foods](https://www.fairoaksfarms.com)** | **[HR Operations Intern](https://jobright.ai/jobs/info/6b1fe4c18c0267a494461c78?utm_campaign=1054&utm_source=git)** | Pleasant Prairie, WI, United States | On Site | Dec 14 |
 | **[SEPHORA](https://www.sephora.com)** | **[Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b1fad86a3e8a71b2c7dd675?utm_campaign=1054&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
@@ -137,8 +143,8 @@ For a complete list, click the following sortable link below:
 | **[Hyster-Yale Materials Handling](http://www.hyster-yale.com)** | **[Summer 2027 Human Resource & Communications Intern](https://jobright.ai/jobs/info/6ae4cfc1eab1f9673097d018?utm_campaign=1054&utm_source=git)** | Greenville, NC, United States | On Site | Dec 13 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Intern - Stamford, CT](https://jobright.ai/jobs/info/6ae5f4c1fb2cd420ace5f8f8?utm_campaign=1054&utm_source=git)** | Stamford, CT, United States | On Site | Dec 12 |
 | **[Strive Solutions](strive-solutions.org)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1e0c9c959ce4f699bfe03f?utm_campaign=1054&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 12 |
-| **[FlatironDragados](https://www.fdcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6af36a20769e9374033c62bc?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 12 |
-| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6a8e0c0b581f2d7bfdfeac60?utm_campaign=1054&utm_source=git)** | Concord, CA, United States | On Site | Dec 12 |
+| **[FlatironDragados](https://www.fdcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6a8e0c0b581f2d7bfdfeac60?utm_campaign=1054&utm_source=git)** | Concord, CA, United States | On Site | Dec 12 |
+| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6af36a20769e9374033c62bc?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 12 |
 | **[SWBC](https://www.swbc.com)** | **[HR Staffing Intern (Onsite)](https://jobright.ai/jobs/info/6a73623732ebbc14ffb4e8e3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 12 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship](https://jobright.ai/jobs/info/6b00e935df73191d2e6af917?utm_campaign=1054&utm_source=git)** | Spring, TX, United States | On Site | Dec 12 |
 | ↳ | **[Management Trainee Summer Internship](https://jobright.ai/jobs/info/6b1d86ee5ce7b69084d9ff9c?utm_campaign=1054&utm_source=git)** | Katy, TX, United States | On Site | Dec 12 |
@@ -150,11 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Internship - Edwardsville, IL](https://jobright.ai/jobs/info/6ae389bbd7424a2a828e0a97?utm_campaign=1054&utm_source=git)** | Glen Carbon, IL, United States | On Site | Dec 12 |
 | **[Johns Manville](http://www.jm.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ac8f184d4a5a0370740fde1?utm_campaign=1054&utm_source=git)** | Waterville, OH, United States | On Site | Dec 12 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer Internship 2027 - Management Trainee](https://jobright.ai/jobs/info/6aa9e8f63387a3d9b67d7dc9?utm_campaign=1054&utm_source=git)** | Kingston, ON, Canada | On Site | Dec 12 |
-| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29539c4290cef1412bbbc?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 12 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 12 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 12 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af388687c81de7a524c0a39?utm_campaign=1054&utm_source=git)** | Shelton, CT, United States | On Site | Dec 12 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c1?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 12 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad2954925289a0b3bf578bc?utm_campaign=1054&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 12 |
-| **[Etched](https://www.etched.com)** | **[People Operations Intern](https://jobright.ai/jobs/info/6aab4d674be87a72913a4054?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 12 |
+| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad2954925289a0b3bf578bc?utm_campaign=1054&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 12 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
