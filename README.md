@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AMOREPACIFIC](https://www.apgroup.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a62a9e207e15f1ab0e47884?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
+| ↳ | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6ae9f2702b0b1eb5805b5092?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
+| **[ATI Worksite Solutions](https://www.atiworksitesolutions.com/)** | **[Skill Bridge - Worksite Solutions Based Internship](https://jobright.ai/jobs/info/6a78c63ca26ccc369f8390de?utm_campaign=1054&utm_source=git)** | Greater Chicago Area, United States | On Site | Dec 15 |
+| **[Newrez](https://www.newrez.com)** | **[2027 Summer Internship – HR Benefits](https://jobright.ai/jobs/info/6a95ac4cf28891320e85d155?utm_campaign=1054&utm_source=git)** | Coppell, TX, United States | On Site | Dec 15 |
 | **[Leslie's](https://lesliespool.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b218d71232bf49fe2e732d7?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 15 |
 | **[McLarty Auto Group](https://www.mclartyauto.com/)** | **[Part-Time Human Resource Specialist or Intern](https://jobright.ai/jobs/info/6b218d0b3313803f2057e9fb?utm_campaign=1054&utm_source=git)** | Columbia, MO, United States | On Site | Dec 15 |
 | **[Airbus](https://us.airbus.com)** | **[Long-term Internship - Human Resources](https://jobright.ai/jobs/info/6b20bb83a3e8a71b2c7e174b?utm_campaign=1054&utm_source=git)** | Grand Prairie, TX, United States | On Site | Dec 15 |
@@ -72,6 +76,7 @@ For a complete list, click the following sortable link below:
 | **[Versiti Blood Center of Illinois](https://www.versiti.org/)** | **[Summer 2027 Student Internship - HR/Talent Development](https://jobright.ai/jobs/info/6b215fa97f1a1669054ce755?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 15 |
 | **[Tractor Supply Company](http://www.tractorsupply.com/)** | **[Distribution Center HR Intern / Waverly, NE / Summer 2027 Job Details / Tractor Supply Company](https://jobright.ai/jobs/info/6abd41f8372c01f6cd71f4be?utm_campaign=1054&utm_source=git)** | Waverly, NE, United States | On Site | Dec 15 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[HR Service Center/Payroll Intern (Summer, 2027)](https://jobright.ai/jobs/info/6b216ff53e9ec7da8310a3d7?utm_campaign=1054&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 15 |
+| **[MIRATECH](http://www.miratechcorp.com)** | **[HR Internship (Summer 2027)](https://jobright.ai/jobs/info/6aafe242de327d3e210d71d1?utm_campaign=1054&utm_source=git)** | Tulsa, OK, United States | On Site | Dec 15 |
 | **[Wilder](https://www.wilder.org)** | **[Volunteer Engagement and Events Intern](https://jobright.ai/jobs/info/6b0f0ef09494bbeafd9afec9?utm_campaign=1054&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 15 |
 | **[Trinity Church NYC](https://trinitywallstreet.org/)** | **[Leadership Development Intern](https://jobright.ai/jobs/info/6b21638e3313803f2057c6e3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[ASML](https://www.asml.com)** | **[Internship – Community and Employee Engagement](https://jobright.ai/jobs/info/6ae919d403f4a1104b259c44?utm_campaign=1054&utm_source=git)** | Chandler, AZ, United States | On Site | Dec 15 |
@@ -103,7 +108,7 @@ For a complete list, click the following sortable link below:
 | **[Culver Franchising System, LLC](http://www.culvers.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b0de8a72899ca384738b7df?utm_campaign=1054&utm_source=git)** | Prairie du Sac, Wisconsin, United States | On Site | Dec 14 |
 | **[Cemstone](https://cemstone.com/)** | **[Human Resources Internship - Summer 2027](https://jobright.ai/jobs/info/6b00862bdfa58e4c244dbe9e?utm_campaign=1054&utm_source=git)** | Mendota Heights, MN, United States | On Site | Dec 14 |
 | **[Westinghouse Electric Company](http://www.westinghousenuclear.com)** | **[Summer Intern - Human Resources](https://jobright.ai/jobs/info/6b2160a5232bf49fe2e70d96?utm_campaign=1054&utm_source=git)** | Hopkins, South Carolina, United States | On Site | Dec 14 |
-| **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053458c0267a494463c1b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
+| **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053638c0267a494463c30?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
 | **[PADNOS](http://padnos.com)** | **[HR Intern](https://jobright.ai/jobs/info/6b2166ad7f1a1669054cea5b?utm_campaign=1054&utm_source=git)** | Howell, MI, United States | On Site | Dec 14 |
 | **[Amcor](http://www.amcor.com/)** | **[HR Intern - Talent](https://jobright.ai/jobs/info/6aea5ae1897466e69e31e3d8?utm_campaign=1054&utm_source=git)** | Oshkosh, WI, United States | On Site | Dec 14 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[Intern (Year-round) - Medicare Advantage Servicing](https://jobright.ai/jobs/info/6b2044184ae9a950287bc71c?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | On Site | Dec 14 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[JerseySTEM](https://www.jerseystem.org)** | **[HUCA909: Human Resources Intern](https://jobright.ai/jobs/info/6b202b7e8c0267a494462e76?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Labour Relations Compliance and Non-Ops - Relations de travail Conformité et Exploitation non ops](https://jobright.ai/jobs/info/6b2029d70f54700d3388da49?utm_campaign=1054&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
 | ↳ | **[Intern-Stage HR Center - Centre RH](https://jobright.ai/jobs/info/6b2029d4b85f755e2216d487?utm_campaign=1054&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
-| ↳ | **[Intern-Stage Benefit - Avantages sociaux](https://jobright.ai/jobs/info/6b2029cc4ae9a950287bbe3d?utm_campaign=1054&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 14 |
-| **[Emerson](http://www.emerson.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2015da8c0267a49446260d?utm_campaign=1054&utm_source=git)** | Round Rock, TX, United States | Hybrid | Dec 14 |
-| **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Talent Acquisition, North America](https://jobright.ai/jobs/info/6b1ff439b60c288f0739a865?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
-| **[RBC](https://www.rbc.com)** | **[2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)](https://jobright.ai/jobs/info/6b200e2ccc9b43b09beb3722?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern - Waterbury/Watertown/Naugatuck, CT](https://jobright.ai/jobs/info/6ac97288c3a8af9c54a0acc8?utm_campaign=1054&utm_source=git)** | Waterbury, CT, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
