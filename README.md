@@ -57,7 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Impact Rentals](https://www.RentImpact.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1c644c4818b9566e319e29?utm_campaign=1054&utm_source=git)** | Buford, GA, United States | On Site | Dec 14 |
+| **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053458c0267a494463c1b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
+| **[Impact Rentals](https://www.RentImpact.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b20c939cc9b43b09beb6aeb?utm_campaign=1054&utm_source=git)** | Buford, GA, United States | On Site | Dec 14 |
 | **[H&K Group, Inc.](http://hkgroup.com)** | **[Field/Safety Internship](https://jobright.ai/jobs/info/6b202c8f999440b862fdb001?utm_campaign=1054&utm_source=git)** | Skippack, PA, United States | On Site | Dec 14 |
 | **[Amcor](http://www.amcor.com/)** | **[HR Intern - Talent](https://jobright.ai/jobs/info/6aea5ae1897466e69e31e3d8?utm_campaign=1054&utm_source=git)** | Oshkosh, WI, United States | On Site | Dec 14 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[Intern (Year-round) - Medicare Advantage Servicing](https://jobright.ai/jobs/info/6b2044184ae9a950287bc71c?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | On Site | Dec 14 |
@@ -113,8 +114,8 @@ For a complete list, click the following sortable link below:
 | **[City of Seattle](http://www.seattle.gov/)** | **[HR Business Partner Intern (Graduate)](https://jobright.ai/jobs/info/6b2010298c0267a494462486?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
 | **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2062100f54700d3388ee41?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
-| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a615a19886486676274b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
+| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Fair Oaks Foods](https://www.fairoaksfarms.com)** | **[HR Operations Intern](https://jobright.ai/jobs/info/6b1fe4c18c0267a494461c78?utm_campaign=1054&utm_source=git)** | Pleasant Prairie, WI, United States | On Site | Dec 14 |
 | **[SEPHORA](https://www.sephora.com)** | **[Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b1fad86a3e8a71b2c7dd675?utm_campaign=1054&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
 | **[Belkin](http://www.belkin.com)** | **[People Team Intern](https://jobright.ai/jobs/info/6a307487afabbe533fb8b311?utm_campaign=1054&utm_source=git)** | El Segundo, United States of America | On Site | Dec 14 |
@@ -122,9 +123,8 @@ For a complete list, click the following sortable link below:
 | **[Hexion Inc.](https://www.hexion.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1fafd14ae9a950287ba782?utm_campaign=1054&utm_source=git)** | Columbus, OH, United States | On Site | Dec 14 |
 | **[Scotiabank](https://www.scotiabank.com)** | **[Velocity - GWO - GBM Onboarding Internship/Co-op (12-Month) - Fall 2027](https://jobright.ai/jobs/info/6b1f7b02cc9b43b09beb266d?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Summer Paid Internship - (MULTIPLE DIVISONS)  2027](https://jobright.ai/jobs/info/6b06028945a65b5da366d86f?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 14 |
-| **[JD.COM](http://corporate.jd.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6b0e56f19239b387cae19275?utm_campaign=1054&utm_source=git)** | Middlesex County, New Jersey, United States | On Site | Dec 14 |
 | **[Lockton](https://global.lockton.com)** | **[Summer Associate 2027 People Solutions - Alabama, Atlanta, Charlotte, Florida](https://jobright.ai/jobs/info/6a74b408972ac843c6996a25?utm_campaign=1054&utm_source=git)** | Alabama, United States | On Site | Dec 14 |
-| **[IPG](http://www.itape.com/)** | **[Human Resources Intern - Part-Time](https://jobright.ai/jobs/info/6a81466619ce4e6e9d9436b0?utm_campaign=1054&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 13 |
+| **[IPG](http://www.itape.com/)** | **[Human Resources Intern - Part-Time](https://jobright.ai/jobs/info/6b1f91d7b60c288f07399eff?utm_campaign=1054&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 13 |
 | **[IBA](https://www.iba-worldwide.com)** | **[High School Intern (People & HR)](https://jobright.ai/jobs/info/6b206dae8c0267a4944645b2?utm_campaign=1054&utm_source=git)** | Herndon, VA, United States | On Site | Dec 13 |
 | **[Coach](https://uk.coach.com)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b201fd14ae9a950287bbae6?utm_campaign=1054&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[ADMINISTRATIVE INTERN (NON-CAREER) - HUMAN RESOURCES](https://jobright.ai/jobs/info/6b1080984594df9bdec1e569?utm_campaign=1054&utm_source=git)** | Long Beach, CA, United States | Hybrid | Dec 13 |
