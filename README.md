@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Impact Rentals](https://www.RentImpact.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1c644c4818b9566e319e29?utm_campaign=1054&utm_source=git)** | Buford, GA, United States | On Site | Dec 14 |
 | **[H&K Group, Inc.](http://hkgroup.com)** | **[Field/Safety Internship](https://jobright.ai/jobs/info/6b202c8f999440b862fdb001?utm_campaign=1054&utm_source=git)** | Skippack, PA, United States | On Site | Dec 14 |
 | **[Amcor](http://www.amcor.com/)** | **[HR Intern - Talent](https://jobright.ai/jobs/info/6aea5ae1897466e69e31e3d8?utm_campaign=1054&utm_source=git)** | Oshkosh, WI, United States | On Site | Dec 14 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[Intern (Year-round) - Medicare Advantage Servicing](https://jobright.ai/jobs/info/6b2044184ae9a950287bc71c?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | On Site | Dec 14 |
@@ -110,7 +111,7 @@ For a complete list, click the following sortable link below:
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Talent Acquisition, North America](https://jobright.ai/jobs/info/6b1ff439b60c288f0739a865?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)](https://jobright.ai/jobs/info/6b200e2ccc9b43b09beb3722?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[City of Seattle](http://www.seattle.gov/)** | **[HR Business Partner Intern (Graduate)](https://jobright.ai/jobs/info/6b2010298c0267a494462486?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
-| **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2062100f54700d3388ee41?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
+| **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053638c0267a494463c30?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
 | ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a615a19886486676274b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Spring 2027 Management Trainee Intern- Rockland County, NY](https://jobright.ai/jobs/info/6ae5f533d45dc30fb7d37f99?utm_campaign=1054&utm_source=git)** | Nanuet, NY, United States | On Site | Dec 13 |
 | ↳ | **[Summer 2027 Management Trainee Intern - North Providence/Pawtucket/Woonsocket/Johnston, RI](https://jobright.ai/jobs/info/6ac9729bc3a8af9c54a0acce?utm_campaign=1054&utm_source=git)** | North Providence, RI, United States | On Site | Dec 13 |
 | ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6aac738f3e3ce93970c7d9a4?utm_campaign=1054&utm_source=git)** | Upper Marlboro, MD, United States | On Site | Dec 13 |
-| **[BorgWarner](http://www.borgwarner.com)** | **[HR Intern](https://jobright.ai/jobs/info/6ae49789eab1f9673097b03a?utm_campaign=1054&utm_source=git)** | Arden, NC, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
