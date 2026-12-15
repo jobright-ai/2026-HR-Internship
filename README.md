@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Winthrop Crossing](winthropcrossing.us)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b20d9d18c0267a494465b94?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053458c0267a494463c1b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
 | **[Impact Rentals](https://www.RentImpact.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b20c939cc9b43b09beb6aeb?utm_campaign=1054&utm_source=git)** | Buford, GA, United States | On Site | Dec 14 |
 | **[H&K Group, Inc.](http://hkgroup.com)** | **[Field/Safety Internship](https://jobright.ai/jobs/info/6b202c8f999440b862fdb001?utm_campaign=1054&utm_source=git)** | Skippack, PA, United States | On Site | Dec 14 |
@@ -124,7 +125,7 @@ For a complete list, click the following sortable link below:
 | **[Scotiabank](https://www.scotiabank.com)** | **[Velocity - GWO - GBM Onboarding Internship/Co-op (12-Month) - Fall 2027](https://jobright.ai/jobs/info/6b1f7b02cc9b43b09beb266d?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Summer Paid Internship - (MULTIPLE DIVISONS)  2027](https://jobright.ai/jobs/info/6b06028945a65b5da366d86f?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 14 |
 | **[Lockton](https://global.lockton.com)** | **[Summer Associate 2027 People Solutions - Alabama, Atlanta, Charlotte, Florida](https://jobright.ai/jobs/info/6a74b408972ac843c6996a25?utm_campaign=1054&utm_source=git)** | Alabama, United States | On Site | Dec 14 |
-| **[IPG](http://www.itape.com/)** | **[Human Resources Intern - Part-Time](https://jobright.ai/jobs/info/6b1f91d7b60c288f07399eff?utm_campaign=1054&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 13 |
+| **[IPG](http://www.itape.com/)** | **[Human Resources Intern - Part-Time](https://jobright.ai/jobs/info/6a81466619ce4e6e9d9436b0?utm_campaign=1054&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 13 |
 | **[IBA](https://www.iba-worldwide.com)** | **[High School Intern (People & HR)](https://jobright.ai/jobs/info/6b206dae8c0267a4944645b2?utm_campaign=1054&utm_source=git)** | Herndon, VA, United States | On Site | Dec 13 |
 | **[Coach](https://uk.coach.com)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b201fd14ae9a950287bbae6?utm_campaign=1054&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[ADMINISTRATIVE INTERN (NON-CAREER) - HUMAN RESOURCES](https://jobright.ai/jobs/info/6b1080984594df9bdec1e569?utm_campaign=1054&utm_source=git)** | Long Beach, CA, United States | Hybrid | Dec 13 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6ac91403fe8f33a85d5021e9?utm_campaign=1054&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 13 |
 | ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6aac73c82e757fcb5c8b5a0d?utm_campaign=1054&utm_source=git)** | Fredericksburg, VA, United States | On Site | Dec 13 |
 | ↳ | **[Spring 2027 Management Trainee Intern- Rockland County, NY](https://jobright.ai/jobs/info/6ae5f533d45dc30fb7d37f99?utm_campaign=1054&utm_source=git)** | Nanuet, NY, United States | On Site | Dec 13 |
-| ↳ | **[Summer 2027 Management Trainee Intern - North Providence/Pawtucket/Woonsocket/Johnston, RI](https://jobright.ai/jobs/info/6ac9729bc3a8af9c54a0acce?utm_campaign=1054&utm_source=git)** | North Providence, RI, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
