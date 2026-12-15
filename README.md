@@ -57,6 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[County of Sonoma](https://sonomacounty.ca.gov/)** | **[Human Services Job Link Intern](https://jobright.ai/jobs/info/6b21006acc9b43b09beb72b6?utm_campaign=1054&utm_source=git)** | Santa Rosa, CA, United States | On Site | Dec 15 |
+| **[Culver's Restaurants](https://www.culvers.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b20ff410f54700d33890b09?utm_campaign=1054&utm_source=git)** | Prairie du Sac, WI, United States | On Site | Dec 15 |
+| **[Border States](https://www.borderstates.com)** | **[Corporate Intern - Human Resources - Talent Management](https://jobright.ai/jobs/info/6afe48010cde47528ec1372c?utm_campaign=1054&utm_source=git)** | Fargo, ND, United States | On Site | Dec 15 |
+| **[Miratech](http://www.miratechgroup.com/)** | **[HR Internship (Summer 2027)](https://jobright.ai/jobs/info/6b20f529e8907145b65b8526?utm_campaign=1054&utm_source=git)** | Tulsa, OK, United States | On Site | Dec 15 |
+| **[Culver Franchising System, LLC](http://www.culvers.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b0de8a72899ca384738b7df?utm_campaign=1054&utm_source=git)** | Prairie du Sac, Wisconsin, United States | On Site | Dec 14 |
+| **[Cemstone](https://cemstone.com/)** | **[Human Resources Internship - Summer 2027](https://jobright.ai/jobs/info/6b00862bdfa58e4c244dbe9e?utm_campaign=1054&utm_source=git)** | Mendota Heights, MN, United States | On Site | Dec 14 |
 | **[Winthrop Crossing](winthropcrossing.us)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b20d9d18c0267a494465b94?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2053458c0267a494463c1b?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
 | **[Impact Rentals](https://www.RentImpact.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b20c939cc9b43b09beb6aeb?utm_campaign=1054&utm_source=git)** | Buford, GA, United States | On Site | Dec 14 |
@@ -112,11 +118,10 @@ For a complete list, click the following sortable link below:
 | **[Advanced Behavioral Health Inc.](https://www.abhmaryland.com/)** | **[HR Internship (Spring 2027)](https://jobright.ai/jobs/info/6ae8a94e061d6d7ff3d7baf1?utm_campaign=1054&utm_source=git)** | Frederick, MD, United States | On Site | Dec 14 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Talent Acquisition, North America](https://jobright.ai/jobs/info/6b1ff439b60c288f0739a865?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)](https://jobright.ai/jobs/info/6b200e2ccc9b43b09beb3722?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[City of Seattle](http://www.seattle.gov/)** | **[HR Business Partner Intern (Graduate)](https://jobright.ai/jobs/info/6b2010298c0267a494462486?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
 | **[Segal](https://www.segalco.com)** | **[CUBS Interns](https://jobright.ai/jobs/info/6b2062100f54700d3388ee41?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
-| **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
-| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
+| **[Honeywell Technologies](http://www.honeywell.com)** | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1f70405db7d5b7819391d7?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 14 |
 | ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a615a19886486676274b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
+| ↳ | **[Future HR Leaders - Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a5ccd96ad228f126286b?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Fair Oaks Foods](https://www.fairoaksfarms.com)** | **[HR Operations Intern](https://jobright.ai/jobs/info/6b1fe4c18c0267a494461c78?utm_campaign=1054&utm_source=git)** | Pleasant Prairie, WI, United States | On Site | Dec 14 |
 | **[SEPHORA](https://www.sephora.com)** | **[Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b1fad86a3e8a71b2c7dd675?utm_campaign=1054&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
 | **[Belkin](http://www.belkin.com)** | **[People Team Intern](https://jobright.ai/jobs/info/6a307487afabbe533fb8b311?utm_campaign=1054&utm_source=git)** | El Segundo, United States of America | On Site | Dec 14 |
@@ -142,7 +147,6 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern - Chambersburg](https://jobright.ai/jobs/info/6aca61aaddd23cce28a0c372?utm_campaign=1054&utm_source=git)** | Chambersburg, PA, United States | On Site | Dec 13 |
 | ↳ | **[Spring 2027 Management Trainee Intern- Bronx, NY](https://jobright.ai/jobs/info/6ac91e23c3a8af9c54a09368?utm_campaign=1054&utm_source=git)** | Bronx, NY, United States | On Site | Dec 13 |
 | ↳ | **[Summer 2027 Management Trainee Intern - North Kingstown/Middletown Rhode Island](https://jobright.ai/jobs/info/6ac9727cfcdafb60c6a4c6c2?utm_campaign=1054&utm_source=git)** | North Kingstown, RI, United States | On Site | Dec 13 |
-| **[Culver Franchising System, LLC](http://www.culvers.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b0de8a72899ca384738b7df?utm_campaign=1054&utm_source=git)** | Prairie du Sac, Wisconsin, United States | On Site | Dec 13 |
 | **[WuXi Biologics](https://www.wuxibiologics.com/)** | **[Recruitment Coordinator Intern](https://jobright.ai/jobs/info/6b1a47e7857c8513ea4d458b?utm_campaign=1054&utm_source=git)** | Cranbury, NJ, United States | Hybrid | Dec 13 |
 | **[Blast Cleaning Technologies, Inc.](http://bct-us.com)** | **[HR Intern](https://jobright.ai/jobs/info/6b1ee93975a7562d00860560?utm_campaign=1054&utm_source=git)** | West Allis, WI, United States | On Site | Dec 13 |
 | **[FlatironDragados](https://www.fdcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ac7cd760e573df8adc744e9?utm_campaign=1054&utm_source=git)** | Chino, CA, United States | On Site | Dec 13 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[GlobalFoundries](https://gf.com/)** | **[Commercial Onboarding & Enablement Intern (Summer 2027)](https://jobright.ai/jobs/info/6b120559cb4e76ecee63d865?utm_campaign=1054&utm_source=git)** | Austin, TX, United States | On Site | Dec 13 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern - Lancaster](https://jobright.ai/jobs/info/6aad71020ebc8fb2313e98f0?utm_campaign=1054&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 13 |
 | ↳ | **[Management Trainee Summer Internship](https://jobright.ai/jobs/info/6b00f430df73191d2e6afddf?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 13 |
-| ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6ac916d9c3a8af9c54a09097?utm_campaign=1054&utm_source=git)** | Temple Hills, MD, United States | On Site | Dec 13 |
-| ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6ac91403fe8f33a85d5021e9?utm_campaign=1054&utm_source=git)** | Alexandria, VA, United States | On Site | Dec 13 |
-| ↳ | **[Management Trainee Internship](https://jobright.ai/jobs/info/6aac73c82e757fcb5c8b5a0d?utm_campaign=1054&utm_source=git)** | Fredericksburg, VA, United States | On Site | Dec 13 |
-| ↳ | **[Spring 2027 Management Trainee Intern- Rockland County, NY](https://jobright.ai/jobs/info/6ae5f533d45dc30fb7d37f99?utm_campaign=1054&utm_source=git)** | Nanuet, NY, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
