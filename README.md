@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Soven Developer](https://sovendeveloper.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b250a936b78cb6383702e9c?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 18 |
+| **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[2027 Summer Intern - Human Resources](https://jobright.ai/jobs/info/6a96dcde246d697dcee019c2?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 18 |
 | **[SageSure](https://www.sagesure.com)** | **[Intern (Learning & Culture)](https://jobright.ai/jobs/info/6b119421ffcc4a68edc4f447?utm_campaign=1054&utm_source=git)** | Jersey City, NJ, United States | On Site | Dec 18 |
 | **[Corsair](http://www.corsair.com)** | **[HR Analytics Intern](https://jobright.ai/jobs/info/6b24ef7d8adab3bec5606b83?utm_campaign=1054&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6b24ef7a9fd720ee2277af9e?utm_campaign=1054&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
@@ -131,15 +133,15 @@ For a complete list, click the following sortable link below:
 | **[Cardata](http://www.cardata.co)** | **[People & Culture Coordinator (Internship)](https://jobright.ai/jobs/info/6b204e11e336e7f922a2c53d?utm_campaign=1054&utm_source=git)** | Canada | Remote | Dec 17 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Information Systems (HRIS)](https://jobright.ai/jobs/info/6b2101410f54700d33890c99?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 17 |
 | **[Stratolaunch](https://www.stratolaunch.com/)** | **[People Team Intern- Summer 2027](https://jobright.ai/jobs/info/6ae9f53fa291a1db4de264b2?utm_campaign=1054&utm_source=git)** | Mojave, CA, United States | On Site | Dec 17 |
-| **[Mountaire Farms](http://www.mountaire.com)** | **[Human Resources - Information Systems Intern](https://jobright.ai/jobs/info/6a9626574c22023a079386b2?utm_campaign=1054&utm_source=git)** | Millsboro, DE, United States | On Site | Dec 17 |
-| **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6b1ad2f149662caa721adbd1?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 17 |
+| **[Mountaire Farms](http://www.mountaire.com)** | **[Human Resources - Information Systems Intern](https://jobright.ai/jobs/info/6a9623769fcec54423731a86?utm_campaign=1054&utm_source=git)** | Millsboro, DE, United States | On Site | Dec 17 |
+| **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op](https://jobright.ai/jobs/info/6b1af5be1cfd1407e7fdf685?utm_campaign=1054&utm_source=git)** | Henderson, NV, United States | On Site | Dec 17 |
 | ↳ | **[2027 Spring Human Resources Co-op](https://jobright.ai/jobs/info/6b1aff0bcff1146cbfb48fd0?utm_campaign=1054&utm_source=git)** | Toronto, OH, United States | On Site | Dec 17 |
-| ↳ | **[Human Resources Co-Op](https://jobright.ai/jobs/info/6b1af5be1cfd1407e7fdf685?utm_campaign=1054&utm_source=git)** | Henderson, NV, United States | On Site | Dec 17 |
+| ↳ | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6b1ad2f149662caa721adbd1?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 17 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL TALENT DEVELOPMENT AGGREGATES](https://jobright.ai/jobs/info/6b074c13fbcb892eea5e22ba?utm_campaign=1054&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 17 |
 | **[Goldman Sachs](https://www.goldmansachs.com)** | **[2027, Americas, Returnship Program, Dallas, Compliance, Seasonal Intern](https://jobright.ai/jobs/info/6b23b708426e365208321a6b?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 17 |
 | **[Fast Enterprises, LLC](http://www.fastenterprises.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6aeb6f6382f0ac0774439b3a?utm_campaign=1054&utm_source=git)** | Centennial, CO, United States | On Site | Dec 17 |
-| **[Interfor](http://www.interfor.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ab6f0953a2ec87116e24b56?utm_campaign=1054&utm_source=git)** | Chase, British Columbia, Canada | On Site | Dec 17 |
-| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6aea3ecf440b469a1c0ac184?utm_campaign=1054&utm_source=git)** | Perry, GA, United States | On Site | Dec 17 |
+| **[Interfor](http://www.interfor.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6aea3ecf440b469a1c0ac184?utm_campaign=1054&utm_source=git)** | Perry, GA, United States | On Site | Dec 17 |
+| ↳ | **[Human Resources Intern](https://jobright.ai/jobs/info/6ab6f0953a2ec87116e24b56?utm_campaign=1054&utm_source=git)** | Chase, British Columbia, Canada | On Site | Dec 17 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b23c9f8e1324869ae9faf25?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | On Site | Dec 17 |
 | **[PS Logistics](https://www.pslogistics.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6af3898810c7aed77861b8b0?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 17 |
 | **[Oakland County, Michigan Government](https://www.oakgov.com/)** | **[College Intern- HR Learning & Engagement](https://jobright.ai/jobs/info/6b23cf07d32cd76f641e3f08?utm_campaign=1054&utm_source=git)** | Waterford, MI, United States | On Site | Dec 17 |
@@ -153,8 +155,6 @@ For a complete list, click the following sortable link below:
 | **[RF-SMART](http://rfsmart.com/)** | **[Human Resource Intern - Summer 2027](https://jobright.ai/jobs/info/6accfdc4d113c967e3c7b860?utm_campaign=1054&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 17 |
 | **[Warner Music Group](http://www.wmg.com)** | **[Spring 2027 WMG Emerging Talent Associate Program (Global Sync)](https://jobright.ai/jobs/info/6affa534b47661ae4a62e7f5?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 17 |
 | **[Seven Research](https://sevenresearch.com)** | **[People Operations Associate - Intern](https://jobright.ai/jobs/info/6ad9680d54bbabbab070f418?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
+| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring 2027 Internship](https://jobright.ai/jobs/info/6a96ae72b22f636c81413742?utm_campaign=1054&utm_source=git)** | Santa Cruz, CA, United States | On Site | Dec 17 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Public Health nonprofit - Volunteer Recruiter](https://jobright.ai/jobs/info/6b2381684f423626a864987d?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 16 |
-| **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - Dallas-Fort Worth Region 2026 – 2027](https://jobright.ai/jobs/info/6b232fb7714c4b0694cf2c0f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 16 |
-| **[PIM Brands](https://pimbrands.com)** | **[HR Intern](https://jobright.ai/jobs/info/6b2461c1d32cd76f641e843a?utm_campaign=1054&utm_source=git)** | Somerset, New Jersey, United States | On Site | Dec 16 |
-| **[North American Lighting, Inc.](http://www.nal.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b240b40155d4348d2e2b60b?utm_campaign=1054&utm_source=git)** | Muscle Shoals, AL, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
