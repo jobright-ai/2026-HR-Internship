@@ -57,27 +57,29 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2714d76b78cb638370b29e?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2713b68adab3bec560f476?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Jack Henry](http://www.jackhenry.com)** | **[HR Business Technology & AI Innovation Intern (Summer 2027)](https://jobright.ai/jobs/info/6b274bddb389ac6326ac709a?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 19 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, Golf](https://jobright.ai/jobs/info/6b270b7e095adb918528ae24?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b270b7f095adb918528ae25?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b270b8f8adab3bec560f19c?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b270b7f095adb918528ae25?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b270b8814df4cb6e63ca592?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern – Human Resources](https://jobright.ai/jobs/info/6aa4c381a77a53f5a156df40?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 19 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2706bf8c05d77f4126abba?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Golf](https://jobright.ai/jobs/info/6b2706b16b78cb638370ad8d?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 19 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Golf](https://jobright.ai/jobs/info/6b2706b16b78cb638370ad8d?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2706bf8c05d77f4126abba?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage HR Center - Centre RH](https://jobright.ai/jobs/info/6b26d2378c05d77f4126a664?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Dec 19 |
 | ↳ | **[Intern-Stage People Analytics - Analytique des personnes](https://jobright.ai/jobs/info/6b26d22d8c05d77f4126a661?utm_campaign=1054&utm_source=git)** | Quebec, Canada | On Site | Dec 19 |
 | **[SLB](https://www.slb.com)** | **[HR Compliance Student Intern](https://jobright.ai/jobs/info/6b26d21b14df4cb6e63c9e32?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 19 |
 | **[Piper Sandler](https://pipersandler.com)** | **[Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT](https://jobright.ai/jobs/info/6b25e55714df4cb6e63c7d7c?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
 | **[City of New York](http://www1.nyc.gov)** | **[College Aide - Employee Relations Intern](https://jobright.ai/jobs/info/6b26c5ef8c05d77f4126a50a?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Paradies Lagardère](https://www.paradieslagardere.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6ad2483883ada13a9da049b3?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 19 |
-| **[Regal Rexnord](https://www.regalrexnord.com)** | **[Human Resources Summer Intern](https://jobright.ai/jobs/info/6a970427d13b4819f39de814?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 19 |
+| **[Regal Rexnord](https://www.regalrexnord.com)** | **[Human Resources Summer Intern](https://jobright.ai/jobs/info/6a97086e246d697dcee02fa4?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 19 |
 | **[Xometry](https://www.xometry.com)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b130e5a64a918e3999f7de5?utm_campaign=1054&utm_source=git)** | North Bethesda, MD, United States | Hybrid | Dec 19 |
 | ↳ | **[Talent Operations Intern](https://jobright.ai/jobs/info/6b130b2a1d0a5ca530b40197?utm_campaign=1054&utm_source=git)** | North Bethesda, MD, United States | Hybrid | Dec 19 |
 | ↳ | **[Talent Management Intern](https://jobright.ai/jobs/info/6b130db01d0a5ca530b40309?utm_campaign=1054&utm_source=git)** | North Bethesda, MD, United States | Hybrid | Dec 19 |
-| **[Skanska](http://skanska.com)** | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dec9ae51a1e18a240af90?utm_campaign=1054&utm_source=git)** | Queens, NY, United States | On Site | Dec 19 |
-| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dfd13e51a1e18a240b53e?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Dec 19 |
+| **[Skanska](http://skanska.com)** | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dfd13e51a1e18a240b53e?utm_campaign=1054&utm_source=git)** | Waltham, MA, United States | On Site | Dec 19 |
 | ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdaecfd29770753881f?utm_campaign=1054&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Dec 19 |
+| ↳ | **[EH&S Summer 2027 Intern](https://jobright.ai/jobs/info/6a7dec9ae51a1e18a240af90?utm_campaign=1054&utm_source=git)** | Queens, NY, United States | On Site | Dec 19 |
 | **[NYC Department of Citywide Administrative Services](https://linktr.ee/nycdcas)** | **[College Aide - Employee Relations Intern](https://jobright.ai/jobs/info/6b26b78814df4cb6e63c9a21?utm_campaign=1054&utm_source=git)** | New York City metropolitan area, United States | On Site | Dec 19 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship](https://jobright.ai/jobs/info/6ab58d8ab3db59402d0fd889?utm_campaign=1054&utm_source=git)** | Pearland, TX, United States | On Site | Dec 19 |
 | ↳ | **[Summer 2027 Management Trainee Intern - Fayetteville, NC](https://jobright.ai/jobs/info/6ad23e7525289a0b3bf551d5?utm_campaign=1054&utm_source=git)** | Fayetteville, NC, United States | On Site | Dec 19 |
@@ -106,15 +108,13 @@ For a complete list, click the following sortable link below:
 | **[True Rx Health Strategists](http://www.truerx.com/)** | **[People & Culture Intern](https://jobright.ai/jobs/info/6afcb793e0cdcfc91142ee52?utm_campaign=1054&utm_source=git)** | Washington, Indiana, United States | Hybrid | Dec 18 |
 | **[TELUS](http://www.telus.com)** | **[Internship Defined Benefit Pension Administration](https://jobright.ai/jobs/info/6b25cce5095adb9185287ffd?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Remote | Dec 18 |
 | **[BGIS](https://www.bgis.com)** | **[Intern, Workplace Advisory](https://jobright.ai/jobs/info/6b258976b389ac6326ac1b29?utm_campaign=1054&utm_source=git)** | Markham, ON, Canada | On Site | Dec 18 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2713b08c05d77f4126b06f?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2713b68adab3bec560f476?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2714d76b78cb638370b29e?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2713c2095adb918528b124?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2713c2095adb918528b124?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2714d714df4cb6e63ca8e3?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 18 |
 | **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Golf](https://jobright.ai/jobs/info/6b271730095adb918528b15a?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b271739b389ac6326ac6c56?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2717306b78cb638370b2a9?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2717306b78cb638370b2aa?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Talent](https://jobright.ai/jobs/info/6b2692e28adab3bec560e2f3?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b271739b389ac6326ac6c56?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Tennis](https://jobright.ai/jobs/info/6b2717306b78cb638370b2aa?utm_campaign=1054&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Action/Olympic Sports](https://jobright.ai/jobs/info/6b2717306b78cb638370b2a9?utm_campaign=1054&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | **[Goldman Sachs](https://www.goldmansachs.com)** | **[2027 / Americas / Returnship Program / Salt Lake City / Risk / Seasonal Intern](https://jobright.ai/jobs/info/6b25887514df4cb6e63c53cf?utm_campaign=1054&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
 | ↳ | **[2027 / Americas / Returnship Program / New York City Area / Asset & Wealth Management / Seasonal Intern](https://jobright.ai/jobs/info/6b258862b389ac6326ac1aa0?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | ↳ | **[2027 / Americas / Returnship Program / Albany / Asset & Wealth Management, Ayco / Seasonal Intern](https://jobright.ai/jobs/info/6b25887614df4cb6e63c53d0?utm_campaign=1054&utm_source=git)** | Albany, NY, United States | On Site | Dec 18 |
@@ -123,16 +123,16 @@ For a complete list, click the following sortable link below:
 | **[Chimes](https://chimes.org/)** | **[Recruiter Intern](https://jobright.ai/jobs/info/6b257adf8c05d77f412654b8?utm_campaign=1054&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 18 |
 | **[Unanet](https://unanet.com/)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b25c18d6b78cb6383707e50?utm_campaign=1054&utm_source=git)** | Reston, VA, United States | Remote | Dec 18 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship](https://jobright.ai/jobs/info/6a99ebdd8a8b765bc55f655b?utm_campaign=1054&utm_source=git)** | Beaumont, TX, United States | On Site | Dec 18 |
-| **[WTW](https://www.wtwco.com)** | **[Early Careers: Health and Benefits Internship - Southeast - Summer 2027](https://jobright.ai/jobs/info/6ac4403b8ff3fb9b3bc850c8?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 18 |
-| ↳ | **[Early Careers: Health and Benefits Internship - Southeast - Summer 2027](https://jobright.ai/jobs/info/6b2574f4b389ac6326ac0ec1?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 18 |
+| **[WTW](https://www.wtwco.com)** | **[Early Careers: Health and Benefits Internship - Southeast - Summer 2027](https://jobright.ai/jobs/info/6b2574f4b389ac6326ac0ec1?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 18 |
+| ↳ | **[Early Careers: Health and Benefits Internship - Southeast - Summer 2027](https://jobright.ai/jobs/info/6ac4403b8ff3fb9b3bc850c8?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 18 |
 | **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Human Resources Omni Care Intern - Summer 2027](https://jobright.ai/jobs/info/6b25b7ba095adb9185287814?utm_campaign=1054&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 18 |
 | **[MillerKnoll](http://www.millerknoll.com/)** | **[HR Shared Services Specialist/Analyst](https://jobright.ai/jobs/info/6b257983b389ac6326ac11b9?utm_campaign=1054&utm_source=git)** | Zeeland, MI, United States | On Site | Dec 18 |
 | ↳ | **[Organizational Effectiveness Intern](https://jobright.ai/jobs/info/6b2579938c05d77f41265418?utm_campaign=1054&utm_source=git)** | Zeeland, MI, United States | On Site | Dec 18 |
 | **[Viega LLC](https://viega.us)** | **[People Team Intern](https://jobright.ai/jobs/info/6b25b4e514df4cb6e63c69a3?utm_campaign=1054&utm_source=git)** | Broomfield, CO, United States | On Site | Dec 18 |
 | **[Idaho National Laboratory](https://inl.gov)** | **[Talent Acquisition Intern - Spring 2027](https://jobright.ai/jobs/info/6b11f9b8085aa0770a9317fe?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 18 |
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Talent, Culture, Communications & Employee Experience](https://jobright.ai/jobs/info/6b25824c14df4cb6e63c5123?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - HR Business Partner](https://jobright.ai/jobs/info/6b25825114df4cb6e63c5127?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Talent Development & Enterprise Learning](https://jobright.ai/jobs/info/6b25822414df4cb6e63c50f7?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
+| ↳ | **[Intern - HR Business Partner](https://jobright.ai/jobs/info/6b25825114df4cb6e63c5127?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Total Rewards](https://jobright.ai/jobs/info/6b25823f14df4cb6e63c5115?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | ↳ | **[Intern - People Solutions and Services](https://jobright.ai/jobs/info/6b2582226b78cb6383705da7?utm_campaign=1054&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | **[Ashley Furniture Industries](https://www.ashleyfurnitureindustriesllc.com)** | **[Human Resources Business Intern (Manufacturing)](https://jobright.ai/jobs/info/6abbcd0b7119e56191ce94a2?utm_campaign=1054&utm_source=git)** | Arcadia, WI 54612, United States | On Site | Dec 18 |
