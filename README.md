@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lufthansa](https://www.lufthansa.com)** | **[Internship in People Development (HR), Crisis Management, and Special Project Management Impactful internship waiting for you! / Hybrid Model (Remotely & In the Office)](https://jobright.ai/jobs/info/6b2bc48ab9c5ea21ace08dc1?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | Hybrid | Dec 23 |
+| **[West Shore Home](http://westshorehome.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2a9ec8fa9450e2fd07a7f4?utm_campaign=1054&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Dec 23 |
 | **[GoLinks](https://www.golinks.io)** | **[Operations & HR Intern](https://jobright.ai/jobs/info/6b0f1079bfbd3c7230fb5dbe?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
 | **[Keen](http://keen.cc)** | **[Front Office Internship Opportunity – Nashville, Tennessee, USA](https://jobright.ai/jobs/info/6b2bad417906d2159fe46278?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 23 |
 | **[Amgen](http://www.amgen.com)** | **[Grad Co-op – Oncology Patient Navigation & Case Management Strategy](https://jobright.ai/jobs/info/6b2996058c05d77f41272bc5?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 23 |
@@ -129,12 +131,13 @@ For a complete list, click the following sortable link below:
 | **[AMH](https://www.amh.com)** | **[HCM Systems Intern](https://jobright.ai/jobs/info/6b29b5a26b78cb638371439d?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 21 |
 | **[Family Care Center](https://www.fcsprings.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b297c00095adb9185291dae?utm_campaign=1054&utm_source=git)** | Colorado, United States | Remote | Dec 21 |
 | **[Baird](http://www.rwbaird.com)** | **[Internship – Private Wealth Management Recruiting (Year-Round)](https://jobright.ai/jobs/info/6b299be2b389ac6326aceaba?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 21 |
-| **[CN](http://www.cn.ca)** | **[Intern-Stage Inclusion](https://jobright.ai/jobs/info/6b29c5246b78cb638371488c?utm_campaign=1054&utm_source=git)** | Quebec, Canada | Hybrid | Dec 21 |
-| ↳ | **[Intern-Stage HR Service Excellence - Excellence des services RH](https://jobright.ai/jobs/info/6b29c524b389ac6326ad0206?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 21 |
+| **[CN](http://www.cn.ca)** | **[Intern-Stage HR Service Excellence - Excellence des services RH](https://jobright.ai/jobs/info/6b29c524b389ac6326ad0206?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 21 |
+| ↳ | **[Intern-Stage Inclusion](https://jobright.ai/jobs/info/6b29c5246b78cb638371488c?utm_campaign=1054&utm_source=git)** | Quebec, Canada | Hybrid | Dec 21 |
 | **[Formlabs](http://www.formlabs.com)** | **[Talent Brand Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2994e714df4cb6e63d25e3?utm_campaign=1054&utm_source=git)** | Somerville, MA, United States | On Site | Dec 21 |
 | **[State of Ohio](http://ohio.gov/)** | **[PAID ODOT College Intern, (Human Resources- Spring 2027), PN 20075862](https://jobright.ai/jobs/info/6b25593f6b78cb63837043d3?utm_campaign=1054&utm_source=git)** | Akron, OH, United States | On Site | Dec 21 |
 | **[Humana](http://www.humana.com)** | **[Human Resources (HR) Internship - Summer 2027](https://jobright.ai/jobs/info/6b2ae77990afa188b0bcf430?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 21 |
 | **[H&CO](http://floridacpa.com)** | **[HR Intern / GBS](https://jobright.ai/jobs/info/6b2b19b92c400b47be4a568d?utm_campaign=1054&utm_source=git)** | United States | On Site | Dec 21 |
+| **[EY](http://www.ey.com)** | **[Intern FAIT Job Details / EY](https://jobright.ai/jobs/info/6b2bc3d27906d2159fe466cb?utm_campaign=1054&utm_source=git)** | Pennsylvania, United States | On Site | Dec 21 |
 | **[Auto Glass Now](https://www.autoglassnow.com)** | **[Human Resources Summer Intern](https://jobright.ai/jobs/info/6b2ae1950ca95bbbff87e31d?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 21 |
 | **[BHC](bhc.com)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b29a1af8c05d77f41273173?utm_campaign=1054&utm_source=git)** | Charleston, South Carolina, United States | On Site | Dec 21 |
 | **[Miller Industries, LLC](https://millc.com)** | **[Internship - Human Resources - 2027](https://jobright.ai/jobs/info/6b2991478adab3bec5616d9e?utm_campaign=1054&utm_source=git)** | Fenton, MI, United States | On Site | Dec 21 |
@@ -150,11 +153,8 @@ For a complete list, click the following sortable link below:
 | **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad2954925289a0b3bf578bc?utm_campaign=1054&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c1?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 21 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29537f04335fc70ed652a?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 21 |
 | ↳ | **[Property & Casualty and Benefits Intern](https://jobright.ai/jobs/info/6ad2954c810010ec72f58d97?utm_campaign=1054&utm_source=git)** | Irmo, SC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af388687c81de7a524c0a39?utm_campaign=1054&utm_source=git)** | Shelton, CT, United States | On Site | Dec 21 |
-| ↳ | **[Benefits Analytics Intern](https://jobright.ai/jobs/info/6ad238c725289a0b3bf54dc4?utm_campaign=1054&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 21 |
-| **[Jenner & Block](http://jenner.com/)** | **[Talent Intern](https://jobright.ai/jobs/info/6b299d89b389ac6326acec01?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
-| **[Latham Centers, Inc.](https://www.lathamcenters.org/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b29906f14df4cb6e63d22ed?utm_campaign=1054&utm_source=git)** | Yarmouth Port, MA, United States | On Site | Dec 21 |
+| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
