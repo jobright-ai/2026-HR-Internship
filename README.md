@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Think Academy U.S](https://www.thethinkacademy.com)** | **[HR Intern - Mandarin Required](https://jobright.ai/jobs/info/6af26f2d1aaffa49f7384960?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
+| **[Madison Square Garden Entertainment Corp.](https://www.msgentertainment.com/)** | **[Productions Talent Management - Summer 2027 Student Associate](https://jobright.ai/jobs/info/6b0edccc9494bbeafd9ae062?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
+| **[NewYork-Presbyterian Hospital](https://www.nyp.org/locations/brooklyn/nyp-brooklyn-methodist-hospital)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[JDC Power Systems, LLC](http://jdcpowersystems.com)** | **[HR Intern](https://jobright.ai/jobs/info/6b2b5d3582ee6486b0b56849?utm_campaign=1054&utm_source=git)** | Armonk, NY, United States | On Site | Dec 22 |
 | **[Kelvion](https://www.kelvion.com)** | **[People Analytics Intern](https://jobright.ai/jobs/info/6b294fed14df4cb6e63cfb73?utm_campaign=1054&utm_source=git)** | Catoosa, GA, United States | On Site | Dec 22 |
 | **[Matriosh](Matriosh.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2b24a2f7e7f735c23b2c14?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 22 |
@@ -120,8 +123,8 @@ For a complete list, click the following sortable link below:
 | **[AMH](https://www.amh.com)** | **[HCM Systems Intern](https://jobright.ai/jobs/info/6b29b5a26b78cb638371439d?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 21 |
 | **[Family Care Center](https://www.fcsprings.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b297c00095adb9185291dae?utm_campaign=1054&utm_source=git)** | Colorado, United States | Remote | Dec 21 |
 | **[Baird](http://www.rwbaird.com)** | **[Internship – Private Wealth Management Recruiting (Year-Round)](https://jobright.ai/jobs/info/6b299be2b389ac6326aceaba?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 21 |
-| **[CN](http://www.cn.ca)** | **[Intern-Stage Inclusion](https://jobright.ai/jobs/info/6b29c5246b78cb638371488c?utm_campaign=1054&utm_source=git)** | Quebec, Canada | Hybrid | Dec 21 |
-| ↳ | **[Intern-Stage HR Service Excellence - Excellence des services RH](https://jobright.ai/jobs/info/6b29c524b389ac6326ad0206?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 21 |
+| **[CN](http://www.cn.ca)** | **[Intern-Stage HR Service Excellence - Excellence des services RH](https://jobright.ai/jobs/info/6b29c524b389ac6326ad0206?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 21 |
+| ↳ | **[Intern-Stage Inclusion](https://jobright.ai/jobs/info/6b29c5246b78cb638371488c?utm_campaign=1054&utm_source=git)** | Quebec, Canada | Hybrid | Dec 21 |
 | **[Formlabs](http://www.formlabs.com)** | **[Talent Brand Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2994e714df4cb6e63d25e3?utm_campaign=1054&utm_source=git)** | Somerville, MA, United States | On Site | Dec 21 |
 | **[State of Ohio](http://ohio.gov)** | **[PAID ODOT College Intern, (Human Resources- Spring 2027), PN 20075862](https://jobright.ai/jobs/info/6b25593f6b78cb63837043d3?utm_campaign=1054&utm_source=git)** | Akron, OH, United States | On Site | Dec 21 |
 | **[Humana](http://www.humana.com)** | **[Human Resources (HR) Internship - Summer 2027](https://jobright.ai/jobs/info/6b2ae77990afa188b0bcf430?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 21 |
@@ -138,12 +141,12 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - INDOT - Talent Management](https://jobright.ai/jobs/info/6b2a37c26b78cb63837160c8?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 21 |
 | **[Mitsubishi Motors North America, Inc.](https://www.mitsubishicars.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b29a95b6b78cb638371370e?utm_campaign=1054&utm_source=git)** | Franklin, TN, United States | Hybrid | Dec 21 |
 | **[EverBank](https://www.everbank.com/)** | **[2027 Summer Intern - Human Resources](https://jobright.ai/jobs/info/6b29628d6b78cb6383711291?utm_campaign=1054&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 21 |
-| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad2954925289a0b3bf578bc?utm_campaign=1054&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 21 |
-| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 21 |
+| **[Hilb Group](http://hilbgroup.com)** | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb8?utm_campaign=1054&utm_source=git)** | Greer, SC, United States | On Site | Dec 21 |
+| ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad2954925289a0b3bf578bc?utm_campaign=1054&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c1?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6ad29539c4290cef1412bbbc?utm_campaign=1054&utm_source=git)** | Cranston, RI, United States | On Site | Dec 21 |
-| ↳ | **[Property & Casualty and Benefits Intern](https://jobright.ai/jobs/info/6ad2954c810010ec72f58d97?utm_campaign=1054&utm_source=git)** | Irmo, SC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6adfabdb0a4cc7090f981e45?utm_campaign=1054&utm_source=git)** | Uniondale, NY, United States | On Site | Dec 21 |
+| ↳ | **[Property & Casualty and Benefits Intern](https://jobright.ai/jobs/info/6ad2954c810010ec72f58d97?utm_campaign=1054&utm_source=git)** | Irmo, SC, United States | On Site | Dec 21 |
 | ↳ | **[Employee Benefits Intern](https://jobright.ai/jobs/info/6af388687c81de7a524c0a39?utm_campaign=1054&utm_source=git)** | Shelton, CT, United States | On Site | Dec 21 |
 | ↳ | **[Benefits Analytics Intern](https://jobright.ai/jobs/info/6ad238c725289a0b3bf54dc4?utm_campaign=1054&utm_source=git)** | Hunt Valley, MD, United States | On Site | Dec 21 |
 | **[Jenner & Block](http://jenner.com/)** | **[Talent Intern](https://jobright.ai/jobs/info/6b299d89b389ac6326acec01?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[RJN Group, Inc.](http://rjn.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2967978adab3bec56156a2?utm_campaign=1054&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 21 |
 | **[Herschend Family Entertainment](http://www.hfecorp.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2962e66b78cb63837112e3?utm_campaign=1054&utm_source=git)** | Valdosta, GA, United States | On Site | Dec 21 |
 | **[Coim USA Inc.](http://www.us.coimgroup.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b295b8d14df4cb6e63d0573?utm_campaign=1054&utm_source=git)** | West Deptford, NJ, United States | On Site | Dec 21 |
-| **[MacLean-Fogg](https://macleanfogg.com)** | **[Human Resources (HR) Intern - Summer 2027](https://jobright.ai/jobs/info/6ac8a0066355f8776ff15919?utm_campaign=1054&utm_source=git)** | Savanna, IL, United States | On Site | Dec 21 |
-| ↳ | **[Human Resources (HR) Intern - Summer 2027](https://jobright.ai/jobs/info/6ab2941d1e4847ddae914e52?utm_campaign=1054&utm_source=git)** | Savanna, IL, United States | On Site | Dec 21 |
-| ↳ | **[Human Resources (HR) Intern - Summer 2027](https://jobright.ai/jobs/info/6ae05d067b815b23fd26c47e?utm_campaign=1054&utm_source=git)** | Savanna, IL, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
