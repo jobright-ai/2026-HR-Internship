@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GM Financial](https://www.gmfinancial.com/)** | **[Co-Op Student - Talent Acquisition](https://jobright.ai/jobs/info/6b2c17428933287d37337922?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
+| **[Continental Properties](http://www.cproperties.com/)** | **[Paid Human Resources Intern](https://jobright.ai/jobs/info/6aa4ae78c1928370a285eeb6?utm_campaign=1054&utm_source=git)** | Menomonee Falls, WI, United States | On Site | Dec 23 |
+| **[Modern Technology Solutions, Inc. (MTSI)](http://www.mtsi-va.com/)** | **[Recruiting Operations Intern (Scholars Program)](https://jobright.ai/jobs/info/6b2c1361b9c5ea21ace0adac?utm_campaign=1054&utm_source=git)** | Dayton, OH, United States | On Site | Dec 23 |
+| **[CRH](http://crh.com)** | **[Human Resources Communications & Coordination Intern](https://jobright.ai/jobs/info/6aff654dc1c02a9acd80b9e9?utm_campaign=1054&utm_source=git)** | Pennsylvania, United States | On Site | Dec 23 |
+| ↳ | **[Summer Intern - Human Resources](https://jobright.ai/jobs/info/6b16e62e9f42096f7bd90288?utm_campaign=1054&utm_source=git)** | Louisiana, United States | On Site | Dec 23 |
 | **[GMH Associates, Inc.](http://gmhassoc.com)** | **[Summer Internship](https://jobright.ai/jobs/info/6b2c05cba09435ffa576f90e?utm_campaign=1054&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 23 |
 | **[Insight](http://www.insight.com)** | **[Organization Change Management Intern](https://jobright.ai/jobs/info/6b2c03f7b9c5ea21ace0a5be?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 23 |
 | **[TikTok](https://www.tiktok.com)** | **[Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6b27e51214df4cb6e63cc0ea?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
@@ -72,6 +77,7 @@ For a complete list, click the following sortable link below:
 | **[Winthrop Crossing](winthropcrossing.us)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b2beead8933287d373362f8?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
 | **[SAP](https://www.sap.com)** | **[SAP iXp - HR Business Partner Intern](https://jobright.ai/jobs/info/6af7e7d435427cce9bb2a935?utm_campaign=1054&utm_source=git)** | Newtown Square, Pennsylvania, United States | Hybrid | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Risk & Safety Intern](https://jobright.ai/jobs/info/6b0f025cb92357529f91fca6?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
+| **[Enterprise Fleet Management](https://www.efleets.com/)** | **[Workforce Management Internship - Summer 2027](https://jobright.ai/jobs/info/6b0f323931395938f8c3edf2?utm_campaign=1054&utm_source=git)** | St. Louis, MO, United States | Hybrid | Dec 23 |
 | **[Parkview Health](http://www.parkview.com)** | **[Organizational Development Summer Non-Clinical Intern](https://jobright.ai/jobs/info/6b2bcfc87906d2159fe469e7?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
 | **[Genmab](https://www.genmab.com)** | **[Patient Engagement & Professional Relations Intern](https://jobright.ai/jobs/info/6ae8aa6203f4a1104b254f50?utm_campaign=1054&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[Fossil Group, Inc.](http://www.fossilgroup.com/)** | **[People Analytics Intern](https://jobright.ai/jobs/info/6ad1322d256e49282e653591?utm_campaign=1054&utm_source=git)** | Richardson, TX, United States | Hybrid | Dec 23 |
@@ -98,6 +104,7 @@ For a complete list, click the following sortable link below:
 | **[The Boelter Companies](http://www.boelter.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b2b17b10ca95bbbff87fad6?utm_campaign=1054&utm_source=git)** | Waukesha, WI, United States | On Site | Dec 22 |
 | **[TikTok](https://www.tiktok.com)** | **[Talent Acquisition Intern (Product and Design) - 2027 Start](https://jobright.ai/jobs/info/6b2b16adfa9450e2fd07e3d1?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 22 |
 | **[UNIQLO](https://www.uniqlo.com/jp/ja/)** | **[Talent Acquisition & HR Intern](https://jobright.ai/jobs/info/6b2b106e0f76006e96e0ec37?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b2c124a8933287d3733760d?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 22 |
 | **[Flint Group](https://www.flintg.com/)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b2ad2030ca95bbbff87d84e?utm_campaign=1054&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 22 |
 | **[Retensa Employee Retention](http://www.retensa.com)** | **[Talent Management Associate (Spring 2027 Internship)](https://jobright.ai/jobs/info/6b2ae378fa9450e2fd07cc86?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Remote | Dec 22 |
 | **[Turner Construction Company](http://www.turnerconstruction.com)** | **[Summer 2027 HR Human Resources Intern - Cleveland](https://jobright.ai/jobs/info/6b2afaff90afa188b0bcff91?utm_campaign=1054&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 22 |
@@ -150,11 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Circle K](https://www.circlek.com)** | **[Human Resources/Recruiting Intern- Tampa](https://jobright.ai/jobs/info/6b29acb86b78cb6383713f4a?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 21 |
 | **[Amsted Rail](http://www.amstedrail.com/)** | **[Human Resources & Safety CO-OP](https://jobright.ai/jobs/info/6b295eea8c05d77f41270d3d?utm_campaign=1054&utm_source=git)** | Hammond, IN, United States | On Site | Dec 21 |
 | **[AMH](https://www.amh.com)** | **[HCM Systems Intern](https://jobright.ai/jobs/info/6b29b5a26b78cb638371439d?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 21 |
-| **[Family Care Center](https://www.fcsprings.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b297c00095adb9185291dae?utm_campaign=1054&utm_source=git)** | Colorado, United States | Remote | Dec 21 |
-| **[Baird](http://www.rwbaird.com)** | **[Internship – Private Wealth Management Recruiting (Year-Round)](https://jobright.ai/jobs/info/6b299be2b389ac6326aceaba?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 21 |
-| **[CN](http://www.cn.ca)** | **[Intern-Stage HR Service Excellence - Excellence des services RH](https://jobright.ai/jobs/info/6b29c524b389ac6326ad0206?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 21 |
-| ↳ | **[Intern-Stage Inclusion](https://jobright.ai/jobs/info/6b29c5246b78cb638371488c?utm_campaign=1054&utm_source=git)** | Quebec, Canada | Hybrid | Dec 21 |
-| **[Formlabs](http://www.formlabs.com)** | **[Talent Brand Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2994e714df4cb6e63d25e3?utm_campaign=1054&utm_source=git)** | Somerville, MA, United States | On Site | Dec 21 |
-| **[State of Ohio](http://ohio.gov/)** | **[PAID ODOT College Intern, (Human Resources- Spring 2027), PN 20075862](https://jobright.ai/jobs/info/6b25593f6b78cb63837043d3?utm_campaign=1054&utm_source=git)** | Akron, OH, United States | On Site | Dec 21 |
-| **[Humana](http://www.humana.com)** | **[Human Resources (HR) Internship - Summer 2027](https://jobright.ai/jobs/info/6b2ae77990afa188b0bcf430?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
