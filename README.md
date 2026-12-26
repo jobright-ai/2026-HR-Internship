@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[S.R. Snodgrass, P.C.](http://srsnodgrass.com)** | **[Human Resources Intern - Cranberry Township, PA](https://jobright.ai/jobs/info/6b13449d593d8542eff55f55?utm_campaign=1054&utm_source=git)** | Cranberry Township, PA, United States | Hybrid | Dec 26 |
+| **[Generac](https://www.generac.com)** | **[Intern Human Resources Shared Services](https://jobright.ai/jobs/info/6af492722278454e18c3626e?utm_campaign=1054&utm_source=git)** | Waukesha, WI, United States | On Site | Dec 26 |
 | **[Centuri Group, Inc.](https://centuri.com/)** | **[Year Round Talent Acquisition Intern](https://jobright.ai/jobs/info/6b2f8bfc2b2cc6cccfe75532?utm_campaign=1054&utm_source=git)** | Glendale, AZ, United States | Hybrid | Dec 26 |
 | ↳ | **[Year Round Talent Acquisition Intern](https://jobright.ai/jobs/info/6b2f8bf6253dbcd7bb022b61?utm_campaign=1054&utm_source=git)** | Detroit metropolitan area, United States | On Site | Dec 26 |
 | **[NPL Construction Co.](http://www.GoNPL.com)** | **[Talent Acquisition Operations Intern](https://jobright.ai/jobs/info/6b13629e77e3753873e1e39c?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 26 |
@@ -115,9 +117,9 @@ For a complete list, click the following sortable link below:
 | **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
-| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
 | **[DVM Power + Control](https://dvmpower.net)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[CRH](http://crh.com)** | **[Human Resources Communications & Coordination Intern](https://jobright.ai/jobs/info/6aff654dc1c02a9acd80b9e9?utm_campaign=1054&utm_source=git)** | Pennsylvania, United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern - Human Resources](https://jobright.ai/jobs/info/6b16e62e9f42096f7bd90288?utm_campaign=1054&utm_source=git)** | Louisiana, United States | On Site | Dec 23 |
 | **[Insight](http://www.insight.com)** | **[Organization Change Management Intern](https://jobright.ai/jobs/info/6b2c03f7b9c5ea21ace0a5be?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 23 |
-| **[TikTok](https://www.tiktok.com)** | **[Talent Acquisition Intern (Product and Design) - 2027 Start](https://jobright.ai/jobs/info/6b2b16adfa9450e2fd07e3d1?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 23 |
-| ↳ | **[Talent Acquisition Intern (Global Functions) - 2027 Summer](https://jobright.ai/jobs/info/6a8f85a42e254e06fb9ed986?utm_campaign=1054&utm_source=git)** | Los Angeles, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
