@@ -57,10 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Warner Music Group](http://www.wmg.com)** | **[Spring 2027 WMG Emerging Talent Associate Program (Global Sync)](https://jobright.ai/jobs/info/6affa534b47661ae4a62e7f5?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 25 |
 | **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c7e5990b92e4d0cd57b76?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
 | **[ifinance Canada](https://www.ifinancecanada.com)** | **[Bilingual Recruiter Coop (English/French)](https://jobright.ai/jobs/info/6b2ef15ca1c613142a3b2898?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c6c8575a7562d0085ce23?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 25 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 25 |
 | **[Arkansas Blue Cross and Blue Shield](http://www.arkansasbluecross.com)** | **[Workforce Planning Intern](https://jobright.ai/jobs/info/6b12fbb227e95e21ac715ad2?utm_campaign=1054&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 25 |
 | **[Growvix](https://www.linkedin.com/company/104166605)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b2ea855a1c613142a3b22d8?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Learning and Development/HR Intern - Summer 2027](https://jobright.ai/jobs/info/6b08a39b0bb3d71a6231b8c6?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 25 |
@@ -84,6 +85,7 @@ For a complete list, click the following sortable link below:
 | **[DVM Power + Control](https://dvmpower.net)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6b11a9d93a8d78505c9bde23?utm_campaign=1054&utm_source=git)** | Caldwell, ID, United States | On Site | Dec 25 |
 | **[Barnes & Thornburg](http://www.btlaw.com/)** | **[2027 BT RISE Internship - Human Resources](https://jobright.ai/jobs/info/6b1033f42359c0f0a54e8bb1?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 25 |
 | **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b07101c20135524ca7295a6?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 25 |
+| **[DriveTime](https://www.drivetime.com)** | **[HUman Resources Systems Intern (Summer 2027)](https://jobright.ai/jobs/info/6b12101f59467c9f3c09942a?utm_campaign=1054&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 25 |
 | **[Fideres](https://fideres.com/)** | **[Internship](https://jobright.ai/jobs/info/6b2e367b4eb7c84abdda7f11?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Payroll Co-Op - AZCO (Appleton)](https://jobright.ai/jobs/info/6b2e2933241a73c892d42acc?utm_campaign=1054&utm_source=git)** | Appleton, WI, United States | On Site | Dec 25 |
 | ↳ | **[Payroll Intern - AZCO (Appleton)](https://jobright.ai/jobs/info/6b2e28ffa1c613142a3b172d?utm_campaign=1054&utm_source=git)** | Appleton, WI, United States | On Site | Dec 25 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6b27c9fd095adb918528c17e?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 23 |
 | ↳ | **[Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://jobright.ai/jobs/info/6a706e56d4735b7dbbcce65c?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
 | **[Charter Steel](http://www.chartersteel.com/)** | **[HR & Talent Operations Intern (Year-Round)](https://jobright.ai/jobs/info/6b0f3a791878ab7c82033f42?utm_campaign=1054&utm_source=git)** | Mequon, WI, United States | Hybrid | Dec 23 |
-| **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b0f3406f9455b0083abfd35?utm_campaign=1054&utm_source=git)** | Red Oak, TX, United States | On Site | Dec 23 |
-| **[EY](http://www.ey.com)** | **[Practicantes - Practica Profesional](https://jobright.ai/jobs/info/6b0ee85bb92357529f91ecea?utm_campaign=1054&utm_source=git)** | Pennsylvania, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
