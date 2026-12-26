@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Enterprise](https://www.enterprise.com)** | **[Fall/Winter - Starkville, MS Intern](https://jobright.ai/jobs/info/6abffbbed9621c5b28395a80?utm_campaign=1054&utm_source=git)** | Columbus, MS, United States | On Site | Dec 26 |
 | **[Aldenaire](https://www.linkedin.com/company/101392937)** | **[Organizational Effectiveness Intern](https://jobright.ai/jobs/info/6b2fe92d76ff64cd1eb49a7c?utm_campaign=1054&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 26 |
+| **[Kendall Electric](https://www.kendallelectric.com)** | **[People Experience Intern](https://jobright.ai/jobs/info/6af60e1180054650a5e7b9f6?utm_campaign=1054&utm_source=git)** | Portage, MI, United States | On Site | Dec 26 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern - Mansfield, OH](https://jobright.ai/jobs/info/6b2fe81d253dbcd7bb02335a?utm_campaign=1054&utm_source=git)** | Mansfield, OH, United States | On Site | Dec 26 |
 | ↳ | **[Management Trainee Spring Internship - American Fork](https://jobright.ai/jobs/info/6ada96143a69033df225abce?utm_campaign=1054&utm_source=git)** | American Fork, UT, United States | On Site | Dec 26 |
 | **[AARP](http://www.aarp.org)** | **[Volunteer Outreach and Engagement Intern](https://jobright.ai/jobs/info/6b133967593d8542eff55761?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 26 |
@@ -65,7 +67,6 @@ For a complete list, click the following sortable link below:
 | **[Dexter](https://dextergroup.com)** | **[Human Resources Intern- Summer 2027](https://jobright.ai/jobs/info/6ac68f0b8ff3fb9b3bc8dc7e?utm_campaign=1054&utm_source=git)** | Elkhart, IN, United States | On Site | Dec 26 |
 | **[Victaulic](https://www.victaulic.com)** | **[2027 Summer Internship – Information Technology](https://jobright.ai/jobs/info/6abe65c08ff3fb9b3bc73676?utm_campaign=1054&utm_source=git)** | Easton, PA, United States | On Site | Dec 26 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern](https://jobright.ai/jobs/info/6b2fcbc2241a73c892d44aed?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | On Site | Dec 26 |
-| **[Kendall Electric](https://www.kendallelectric.com)** | **[People Experience Intern](https://jobright.ai/jobs/info/6af60e1180054650a5e7b9f6?utm_campaign=1054&utm_source=git)** | Portage, MI, United States | On Site | Dec 26 |
 | **[Clarios](https://www.clarios.com/)** | **[HR Intern - Florence, KY (Summer 2027)](https://jobright.ai/jobs/info/6b12f1e57a4d7d5d6e91abf4?utm_campaign=1054&utm_source=git)** | Florence, KY, United States | On Site | Dec 26 |
 | **[Huitt-Zollars, Inc.](http://www.huitt-zollars.com)** | **[College Recruitment Internship CO-OP Opportunities (2027)](https://jobright.ai/jobs/info/6abd0711064da25272dfb0bf?utm_campaign=1054&utm_source=git)** | Texas, United States | On Site | Dec 26 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
@@ -135,8 +136,8 @@ For a complete list, click the following sortable link below:
 | **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
-| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
 | **[DVM Power + Control](https://www.dvmpower.com)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
@@ -152,9 +153,8 @@ For a complete list, click the following sortable link below:
 | **[AlphaSights](http://www.alphasights.com)** | **[Talent Operations Intern, 2027](https://jobright.ai/jobs/info/6af4cef49144106c56a21861?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
 | **[Metro One Security](http://metroonelpsg.com)** | **[Administrative Intern](https://jobright.ai/jobs/info/6b2ca54b8933287d3733af6c?utm_campaign=1054&utm_source=git)** | Plano, TX, United States | On Site | Dec 23 |
 | **[Hilton](https://www.hilton.com/en/)** | **[Human Resources Intern - Conrad New York Downtown](https://jobright.ai/jobs/info/6b2c306fb9c5ea21ace0bed5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Metropolitan Transportation Authority](https:/mta.info/)** | **[Classification Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c31f7c59bb841665fc550?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
-| ↳ | **[Exam Development Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c2a28b9c5ea21ace0bbb5?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
+| **[Metropolitan Transportation Authority](https:/mta.info/)** | **[Exam Development Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c2a28b9c5ea21ace0bbb5?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
+| ↳ | **[Classification Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c31f7c59bb841665fc550?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
 | **[GM Financial](https://www.gmfinancial.com/)** | **[Co-Op Student - Talent Acquisition](https://jobright.ai/jobs/info/6b2c17428933287d37337922?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
-| **[KIPP DC](https://www.kippdc.org/)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2c54feb9c5ea21ace0cf4f?utm_campaign=1054&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 23 |
-| ↳ | **[Benefits and Compensation Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2c4bc03e6a59afa76cd054?utm_campaign=1054&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 23 |
+| **[KIPP DC](https://www.kippdc.org/)** | **[Benefits and Compensation Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2c4bc03e6a59afa76cd054?utm_campaign=1054&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
