@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PT Indorama Petrochemical](http://www.indoramaventures.com)** | **[People Capability and Engagement Intern 2027 Job Details / Indorama Ventures](https://jobright.ai/jobs/info/6b0d021973801517ffcc3a08?utm_campaign=1054&utm_source=git)** | Hilton Head Island, SC, United States | On Site | Dec 26 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
 | **[Charter Steel](http://www.chartersteel.com/)** | **[Human Resources Intern (Year-Round)](https://jobright.ai/jobs/info/6abfe8548ff3fb9b3bc79830?utm_campaign=1054&utm_source=git)** | Mequon, WI, United States | Hybrid | Dec 26 |
-| **[Enterprise](https://www.enterprise.com)** | **[Fall/Winter - Starkville, MS Intern](https://jobright.ai/jobs/info/6abffbbed9621c5b28395a80?utm_campaign=1054&utm_source=git)** | Columbus, MS, United States | On Site | Dec 26 |
+| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship - Logan](https://jobright.ai/jobs/info/6ada96013a69033df225abc4?utm_campaign=1054&utm_source=git)** | Logan, UT, United States | On Site | Dec 26 |
+| ↳ | **[Fall/Winter - Starkville, MS Intern](https://jobright.ai/jobs/info/6abffbbed9621c5b28395a80?utm_campaign=1054&utm_source=git)** | Columbus, MS, United States | On Site | Dec 26 |
 | ↳ | **[Management Trainee Intern - Kent, OH](https://jobright.ai/jobs/info/6b13544694d171c12f0e14b4?utm_campaign=1054&utm_source=git)** | Kent, OH, United States | On Site | Dec 26 |
 | **[Aldenaire](https://www.linkedin.com/company/101392937)** | **[Organizational Effectiveness Intern](https://jobright.ai/jobs/info/6b2fe92d76ff64cd1eb49a7c?utm_campaign=1054&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 26 |
 | **[Kendall Electric](https://www.kendallelectric.com)** | **[People Experience Intern](https://jobright.ai/jobs/info/6af60e1180054650a5e7b9f6?utm_campaign=1054&utm_source=git)** | Portage, MI, United States | On Site | Dec 26 |
@@ -142,9 +144,9 @@ For a complete list, click the following sortable link below:
 | **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
-| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
 | **[DVM Power + Control](https://www.dvmpower.com)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b1d7933ca2a1f46a5946d55?utm_campaign=1054&utm_source=git)** | San Jose, CA, United States | On Site | Dec 24 |
 | **[AMETEK](http://www.ametek.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b1a4d1db93830dd5493660e?utm_campaign=1054&utm_source=git)** | Woodstock, NY, United States | On Site | Dec 24 |
 | **[OpenSesame](http://www.OpenSesame.com)** | **[People Team Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775adfbcb892eea5e351d?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 24 |
-| **[AlphaSights](http://www.alphasights.com)** | **[Talent Operations Intern, 2027](https://jobright.ai/jobs/info/6af4cef49144106c56a21861?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
-| **[Metro One Security](http://metroonelpsg.com)** | **[Administrative Intern](https://jobright.ai/jobs/info/6b2ca54b8933287d3733af6c?utm_campaign=1054&utm_source=git)** | Plano, TX, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
