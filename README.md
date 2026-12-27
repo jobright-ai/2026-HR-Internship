@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
 | **[Charter Steel](http://www.chartersteel.com/)** | **[Human Resources Intern (Year-Round)](https://jobright.ai/jobs/info/6abfe8548ff3fb9b3bc79830?utm_campaign=1054&utm_source=git)** | Mequon, WI, United States | Hybrid | Dec 26 |
 | **[Enterprise](https://www.enterprise.com)** | **[Fall/Winter - Starkville, MS Intern](https://jobright.ai/jobs/info/6abffbbed9621c5b28395a80?utm_campaign=1054&utm_source=git)** | Columbus, MS, United States | On Site | Dec 26 |
@@ -86,6 +86,7 @@ For a complete list, click the following sortable link below:
 | **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c7e5990b92e4d0cd57b76?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
 | **[ifinance Canada](https://www.ifinancecanada.com)** | **[Bilingual Recruiter Coop (English/French)](https://jobright.ai/jobs/info/6b2ef15ca1c613142a3b2898?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c6c8575a7562d0085ce23?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
+| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer 2027 Internship](https://jobright.ai/jobs/info/6abc45fe92b2612ef0f8def6?utm_campaign=1054&utm_source=git)** | San Rafael, CA, United States | On Site | Dec 25 |
 | **[Arkansas Blue Cross and Blue Shield](http://www.arkansasbluecross.com)** | **[Workforce Planning Intern](https://jobright.ai/jobs/info/6b12fbb227e95e21ac715ad2?utm_campaign=1054&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Learning and Development/HR Intern - Summer 2027](https://jobright.ai/jobs/info/6b08a39b0bb3d71a6231b8c6?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 25 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6aa04347dbc0e60e37e0c854?utm_campaign=1054&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Dec 25 |
@@ -138,8 +139,8 @@ For a complete list, click the following sortable link below:
 | **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
-| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
 | **[DVM Power + Control](https://www.dvmpower.com)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Hilton](https://www.hilton.com/en/)** | **[Human Resources Intern - Conrad New York Downtown](https://jobright.ai/jobs/info/6b2c306fb9c5ea21ace0bed5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Metropolitan Transportation Authority](https:/mta.info/)** | **[Classification Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c31f7c59bb841665fc550?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
 | ↳ | **[Exam Development Unit, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c2a28b9c5ea21ace0bbb5?utm_campaign=1054&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 23 |
-| **[GM Financial](https://www.gmfinancial.com/)** | **[Co-Op Student - Talent Acquisition](https://jobright.ai/jobs/info/6b2c17428933287d37337922?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
