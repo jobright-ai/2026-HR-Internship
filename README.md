@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lewoint](https://www.linkedin.com/company/90866709)** | **[Organizational Effectiveness Intern](https://jobright.ai/jobs/info/6b30f661241a73c892d460bf?utm_campaign=1054&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 27 |
+| **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6b25928c6b78cb63837063ce?utm_campaign=1054&utm_source=git)** | Neenah, WI, United States | On Site | Dec 27 |
 | **[Lockton](https://global.lockton.com)** | **[Summer 2027 IT Internship](https://jobright.ai/jobs/info/6abfc1e10e027c0f3b39dc38?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | On Site | Dec 27 |
 | **[MedPro Group](https://www.medpro.com/)** | **[Intern - Human Resources - HR Technology](https://jobright.ai/jobs/info/6b1301c464a918e3999f750a?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Dec 27 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Volunteer Recruiter for Public Health Program](https://jobright.ai/jobs/info/6b30a2a92b2cc6cccfe76c24?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 26 |
@@ -80,7 +82,7 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern](https://jobright.ai/jobs/info/6b2fcbc2241a73c892d44aed?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | On Site | Dec 26 |
 | **[Clarios](https://www.clarios.com/)** | **[HR Intern - Florence, KY (Summer 2027)](https://jobright.ai/jobs/info/6b12f1e57a4d7d5d6e91abf4?utm_campaign=1054&utm_source=git)** | Florence, KY, United States | On Site | Dec 26 |
 | **[Huitt-Zollars, Inc.](http://www.huitt-zollars.com)** | **[College Recruitment Internship CO-OP Opportunities (2027)](https://jobright.ai/jobs/info/6abd0711064da25272dfb0bf?utm_campaign=1054&utm_source=git)** | Texas, United States | On Site | Dec 26 |
-| **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
+| **[NewYork-Presbyterian Hospital](https://www.nyp.org/locations/brooklyn/nyp-brooklyn-methodist-hospital)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6af5cd92323c531f31e2ce50?utm_campaign=1054&utm_source=git)** | Moncks Corner, South Carolina, United States | On Site | Dec 26 |
 | **[United Felts](https://unitedfelts.com)** | **[Safety Internship](https://jobright.ai/jobs/info/6af6027e323c531f31e2ef2e?utm_campaign=1054&utm_source=git)** | Martinsville, VA, United States | On Site | Dec 26 |
 | **[Origin Bank](https://www.origin.bank/en/)** | **[HR Intern](https://jobright.ai/jobs/info/6b234e0f21619f0a4a42916b?utm_campaign=1054&utm_source=git)** | Ruston, LA, United States | On Site | Dec 26 |
@@ -149,12 +151,10 @@ For a complete list, click the following sortable link below:
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
 | **[DVM Power + Control](https://www.dvmpower.com)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Kimball Electronics](http://www.kimballelectronics.com)** | **[HRIS (Workday) Intern](https://jobright.ai/jobs/info/6ae3b8cdd7424a2a828e263c?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 24 |
-| **[Simons Foundation](https://www.simonsfoundation.org)** | **[People & Culture Intern (Autism in the Workplace Program)](https://jobright.ai/jobs/info/6b0f42c3adb1c9c7ace6b8c5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Talent & Organizational Development Intern](https://jobright.ai/jobs/info/6af34f7710c7aed7786193a0?utm_campaign=1054&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
