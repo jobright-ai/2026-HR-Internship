@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Phoenix, AZ)](https://jobright.ai/jobs/info/6a6c5f5857120971bf3ab807?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 27 |
+| ↳ | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Philadelphia, PA)](https://jobright.ai/jobs/info/6a6de90dc56c0956e8ada521?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 27 |
+| **[Tapestry](http://www.tapestry.com/)** | **[Summer Corporate Communications, Talent Acquisition, & Human Resources Internship](https://jobright.ai/jobs/info/6af767abd0eefb7d11b8c149?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 27 |
+| **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program  (Farmington, CT)](https://jobright.ai/jobs/info/6a6cb3bbacb0a61f9dbc6818?utm_campaign=1054&utm_source=git)** | Farmington, CT, United States | Hybrid | Dec 27 |
 | **[Hubbell Incorporated](https://www.hubbell.com)** | **[2027 Summer Intern: HR - Learning & Development](https://jobright.ai/jobs/info/6aa03fe55b2d5633ef3bd663?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 27 |
 | **[Carmeuse](https://www.carmeuseoverseas.com/carmeuse-tunisie/)** | **[HR Intern](https://jobright.ai/jobs/info/6af789bde3d8d612bf4247ff?utm_campaign=1054&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 27 |
 | **[Lockton](https://global.lockton.com)** | **[Summer 2027 IT Internship](https://jobright.ai/jobs/info/6abfc1e10e027c0f3b39dc38?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | On Site | Dec 27 |
@@ -70,6 +74,7 @@ For a complete list, click the following sortable link below:
 | **[Charter Steel](http://www.chartersteel.com/)** | **[Human Resources Intern (Year-Round)](https://jobright.ai/jobs/info/6abfe8548ff3fb9b3bc79830?utm_campaign=1054&utm_source=git)** | Mequon, WI, United States | Hybrid | Dec 26 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship - Logan](https://jobright.ai/jobs/info/6ada96013a69033df225abc4?utm_campaign=1054&utm_source=git)** | Logan, UT, United States | On Site | Dec 26 |
 | ↳ | **[Summer 2027 Management Internship - Cape Cod area](https://jobright.ai/jobs/info/6aa3c7625c11cce36036662d?utm_campaign=1054&utm_source=git)** | Hyannis, MA, United States | On Site | Dec 26 |
+| ↳ | **[Fall/Winter Internship - Huntsville, AL](https://jobright.ai/jobs/info/6ac0382c8ff3fb9b3bc7b67a?utm_campaign=1054&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 26 |
 | ↳ | **[Fall/Winter - Starkville, MS Intern](https://jobright.ai/jobs/info/6abffbbed9621c5b28395a80?utm_campaign=1054&utm_source=git)** | Columbus, MS, United States | On Site | Dec 26 |
 | ↳ | **[Management Trainee Intern - Kent, OH](https://jobright.ai/jobs/info/6b13544694d171c12f0e14b4?utm_campaign=1054&utm_source=git)** | Kent, OH, United States | On Site | Dec 26 |
 | **[Kendall Electric](https://www.kendallelectric.com)** | **[People Experience Intern](https://jobright.ai/jobs/info/6af60e1180054650a5e7b9f6?utm_campaign=1054&utm_source=git)** | Portage, MI, United States | On Site | Dec 26 |
@@ -149,12 +154,7 @@ For a complete list, click the following sortable link below:
 | **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Ford Motor Company](https://www.ford.com)** | **[Employee Relations: Training & Development Internship](https://jobright.ai/jobs/info/6b0f5fd631395938f8c409c8?utm_campaign=1054&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
-| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Celestica](https://www.celestica.com)** | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6b20c95022255db1d5b2cc48?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | ↳ | **[Student Intern, Human Resources Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7ce9331e23f79cde02e?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| ↳ | **[Student Intern, Human Resources](https://jobright.ai/jobs/info/6af7ee7935427cce9bb2afb2?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
-| **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Talent Acquisition Intern](https://jobright.ai/jobs/info/6a9208fbd18f75674827b27f?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | On Site | Dec 24 |
-| **[DVM Power + Control](https://www.dvmpower.com)** | **[2027 Summer Internship - Human Resources](https://jobright.ai/jobs/info/6b1082b32359c0f0a54ec773?utm_campaign=1054&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 24 |
-| **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| **[Kimball Electronics](http://www.kimballelectronics.com)** | **[HRIS (Workday) Intern](https://jobright.ai/jobs/info/6ae3b8cdd7424a2a828e263c?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 24 |
-| **[Simons Foundation](https://www.simonsfoundation.org)** | **[People & Culture Intern (Autism in the Workplace Program)](https://jobright.ai/jobs/info/6b0f42c3adb1c9c7ace6b8c5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
