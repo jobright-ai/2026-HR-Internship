@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Hubbell Incorporated](https://www.hubbell.com)** | **[2027 Summer Intern: HR - Learning & Development](https://jobright.ai/jobs/info/6aa03fe55b2d5633ef3bd663?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 27 |
 | **[Carmeuse](https://www.carmeuseoverseas.com/carmeuse-tunisie/)** | **[HR Intern](https://jobright.ai/jobs/info/6af789bde3d8d612bf4247ff?utm_campaign=1054&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 27 |
 | **[Lockton](https://global.lockton.com)** | **[Summer 2027 IT Internship](https://jobright.ai/jobs/info/6abfc1e10e027c0f3b39dc38?utm_campaign=1054&utm_source=git)** | Overland Park, KS, United States | On Site | Dec 27 |
 | **[MedPro Group](https://www.medpro.com/)** | **[Intern - Human Resources - HR Technology](https://jobright.ai/jobs/info/6b1301c464a918e3999f750a?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Dec 27 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Robinhood](https://www.robinhood.com)** | **[People Partner Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3b0cef6053e296fc7f4f3?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Kimball Electronics](http://www.kimballelectronics.com)** | **[HRIS (Workday) Intern](https://jobright.ai/jobs/info/6ae3b8cdd7424a2a828e263c?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 24 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[People & Culture Intern (Autism in the Workplace Program)](https://jobright.ai/jobs/info/6b0f42c3adb1c9c7ace6b8c5?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| **[Plante Moran](http://www.plantemoran.com)** | **[2027 Summer Talent & Organizational Development Intern](https://jobright.ai/jobs/info/6af34f7710c7aed7786193a0?utm_campaign=1054&utm_source=git)** | Southfield, Michigan, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
