@@ -57,9 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mercedes-Benz Group AG](http://www.mercedes-benz.com/)** | **[Internship in Human Resources (International Student)](https://jobright.ai/jobs/info/6b3144cb241a73c892d46528?utm_campaign=1054&utm_source=git)** | Vance, AL, United States | On Site | Dec 27 |
+| ↳ | **[Mercedes-Benz of Manhattan Human Resources Intern](https://jobright.ai/jobs/info/6b3144b9241a73c892d46522?utm_campaign=1054&utm_source=git)** | New York, New York, United States | On Site | Dec 27 |
+| **[CoreVista Strategies](corevistastrategies.com)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b31423b2b2cc6cccfe774d2?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 27 |
+| **[Lewoint](https://www.linkedin.com/company/90866709)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b31407d76ff64cd1eb4b1ed?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 27 |
+| **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Early Talent Access CO-OP (January to June)](https://jobright.ai/jobs/info/6af773dbd0eefb7d11b8c87e?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 27 |
+| ↳ | **[Spring 2027: Talent Acceleration Co-op (January to June)](https://jobright.ai/jobs/info/6af77bf13ba46d7b6c1674d3?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 27 |
 | **[Seven & Up](https://sevennup.com)** | **[HR & Recruiting Intern - Miami Based](https://jobright.ai/jobs/info/6b312fa7a1c613142a3b5062?utm_campaign=1054&utm_source=git)** | Surfside, FL, United States | On Site | Dec 27 |
 | **[Magna International](http://www.magna.com/)** | **[HR Intern- Summer 2026](https://jobright.ai/jobs/info/696a6bfa5fc862418539706b?utm_campaign=1054&utm_source=git)** | Troy, Michigan, US | On Site | Dec 27 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa168280ffb3d4fea6b48db?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa163360ffb3d4fea6b482c?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 27 |
 | **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Phoenix, AZ)](https://jobright.ai/jobs/info/6a6c5f5857120971bf3ab807?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 27 |
 | ↳ | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Philadelphia, PA)](https://jobright.ai/jobs/info/6a6de90dc56c0956e8ada521?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 27 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Macquarie Group](https://www.macquarie.com)** | **[2027 People and Culture Summer Internship Program](https://jobright.ai/jobs/info/6b2d5c4b7dc005e5d75754bc?utm_campaign=1054&utm_source=git)** | Greater Houston, United States | Hybrid | Dec 24 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern](https://jobright.ai/jobs/info/6ad7950c67bec1d0d9c769f1?utm_campaign=1054&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 24 |
 | ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6ad7f2e33dc655658d8f2016?utm_campaign=1054&utm_source=git)** | Charleston, WV, United States | On Site | Dec 24 |
-| ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6ad7f31754bbabbab0704478?utm_campaign=1054&utm_source=git)** | Huntington, WV, United States | On Site | Dec 24 |
-| **[M/I Homes, Inc.](https://www.mihomes.com/)** | **[Mortgage Intern - Summer 2027](https://jobright.ai/jobs/info/6ad6646652aa6152bb694cd5?utm_campaign=1054&utm_source=git)** | Columbus, OH, United States | On Site | Dec 24 |
-| **[Bird Construction](https://www.bird.ca/)** | **[People & Culture Student](https://jobright.ai/jobs/info/6b2d3286c470f06583e481f4?utm_campaign=1054&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 24 |
-| **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6abbc510b23c6fb2b81a2e8f?utm_campaign=1054&utm_source=git)** | Charleston, SC, United States | On Site | Dec 24 |
-| **[Precision Castparts](http://precast.com)** | **[Human Resources Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a4f6d644649561ec08addd3?utm_campaign=1054&utm_source=git)** | Mentor, OH, United States | On Site | Dec 24 |
-| **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b109d9fff5c11daedfe4863?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
