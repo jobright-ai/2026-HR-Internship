@@ -57,12 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
+| ↳ | **[People Analytics - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d11?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[Prescient Edge](https://www.prescientedge.com/)** | **[SkillBridge Internship Opportunity](https://jobright.ai/jobs/info/6a8fef75d96ad228f125f12f?utm_campaign=1054&utm_source=git)** | Jacksonville, North Carolina, United States | On Site | Dec 27 |
 | **[City of Seattle](http://www.seattle.gov/)** | **[Utility Account Services Intern](https://jobright.ai/jobs/info/6b2e91cea1c613142a3b207a?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abeaa058ff3fb9b3bc74f76?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 27 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 27 |
 | **[Lenovo](https://www.lenovo.com/in/en)** | **[University Recruiting Programs Intern - Spring and Summer 2027](https://jobright.ai/jobs/info/6b2dbc18c470f06583e499e1?utm_campaign=1054&utm_source=git)** | Morrisville, NC, United States | On Site | Dec 27 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 27 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 27 |
 | **[Charter Steel](http://www.chartersteel.com/)** | **[Human Resources Intern (Year-Round)](https://jobright.ai/jobs/info/6aa44a661d92e2d05d11436c?utm_campaign=1054&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 27 |
 | **[Mercedes-Benz Group AG](http://www.mercedes-benz.com/)** | **[Internship in Human Resources (International Student)](https://jobright.ai/jobs/info/6b3144cb241a73c892d46528?utm_campaign=1054&utm_source=git)** | Vance, AL, United States | On Site | Dec 27 |
 | ↳ | **[Mercedes-Benz of Manhattan Human Resources Intern](https://jobright.ai/jobs/info/6b3144b9241a73c892d46522?utm_campaign=1054&utm_source=git)** | New York, New York, United States | On Site | Dec 27 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Learning and Development/HR Intern - Summer 2027](https://jobright.ai/jobs/info/6b08b0f90bb3d71a6231ba05?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 24 |
 | **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 -Human Resources Internship](https://jobright.ai/jobs/info/6b2d5cb1c470f06583e48ce4?utm_campaign=1054&utm_source=git)** | Cottage Grove, WI, United States | On Site | Dec 24 |
 | **[Mitsui E&P USA LLC](https://www.mitsui-ep.com/)** | **[2027 Human Resources Intern](https://jobright.ai/jobs/info/6b1aec43c431073053252d00?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 24 |
-| **[Hendrickson](https://hencdn.com)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6abc27d1a9a644f96568aab6?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 24 |
-| **[Schreiber Foods](https://www.schreiberfoods.com/en-us)** | **[Talent Acquisition Intern - Year Round - Green Bay, WI](https://jobright.ai/jobs/info/6b2d41c87dc005e5d7574ca6?utm_campaign=1054&utm_source=git)** | Green Bay, WI, United States | Hybrid | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
