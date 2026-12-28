@@ -57,12 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Xpansiv](https://www.xpansiv.com)** | **[People & Culture Intern (February- April 2027)](https://jobright.ai/jobs/info/6b32d5892b2cc6cccfe7e818?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 28 |
+| **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Research Internship](https://jobright.ai/jobs/info/6b32d14976ff64cd1eb52214?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Dec 28 |
+| **[GoTo Foods](https://www.gotofoods.com)** | **[Intern, Talent & Culture](https://jobright.ai/jobs/info/6b32cfd64eb7c84abddb2a7e?utm_campaign=1054&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 28 |
 | **[Kenan Advantage Group](http://www.thekag.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b203cd60f54700d3388e0e1?utm_campaign=1054&utm_source=git)** | North Canton, OH, United States | On Site | Dec 28 |
 | **[Zachry Corporation](http://www.zachrycorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32ac2d76ff64cd1eb515a3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Human Resources Intern](https://jobright.ai/jobs/info/6b328b86a1c613142a3b9149?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 28 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
 | **[Wayfair](https://www.wayfair.com)** | **[Talent Associate Intern - Summer 2027](https://jobright.ai/jobs/info/6b32a201a1c613142a3bb16e?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 28 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Human Resources Intern (Fall 2027)](https://jobright.ai/jobs/info/6ac0175a0e027c0f3b39fbea?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 28 |
@@ -85,6 +88,7 @@ For a complete list, click the following sortable link below:
 | **[Chuck E. Cheese](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32b35e241a73c892d4cba4?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 27 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[People Analytics - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d11?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
+| **[CoxHealth](https://www.coxhealth.com/)** | **[General Intern – Human Resources - Recruitment and Retention](https://jobright.ai/jobs/info/6b32d653a1c613142a3bc548?utm_campaign=1054&utm_source=git)** | Springfield, MO, United States | On Site | Dec 27 |
 | **[City of Birmingham, Michigan](http://bhamgov.org)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b328dee241a73c892d4ac5c?utm_campaign=1054&utm_source=git)** | Birmingham, MI, United States | On Site | Dec 27 |
 | **[CareSource](https://www.caresource.com/)** | **[Workforce Analytics Department Intern](https://jobright.ai/jobs/info/6b32681a241a73c892d4792a?utm_campaign=1054&utm_source=git)** | Dayton, Ohio, United States | Remote | Dec 27 |
 | **[CEC Entertainment](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32a65d241a73c892d4c5d0?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 27 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Arkansas Blue Cross and Blue Shield](http://www.arkansasbluecross.com)** | **[Workforce Planning Intern](https://jobright.ai/jobs/info/6b12fbb227e95e21ac715ad2?utm_campaign=1054&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Learning and Development/HR Intern - Summer 2027](https://jobright.ai/jobs/info/6b08a39b0bb3d71a6231b8c6?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 25 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6aa04347dbc0e60e37e0c854?utm_campaign=1054&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Dec 25 |
-| ↳ | **[Management Trainee Summer Internship - 2027](https://jobright.ai/jobs/info/6abdc68c0e027c0f3b3971dd?utm_campaign=1054&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6a97ce3d72b96b1c436f1604?utm_campaign=1054&utm_source=git)** | Sumter, SC, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6a9744ef246d697dcee0495e?utm_campaign=1054&utm_source=git)** | Florence, SC, United States | On Site | Dec 25 |
-| **[CohnReznick](http://www.cohnreznick.com/)** | **[People Data & Systems Summer 2027 Internship – Holmdel, Parsippany, or New York City](https://jobright.ai/jobs/info/6b1c20902e69ff207dfba1e7?utm_campaign=1054&utm_source=git)** | Holmdel, NJ, United States | Hybrid | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
