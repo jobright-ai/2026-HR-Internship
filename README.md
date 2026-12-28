@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Paid Intern (Atlantic/Cape May) - Multiple Divisions & Locations - Summer 2027 Only](https://jobright.ai/jobs/info/6b3281194eb7c84abddad33c?utm_campaign=1054&utm_source=git)** | Atlantic City, NJ, United States | On Site | Dec 28 |
+| **[Career Sprint](https://www.linkedin.com/company/86198890)** | **[Organizational Effectiveness Intern](https://jobright.ai/jobs/info/6b327a422b2cc6cccfe78cf4?utm_campaign=1054&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 28 |
+| **[CAPTRUST](https://www.captrust.com)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6aee690c5c81f621d31163b2?utm_campaign=1054&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 28 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship- Idaho Falls, ID](https://jobright.ai/jobs/info/6adbe5595dc7953215a355c5?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 28 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Talent Planning & Intelligence Intern](https://jobright.ai/jobs/info/6b3232294eb7c84abddac9b9?utm_campaign=1054&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 28 |
 | **[Idaho National Laboratory](https://inl.gov)** | **[Talent Acquisition Intern - Spring 2027](https://jobright.ai/jobs/info/6b11f9b8085aa0770a9317fe?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 28 |
@@ -80,7 +83,7 @@ For a complete list, click the following sortable link below:
 | **[Seven & Up](https://sevennup.com)** | **[HR & Recruiting Intern - Miami Based](https://jobright.ai/jobs/info/6b312fa7a1c613142a3b5062?utm_campaign=1054&utm_source=git)** | Surfside, FL, United States | On Site | Dec 27 |
 | **[Magna International](http://www.magna.com/)** | **[HR Intern- Summer 2026](https://jobright.ai/jobs/info/696a6bfa5fc862418539706b?utm_campaign=1054&utm_source=git)** | Troy, Michigan, US | On Site | Dec 27 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Summer 2027 Human Resources Intern](https://jobright.ai/jobs/info/6aa1c575ef23570cae2461b1?utm_campaign=1054&utm_source=git)** | Woodridge, IL, United States | On Site | Dec 27 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa163360ffb3d4fea6b482c?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa168280ffb3d4fea6b48db?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship - St. George](https://jobright.ai/jobs/info/6ada960803d2da7528916ebb?utm_campaign=1054&utm_source=git)** | St. George, UT, United States | On Site | Dec 27 |
 | **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Phoenix, AZ)](https://jobright.ai/jobs/info/6a6c5f5857120971bf3ab807?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 27 |
 | ↳ | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Philadelphia, PA)](https://jobright.ai/jobs/info/6a6de90dc56c0956e8ada521?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 27 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Future HR Leaders - Summer 2027 Internship (US Person Required)](https://jobright.ai/jobs/info/6aa06a9aa2266b538d230317?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 25 |
 | **[DVM Power + Control](https://dvmpower.net)** | **[Human Resources Intern (Summer 2027)](https://jobright.ai/jobs/info/6b11a9d93a8d78505c9bde23?utm_campaign=1054&utm_source=git)** | Caldwell, ID, United States | On Site | Dec 25 |
 | **[Barnes & Thornburg](http://www.btlaw.com/)** | **[2027 BT RISE Internship - Human Resources](https://jobright.ai/jobs/info/6b1033f42359c0f0a54e8bb1?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 25 |
-| **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b07101c20135524ca7295a6?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 25 |
-| **[DriveTime](https://www.drivetime.com)** | **[HUman Resources Systems Intern (Summer 2027)](https://jobright.ai/jobs/info/6b12101f59467c9f3c09942a?utm_campaign=1054&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 25 |
-| **[Fideres](https://fideres.com/)** | **[Internship](https://jobright.ai/jobs/info/6b2e367b4eb7c84abdda7f11?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
