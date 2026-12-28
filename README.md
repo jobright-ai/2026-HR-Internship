@@ -57,8 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Idaho National Laboratory](https://inl.gov)** | **[Talent Acquisition Intern - Spring 2027](https://jobright.ai/jobs/info/6b11f9b8085aa0770a9317fe?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 28 |
+| **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6ab744953a2ec87116e25d46?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | Remote | Dec 28 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[People Analytics - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d11?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
+| **[Proofpoint](http://www.proofpoint.com)** | **[Talent Planning & Intelligence Intern](https://jobright.ai/jobs/info/6b3232294eb7c84abddac9b9?utm_campaign=1054&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 27 |
 | **[Prescient Edge](https://www.prescientedge.com/)** | **[SkillBridge Internship Opportunity](https://jobright.ai/jobs/info/6a8fef75d96ad228f125f12f?utm_campaign=1054&utm_source=git)** | Jacksonville, North Carolina, United States | On Site | Dec 27 |
 | **[City of Seattle](http://www.seattle.gov/)** | **[Utility Account Services Intern](https://jobright.ai/jobs/info/6b2e91cea1c613142a3b207a?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 27 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abeaa058ff3fb9b3bc74f76?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 27 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Global Partners LP](http://www.globalp.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b2d604ac470f06583e48e11?utm_campaign=1054&utm_source=git)** | Newton, MA, United States | On Site | Dec 24 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Internship- Fort Myers International Airport](https://jobright.ai/jobs/info/6abc41617119e56191cec53f?utm_campaign=1054&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 24 |
 | **[Nabors Industries](http://www.nabors.com)** | **[Intern - People Operations](https://jobright.ai/jobs/info/6b1087c24594df9bdec1ee45?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 24 |
-| **[Our National Conversation (ONC)](https://www.ournationalconversation.org)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b2dc2b3baa602310700d6cd?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 24 |
-| **[BAE Systems](http://www.baesystems.com)** | **[Learning and Development/HR Intern - Summer 2027](https://jobright.ai/jobs/info/6b08b0f90bb3d71a6231ba05?utm_campaign=1054&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 24 |
-| **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 -Human Resources Internship](https://jobright.ai/jobs/info/6b2d5cb1c470f06583e48ce4?utm_campaign=1054&utm_source=git)** | Cottage Grove, WI, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
