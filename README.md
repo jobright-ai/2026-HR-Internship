@@ -57,9 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship- Idaho Falls, ID](https://jobright.ai/jobs/info/6adbe5595dc7953215a355c5?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 28 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Talent Planning & Intelligence Intern](https://jobright.ai/jobs/info/6b3232294eb7c84abddac9b9?utm_campaign=1054&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 28 |
 | **[Idaho National Laboratory](https://inl.gov)** | **[Talent Acquisition Intern - Spring 2027](https://jobright.ai/jobs/info/6b11f9b8085aa0770a9317fe?utm_campaign=1054&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 28 |
 | **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6ab744953a2ec87116e25d46?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | Remote | Dec 28 |
+| ↳ | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6aa4f981654b2a9424cf2096?utm_campaign=1054&utm_source=git)** | Eagle Mountain, UT, United States | On Site | Dec 28 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[People Analytics - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d11?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[CareSource](https://www.caresource.com/)** | **[Workforce Analytics Department Intern](https://jobright.ai/jobs/info/6b32681a241a73c892d4792a?utm_campaign=1054&utm_source=git)** | Dayton, Ohio, United States | Remote | Dec 27 |
@@ -85,6 +87,7 @@ For a complete list, click the following sortable link below:
 | **[Tapestry](http://www.tapestry.com/)** | **[Summer Corporate Communications, Talent Acquisition, & Human Resources Internship](https://jobright.ai/jobs/info/6af767abd0eefb7d11b8c149?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 27 |
 | **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program  (Farmington, CT)](https://jobright.ai/jobs/info/6a6cb3bbacb0a61f9dbc6818?utm_campaign=1054&utm_source=git)** | Farmington, CT, United States | Hybrid | Dec 27 |
 | **[AZCO](http://www.azco-inc.com)** | **[Payroll Intern - AZCO (Appleton)](https://jobright.ai/jobs/info/6aa5f62382e82a31997bf864?utm_campaign=1054&utm_source=git)** | Appleton, WI, United States | On Site | Dec 27 |
+| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern - Toledo, OH](https://jobright.ai/jobs/info/6b135419b9c61e97cf3cf5fb?utm_campaign=1054&utm_source=git)** | Toledo, OH, United States | On Site | Dec 27 |
 | **[Hubbell Incorporated](https://www.hubbell.com)** | **[2027 Summer Intern: HR - Learning & Development](https://jobright.ai/jobs/info/6aa03fe55b2d5633ef3bd663?utm_campaign=1054&utm_source=git)** | Greenville, SC, United States | On Site | Dec 27 |
 | **[Carmeuse](https://carmeusena.com)** | **[HR Intern](https://jobright.ai/jobs/info/6af789bde3d8d612bf4247ff?utm_campaign=1054&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 27 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship](https://jobright.ai/jobs/info/6aa096dd5b2d5633ef3bf8f8?utm_campaign=1054&utm_source=git)** | Tomball, TX, United States | On Site | Dec 27 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[ByteDance](http://bytedance.com)** | **[Talent Acquisition Partner - Intern (Data) - 2027 Start](https://jobright.ai/jobs/info/6b07101c20135524ca7295a6?utm_campaign=1054&utm_source=git)** | Seattle, WA, United States | On Site | Dec 25 |
 | **[DriveTime](https://www.drivetime.com)** | **[HUman Resources Systems Intern (Summer 2027)](https://jobright.ai/jobs/info/6b12101f59467c9f3c09942a?utm_campaign=1054&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 25 |
 | **[Fideres](https://fideres.com/)** | **[Internship](https://jobright.ai/jobs/info/6b2e367b4eb7c84abdda7f11?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
-| **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Payroll Co-Op - AZCO (Appleton)](https://jobright.ai/jobs/info/6b2e2933241a73c892d42acc?utm_campaign=1054&utm_source=git)** | Appleton, WI, United States | On Site | Dec 25 |
-| ↳ | **[Payroll Intern - AZCO (Appleton)](https://jobright.ai/jobs/info/6b2e28ffa1c613142a3b172d?utm_campaign=1054&utm_source=git)** | Appleton, WI, United States | On Site | Dec 25 |
-| **[Global Partners LP](http://www.globalp.com/)** | **[HR Intern](https://jobright.ai/jobs/info/6b2d604ac470f06583e48e11?utm_campaign=1054&utm_source=git)** | Newton, MA, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
