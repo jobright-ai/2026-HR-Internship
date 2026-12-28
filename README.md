@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kenan Advantage Group](http://www.thekag.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b203cd60f54700d3388e0e1?utm_campaign=1054&utm_source=git)** | North Canton, OH, United States | On Site | Dec 28 |
 | **[Zachry Corporation](http://www.zachrycorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32ac2d76ff64cd1eb515a3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Human Resources Intern](https://jobright.ai/jobs/info/6b328b86a1c613142a3b9149?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 28 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa3b921959a10d7230d386c?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
 | **[Wayfair](https://www.wayfair.com)** | **[Talent Associate Intern - Summer 2027](https://jobright.ai/jobs/info/6b32a201a1c613142a3bb16e?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 28 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Human Resources Intern (Fall 2027)](https://jobright.ai/jobs/info/6ac0175a0e027c0f3b39fbea?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 28 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern -Summer 2027](https://jobright.ai/jobs/info/6aa56b9e82e82a31997bd980?utm_campaign=1054&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 28 |
@@ -87,6 +88,7 @@ For a complete list, click the following sortable link below:
 | **[City of Birmingham, Michigan](http://bhamgov.org)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b328dee241a73c892d4ac5c?utm_campaign=1054&utm_source=git)** | Birmingham, MI, United States | On Site | Dec 27 |
 | **[CareSource](https://www.caresource.com/)** | **[Workforce Analytics Department Intern](https://jobright.ai/jobs/info/6b32681a241a73c892d4792a?utm_campaign=1054&utm_source=git)** | Dayton, Ohio, United States | Remote | Dec 27 |
 | **[CEC Entertainment](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32a65d241a73c892d4c5d0?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 27 |
+| **[AriensCo](https://www.ariensco.com/)** | **[Human Resources Recruiting Intern](https://jobright.ai/jobs/info/6b32cd53253dbcd7bb02ba44?utm_campaign=1054&utm_source=git)** | Brillion, WI, United States | On Site | Dec 27 |
 | **[Prescient Edge](https://www.prescientedge.com/)** | **[SkillBridge Internship Opportunity](https://jobright.ai/jobs/info/6a8fef75d96ad228f125f12f?utm_campaign=1054&utm_source=git)** | Jacksonville, North Carolina, United States | On Site | Dec 27 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abeaa058ff3fb9b3bc74f76?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 27 |
 | **[Lenovo](https://www.lenovo.com/in/en)** | **[University Recruiting Programs Intern - Spring and Summer 2027](https://jobright.ai/jobs/info/6b2dbc18c470f06583e499e1?utm_campaign=1054&utm_source=git)** | Morrisville, NC, United States | On Site | Dec 27 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6a97ce3d72b96b1c436f1604?utm_campaign=1054&utm_source=git)** | Sumter, SC, United States | On Site | Dec 25 |
 | ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6a9744ef246d697dcee0495e?utm_campaign=1054&utm_source=git)** | Florence, SC, United States | On Site | Dec 25 |
 | **[CohnReznick](http://www.cohnreznick.com/)** | **[People Data & Systems Summer 2027 Internship – Holmdel, Parsippany, or New York City](https://jobright.ai/jobs/info/6b1c20902e69ff207dfba1e7?utm_campaign=1054&utm_source=git)** | Holmdel, NJ, United States | Hybrid | Dec 25 |
-| **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship](https://jobright.ai/jobs/info/6aba94477220f52e62ae6fd0?utm_campaign=1054&utm_source=git)** | Katy, TX, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Management Trainee Intern Boca Raton Coral Springs](https://jobright.ai/jobs/info/6af6629480054650a5e7e99c?utm_campaign=1054&utm_source=git)** | Delray Beach, FL, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
