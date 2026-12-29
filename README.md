@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[CalPortland](https://www.calportland.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b3303ad76ff64cd1eb53084?utm_campaign=1054&utm_source=git)** | Summerlin, NV, United States | On Site | Dec 28 |
+| **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b32dd522b2cc6cccfe7e993?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 28 |
 | **[Zachry Hospitality](https://www.zachryhospitality.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32f20b4eb7c84abddb355d?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[CoxHealth](https://www.coxhealth.com/)** | **[General Intern – Human Resources - Recruitment and Retention](https://jobright.ai/jobs/info/6b32d653a1c613142a3bc548?utm_campaign=1054&utm_source=git)** | Springfield, MO, United States | On Site | Dec 28 |
 | ↳ | **[General Intern – Human Resources - HRIS](https://jobright.ai/jobs/info/6b32f3c576ff64cd1eb52d2b?utm_campaign=1054&utm_source=git)** | Springfield, MO, United States | On Site | Dec 28 |
@@ -69,8 +71,8 @@ For a complete list, click the following sortable link below:
 | **[Zachry Corporation](http://www.zachrycorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32ac2d76ff64cd1eb515a3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Human Resources Intern](https://jobright.ai/jobs/info/6b328b86a1c613142a3b9149?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 28 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
 | **[Wayfair](https://www.wayfair.com)** | **[Talent Associate Intern - Summer 2027](https://jobright.ai/jobs/info/6b32a201a1c613142a3bb16e?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 28 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Human Resources Intern (Fall 2027)](https://jobright.ai/jobs/info/6ac0175a0e027c0f3b39fbea?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 28 |
@@ -109,7 +111,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Spring 2027: Talent Acceleration Co-op (January to June)](https://jobright.ai/jobs/info/6af77bf13ba46d7b6c1674d3?utm_campaign=1054&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 27 |
 | **[Magna International](http://www.magna.com/)** | **[HR Intern- Summer 2026](https://jobright.ai/jobs/info/696a6bfa5fc862418539706b?utm_campaign=1054&utm_source=git)** | Troy, Michigan, US | On Site | Dec 27 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Summer 2027 Human Resources Intern](https://jobright.ai/jobs/info/6aa1c575ef23570cae2461b1?utm_campaign=1054&utm_source=git)** | Woodridge, IL, United States | On Site | Dec 27 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa163360ffb3d4fea6b482c?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Experience Analyst)](https://jobright.ai/jobs/info/6aa168280ffb3d4fea6b48db?utm_campaign=1054&utm_source=git)** | Vienna, VA, United States | On Site | Dec 27 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Spring Internship - St. George](https://jobright.ai/jobs/info/6ada960803d2da7528916ebb?utm_campaign=1054&utm_source=git)** | St. George, UT, United States | On Site | Dec 27 |
 | **[New York Life](https://www.newyorklife.com/)** | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Phoenix, AZ)](https://jobright.ai/jobs/info/6a6c5f5857120971bf3ab807?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 27 |
 | ↳ | **[2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Philadelphia, PA)](https://jobright.ai/jobs/info/6a6de90dc56c0956e8ada521?utm_campaign=1054&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 27 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Teradata](https://www.teradata.com)** | **[HR Innovation and Automation Intern](https://jobright.ai/jobs/info/6b11ce7dffcc4a68edc52c00?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 26 |
 | **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c7e5990b92e4d0cd57b76?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6ad7f2f767bec1d0d9c7aef9?utm_campaign=1054&utm_source=git)** | Wheeling, WV, United States | On Site | Dec 25 |
-| **[ifinance Canada](https://www.ifinancecanada.com)** | **[Bilingual Recruiter Coop (English/French)](https://jobright.ai/jobs/info/6b2ef15ca1c613142a3b2898?utm_campaign=1054&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
-| **[Agnico Eagle Mines Limited](http://agnicoeagle.com)** | **[(Summer 2027) Talent Acquisition Intern – Ontario](https://jobright.ai/jobs/info/6b1c6c8575a7562d0085ce23?utm_campaign=1054&utm_source=git)** | Timmins, ON, Canada | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
