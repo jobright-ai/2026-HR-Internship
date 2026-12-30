@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lactalis Group](http://www.lactalis.fr)** | **[Human Resources Intern - Rakely - Summer 2027 (8 months)](https://jobright.ai/jobs/info/6b175561846376c5e53cadec?utm_campaign=1054&utm_source=git)** | Rakely, Ontario, Canada | On Site | Dec 30 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - People Intelligence Intern](https://jobright.ai/jobs/info/6af9ae59a68705504beba39e?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[DC Water](https://dcwater.com/)** | **[500002-020:Summer Intern, Compensation](https://jobright.ai/jobs/info/6b34a328266ae79a6dd843ce?utm_campaign=1054&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
@@ -115,8 +116,8 @@ For a complete list, click the following sortable link below:
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Human Resources, Learning & Development, San Diego (Summer 2027)](https://jobright.ai/jobs/info/6b17244eb9f85466568f39a5?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 29 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Employee Experience Internship - Dallas - Summer 2027](https://jobright.ai/jobs/info/6afb41595305ed998d91b9ea?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | Hybrid | Dec 29 |
 | **[Milliken & Company](http://www.milliken.com/en-us/)** | **[Pendleton Human Resources Intern](https://jobright.ai/jobs/info/6b34c44d8c97ce6de297a2b2?utm_campaign=1054&utm_source=git)** | Pendleton, SC, United States | On Site | Dec 29 |
-| **[Chuck E. Cheese](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b3458ee8c97ce6de2979418?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 28 |
-| ↳ | **[Talent Acquisition and Benefits Internship - Spring](https://jobright.ai/jobs/info/6b3458ef266ae79a6dd83867?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 28 |
+| **[Chuck E. Cheese](http://chuckecheese.com)** | **[Talent Acquisition and Benefits Internship - Spring](https://jobright.ai/jobs/info/6b3458ef266ae79a6dd83867?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 28 |
+| ↳ | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b3458ee8c97ce6de2979418?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 28 |
 | **[CalPortland](https://www.calportland.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b3303ad76ff64cd1eb53084?utm_campaign=1054&utm_source=git)** | Summerlin, NV, United States | On Site | Dec 28 |
 | **[Temple Square Hospitality Corporation](http://templesquarehospitality.com)** | **[HR Intern/Assistant (Part-Time)](https://jobright.ai/jobs/info/6b34265f266ae79a6dd82a79?utm_campaign=1054&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 28 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b32dd522b2cc6cccfe7e993?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 28 |
@@ -133,8 +134,8 @@ For a complete list, click the following sortable link below:
 | **[Zachry Corporation](http://www.zachrycorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32ac2d76ff64cd1eb515a3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Human Resources Intern](https://jobright.ai/jobs/info/6b328b86a1c613142a3b9149?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 28 |
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa3b921959a10d7230d386c?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
+| ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
 | **[Wayfair](https://www.wayfair.com)** | **[Talent Associate Intern - Summer 2027](https://jobright.ai/jobs/info/6b32a201a1c613142a3bb16e?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 28 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Human Resources Intern (Fall 2027)](https://jobright.ai/jobs/info/6ac0175a0e027c0f3b39fbea?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6aa55435930bff471a29e41c?utm_campaign=1054&utm_source=git)** | Edgerton, WI, United States | On Site | Dec 28 |
 | ↳ | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6ab744953a2ec87116e25d46?utm_campaign=1054&utm_source=git)** | Las Vegas, NV, United States | Remote | Dec 28 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship - American Fork](https://jobright.ai/jobs/info/6ada95dd950ef68d5185921e?utm_campaign=1054&utm_source=git)** | Provo, UT, United States | On Site | Dec 28 |
-| **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6aa4f981654b2a9424cf2096?utm_campaign=1054&utm_source=git)** | Eagle Mountain, UT, United States | On Site | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
