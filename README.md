@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[DC Water](https://dcwater.com/)** | **[500002-020:Summer Intern, Compensation](https://jobright.ai/jobs/info/6b34a328266ae79a6dd843ce?utm_campaign=1054&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | **[Milwaukee Brewers](https://www.mlb.com/brewers)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b1735fd846376c5e53c98df?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 29 |
 | **[Warner Music Group](http://www.wmg.com)** | **[Spring 2027 WMG Emerging Talent Associate Program (Global Sync)](https://jobright.ai/jobs/info/6affa534b47661ae4a62e7f5?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 29 |
 | **[AUMOVIO](https://www.aumovio.com)** | **[Human Resources Internship-Summer 2027](https://jobright.ai/jobs/info/6b345c86266ae79a6dd838e8?utm_campaign=1054&utm_source=git)** | New Braunfels, TX, United States | On Site | Dec 29 |
@@ -131,7 +132,7 @@ For a complete list, click the following sortable link below:
 | **[DLA Piper](https://www.dlapiper.com)** | **[Campus Recruiting Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc8d05dc7953215a3477b?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
 | **[L3Harris Technologies](https://www.l3harris.com)** | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6aa45848422289703bd66415?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
 | ↳ | **[HR Business Partner Intern](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e52?utm_campaign=1054&utm_source=git)** | Rochester, NY, United States | On Site | Dec 28 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1633a2f936e4a53dab783?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16842ef23570cae243abb?utm_campaign=1054&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
 | **[Wayfair](https://www.wayfair.com)** | **[Talent Associate Intern - Summer 2027](https://jobright.ai/jobs/info/6b32a201a1c613142a3bb16e?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 28 |
 | **[Hendrickson](http://www.hendrickson-intl.com/Home.aspx)** | **[Human Resources Intern (Fall 2027)](https://jobright.ai/jobs/info/6ac0175a0e027c0f3b39fbea?utm_campaign=1054&utm_source=git)** | Canton, OH, United States | On Site | Dec 28 |
 | **[Cupertino Electric, Inc.](http://www.cei.com)** | **[Safety Internship - Summer 2027 (Multiple Locations)](https://jobright.ai/jobs/info/6aa5181242411952ff9a7048?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Hilton](https://www.hilton.com/en/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32f3ce4eb7c84abddb360a?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 27 |
 | **[Flexco](https://flexco.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b328b604eb7c84abddaf806?utm_campaign=1054&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 27 |
 | **[Chuck E. Cheese](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32b35e241a73c892d4cba4?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 27 |
-| **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
