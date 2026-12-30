@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Milwaukee Brewers](https://www.mlb.com/brewers)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b1735fd846376c5e53c98df?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 29 |
+| **[Warner Music Group](http://www.wmg.com)** | **[Spring 2027 WMG Emerging Talent Associate Program (Global Sync)](https://jobright.ai/jobs/info/6affa534b47661ae4a62e7f5?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 29 |
 | **[AUMOVIO](https://www.aumovio.com)** | **[Human Resources Internship-Summer 2027](https://jobright.ai/jobs/info/6b345c86266ae79a6dd838e8?utm_campaign=1054&utm_source=git)** | New Braunfels, TX, United States | On Site | Dec 29 |
 | **[Ashley Global Retail](https://www.ashleyfurniture.com/)** | **[Bilingual Human Resources Intern (Spanish and English)](https://jobright.ai/jobs/info/6b344b0d29124bfbce9bdac3?utm_campaign=1054&utm_source=git)** | Arcadia, WI, United States | On Site | Dec 29 |
 | **[CohnReznick](http://www.cohnreznick.com/)** | **[People Strategy & Transformation Summer 2027 Internship – Parsippany, NJ or Charlotte, NC](https://jobright.ai/jobs/info/6b2012a1a3e8a71b2c7de4b1?utm_campaign=1054&utm_source=git)** | Parsippany, NJ, United States | Hybrid | Dec 29 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Flexco](https://flexco.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6b328b604eb7c84abddaf806?utm_campaign=1054&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 27 |
 | **[Chuck E. Cheese](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32b35e241a73c892d4cba4?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 27 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Talent Sourcing/University Relations Coordinator - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f69e4eb7c84abddac521?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[People Analytics - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d11?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| **[City of Birmingham, Michigan](http://bhamgov.org)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b328dee241a73c892d4ac5c?utm_campaign=1054&utm_source=git)** | Birmingham, MI, United States | On Site | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
