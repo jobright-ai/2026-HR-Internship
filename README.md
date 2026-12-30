@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Forj Medical](https://forjmedical.com/)** | **[Human Resources Intern - Spring 2027](https://jobright.ai/jobs/info/6b33e99f29124bfbce9bbae1?utm_campaign=1054&utm_source=git)** | Saint Paul, MN, United States | On Site | Dec 29 |
+| **[We Energies](https://www.we-energies.com)** | **[Intern - HR Benefits](https://jobright.ai/jobs/info/6b341bb2cf95b79b8de6532a?utm_campaign=1054&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 29 |
 | **[CyberPower India](https://www.cyberpower.com)** | **[Human Resources Assistant](https://jobright.ai/jobs/info/6b342aae8c97ce6de2978841?utm_campaign=1054&utm_source=git)** | Shakopee, MN, United States | On Site | Dec 29 |
 | **[Richmond National](https://richmondnational.com)** | **[HR Internship (Summer 2027)](https://jobright.ai/jobs/info/6b340bdc8c97ce6de2977e41?utm_campaign=1054&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 29 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Public Health Intern/volunteer - Volunteer Recruiter](https://jobright.ai/jobs/info/6b340b3f8c97ce6de2977e14?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 29 |
@@ -102,7 +104,6 @@ For a complete list, click the following sortable link below:
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Employee Experience Internship - Atlanta - Summer 2027](https://jobright.ai/jobs/info/6afb41675305ed998d91b9f2?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 29 |
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Human Resources, Learning & Development, San Diego (Summer 2027)](https://jobright.ai/jobs/info/6b17244eb9f85466568f39a5?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 29 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Employee Experience Internship - Dallas - Summer 2027](https://jobright.ai/jobs/info/6afb41595305ed998d91b9ea?utm_campaign=1054&utm_source=git)** | Dallas, TX, United States | Hybrid | Dec 29 |
-| **[Forj Medical](https://forjmedical.com/)** | **[Human Resources Intern - Spring 2027](https://jobright.ai/jobs/info/6b33e99f29124bfbce9bbae1?utm_campaign=1054&utm_source=git)** | Saint Paul, MN, United States | On Site | Dec 28 |
 | **[CalPortland](https://www.calportland.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b3303ad76ff64cd1eb53084?utm_campaign=1054&utm_source=git)** | Summerlin, NV, United States | On Site | Dec 28 |
 | **[Temple Square Hospitality Corporation](http://templesquarehospitality.com)** | **[HR Intern/Assistant (Part-Time)](https://jobright.ai/jobs/info/6b34265f266ae79a6dd82a79?utm_campaign=1054&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 28 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Talent Acquisition](https://jobright.ai/jobs/info/6b32dd522b2cc6cccfe7e993?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 28 |
@@ -114,7 +115,6 @@ For a complete list, click the following sortable link below:
 | **[Kenan Advantage Group](http://www.thekag.com/)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b20558c999440b862fdbd75?utm_campaign=1054&utm_source=git)** | North Canton, OH, United States | On Site | Dec 28 |
 | **[CEC Entertainment](http://chuckecheese.com)** | **[Talent Acquisition & Benefits Intern](https://jobright.ai/jobs/info/6b32a65d241a73c892d4c5d0?utm_campaign=1054&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 28 |
 | **[AriensCo](https://www.ariensco.com/)** | **[Human Resources Recruiting Intern](https://jobright.ai/jobs/info/6b32cd53253dbcd7bb02ba44?utm_campaign=1054&utm_source=git)** | Brillion, WI, United States | On Site | Dec 28 |
-| **[CHAS Health](https://chas.org/)** | **[College Intern (HR/Talent Acquisition)](https://jobright.ai/jobs/info/6b2af7d582ee6486b0b54e5f?utm_campaign=1054&utm_source=git)** | Spokane, WA, United States | On Site | Dec 28 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Research Internship](https://jobright.ai/jobs/info/6b32d14976ff64cd1eb52214?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | On Site | Dec 28 |
 | **[Zachry Corporation](http://www.zachrycorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b32ac2d76ff64cd1eb515a3?utm_campaign=1054&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 28 |
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Human Resources Intern](https://jobright.ai/jobs/info/6b328b86a1c613142a3b9149?utm_campaign=1054&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 28 |
