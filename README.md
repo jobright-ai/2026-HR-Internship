@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Pompeian](http://pompeian.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b3632704d43cd23618cd750?utm_campaign=1054&utm_source=git)** | Baltimore, Maryland, United States | On Site | Dec 31 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[SGE Executive Recruiting Co-op with Drexel University](https://jobright.ai/jobs/info/6ae0e6a61f9d9308370a5779?utm_campaign=1054&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 31 |
+| **[Stratagem One](stratagemone.com)** | **[People and Culture Intern](https://jobright.ai/jobs/info/6b362807d5e448a481eb70cd?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Dec 31 |
 | **[TruAmerica Multifamily](https://www.truamerica.com/)** | **[People Operations and Technology, Associate Intern](https://jobright.ai/jobs/info/6b35fd8a54de026ba79fd74b?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[Wisconsin Community Services, Inc.](https://www.wiscs.org)** | **[UNPAID INTERN - Waukesha Day Report Center](https://jobright.ai/jobs/info/6afa6ff19501ee9620160a36?utm_campaign=1054&utm_source=git)** | Waukesha, WI, United States | On Site | Dec 30 |
 | **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Public Health nonprofit - Volunteer Recruiter](https://jobright.ai/jobs/info/6b35f32e54de026ba79fd647?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 30 |
@@ -84,11 +86,12 @@ For a complete list, click the following sortable link below:
 | **[Northwestern Medicine](http://nm.org)** | **[Human Resources Undergraduate Intern Program - Summer 2027](https://jobright.ai/jobs/info/6b35480d54de026ba79fae74?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Human Resources Manager Internship](https://jobright.ai/jobs/info/6abc587373339662c77238f7?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte](https://jobright.ai/jobs/info/6a8bcda84afae74a0835184b?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 30 |
-| **[National Life Group](https://www.nationallife.com)** | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4e7372c01f6cd733190?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
-| ↳ | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4b8372c01f6cd73318a?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
+| **[National Life Group](https://www.nationallife.com)** | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4b8372c01f6cd73318a?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
+| ↳ | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4e7372c01f6cd733190?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Internship - Talent Development (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c5454de026ba79faa0b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
 | ↳ | **[Internship - Validation and Verification (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c8523c9935090aebb0d?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern- Queensbury, NY (Summer 2027)](https://jobright.ai/jobs/info/6b184e4d6e492f1d10aa7fd2?utm_campaign=1054&utm_source=git)** | Glens Falls, NY, United States | On Site | Dec 30 |
+| ↳ | **[Summer 2027 Management Internship - Portsmouth, NH](https://jobright.ai/jobs/info/6aa87f97a77a53f5a1579d34?utm_campaign=1054&utm_source=git)** | Portsmouth, NH, United States | On Site | Dec 30 |
 | ↳ | **[Spring 2027 Management Trainee Intern Downtown Miami](https://jobright.ai/jobs/info/6b353346d57a28677af86a51?utm_campaign=1054&utm_source=git)** | Miami, FL, United States | On Site | Dec 30 |
 | ↳ | **[Management Trainee Intern- Central, VT (Summer 2027)](https://jobright.ai/jobs/info/6b35332fdc2f7ffbf87d3fca?utm_campaign=1054&utm_source=git)** | Barre, VT, United States | On Site | Dec 30 |
 | **[Centuri Group, Inc.](https://centuri.com/)** | **[Year Round Talent Acquisition Intern](https://jobright.ai/jobs/info/6b331806253dbcd7bb02cf00?utm_campaign=1054&utm_source=git)** | Glendale, AZ, United States | Hybrid | Dec 30 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Environment America](http://environmentamerica.org)** | **[Recruitment Outreach Intern](https://jobright.ai/jobs/info/6b33cadf7705faf5cbe8b2c0?utm_campaign=1054&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 29 |
 | **[CEVA SANTE ANIMALE](https://www.ceva.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b16f5a4cdbb1ec8fa4a9ecf?utm_campaign=1054&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 29 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6aa46376c1928370a285dc61?utm_campaign=1054&utm_source=git)** | Terre Haute, IN, United States | On Site | Dec 29 |
-| **[Ilitch Companies](https://www.ilitchholdings.com)** | **[Franchise Services Intern](https://jobright.ai/jobs/info/6afb7ac2b2e06df257974b0d?utm_campaign=1054&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 29 |
-| **[Marmon Foodservice Technologies](https://marmonfoodservice.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b172ce7bacfefb9f725d254?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 29 |
-| **[Bunzl Distribution NA](http://www.bunzldistribution.com/)** | **[Part time Recruiting Intern Fall 2026 - Distribution /St. Louis, MO](https://jobright.ai/jobs/info/6a330626ce501060b5cebe33?utm_campaign=1054&utm_source=git)** | Creve Coeur, MO, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
