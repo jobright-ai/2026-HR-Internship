@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Career Launch Tech Initiative](www.careerslaunch.org)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b35be2023c9935090aee19f?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 30 |
 | **[AAR](http://aarcorp.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b108fc58ada6a6f3d8d8db0?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 30 |
 | **[Simplot Company](http://www.simplot.com/)** | **[People Services (HR Analytics) Intern](https://jobright.ai/jobs/info/6b35a60423c9935090aeddc0?utm_campaign=1054&utm_source=git)** | Boise, Idaho, United States | On Site | Dec 30 |
 | **[AffirmedRx, a Public Benefit Corporation](https://www.affirmedrx.com)** | **[Intern, Human Resources](https://jobright.ai/jobs/info/6b35a66023c9935090aeddd3?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | Remote | Dec 30 |
@@ -77,8 +78,8 @@ For a complete list, click the following sortable link below:
 | **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte](https://jobright.ai/jobs/info/6a8bcda84afae74a0835184b?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 30 |
 | **[National Life Group](https://www.nationallife.com)** | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4e7372c01f6cd733190?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
 | ↳ | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4b8372c01f6cd73318a?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
-| **[Haemonetics](http://www.haemonetics.com)** | **[Internship - Talent Development (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c5454de026ba79faa0b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
-| ↳ | **[Internship - Validation and Verification (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c8523c9935090aebb0d?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
+| **[Haemonetics](http://www.haemonetics.com)** | **[Internship - Validation and Verification (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c8523c9935090aebb0d?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
+| ↳ | **[Internship - Talent Development (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c5454de026ba79faa0b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
 | **[Enterprise](https://www.enterprise.com)** | **[Spring 2027 Management Trainee Intern Downtown Miami](https://jobright.ai/jobs/info/6b353346d57a28677af86a51?utm_campaign=1054&utm_source=git)** | Miami, FL, United States | On Site | Dec 30 |
 | ↳ | **[Management Trainee Intern- Central, VT (Summer 2027)](https://jobright.ai/jobs/info/6b35332fdc2f7ffbf87d3fca?utm_campaign=1054&utm_source=git)** | Barre, VT, United States | On Site | Dec 30 |
 | **[Centuri Group, Inc.](https://centuri.com/)** | **[Year Round Talent Acquisition Intern](https://jobright.ai/jobs/info/6b331806253dbcd7bb02cf00?utm_campaign=1054&utm_source=git)** | Glendale, AZ, United States | Hybrid | Dec 30 |
@@ -93,7 +94,7 @@ For a complete list, click the following sortable link below:
 | **[Heaven Hill Brands](http://www.heavenhill.com/)** | **[Employee Experience Internship](https://jobright.ai/jobs/info/6b12e9988871bada0e27d638?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | On Site | Dec 30 |
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - North Carolina & Virginia Region 2026 – 2027](https://jobright.ai/jobs/info/6b070f3e6c5083822fdc652d?utm_campaign=1054&utm_source=git)** | Asheville, NC, United States | On Site | Dec 30 |
 | ↳ | **[Safety Internship Program - New Jersey Region 2026 – 2027](https://jobright.ai/jobs/info/6b070f91fbcb892eea5dfde5?utm_campaign=1054&utm_source=git)** | Little Falls, NJ, United States | On Site | Dec 30 |
-| **[Border States](https://www.borderstates.com)** | **[Corporate Intern - Human Resources - Talent Management](https://jobright.ai/jobs/info/6afb59cd04af1c9f075c6d24?utm_campaign=1054&utm_source=git)** | Fargo, ND, United States | On Site | Dec 30 |
+| **[Border States](https://www.borderstates.com)** | **[Corporate Intern - Human Resources - Talent Management](https://jobright.ai/jobs/info/6afe48010cde47528ec1372c?utm_campaign=1054&utm_source=git)** | Fargo, ND, United States | On Site | Dec 30 |
 | **[Smithfield Foods](http://smithfieldfoods.com)** | **[Human Resources Summer Intern](https://jobright.ai/jobs/info/6b1a54fd4d6c2f815f48ba89?utm_campaign=1054&utm_source=git)** | Smithfield, VA, United States | On Site | Dec 30 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Human Resources Internship](https://jobright.ai/jobs/info/6afb30367d1820d918c27467?utm_campaign=1054&utm_source=git)** | Glendale, AZ, United States | On Site | Dec 30 |
 | **[Stormont Vail Health](http://www.stormontvail.org)** | **[Administrative Intern Provider Recruitment](https://jobright.ai/jobs/info/6afcb520d86c15318a38d504?utm_campaign=1054&utm_source=git)** | Topeka, KS, United States | On Site | Dec 30 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b170e34b9f85466568f290f?utm_campaign=1054&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
 | **[Performance Contracting, Inc. (PCI)](http://www.performancecontracting.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6afb9351c96cba79575c073f?utm_campaign=1054&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 29 |
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Human Resources, HR Systems & Analytics, San Diego (Summer 2027)](https://jobright.ai/jobs/info/6b172456de7588c096cb035c?utm_campaign=1054&utm_source=git)** | San Diego, CA, United States | On Site | Dec 29 |
-| **[McLane Company, Inc.](https://www.mclaneco.com/)** | **[Corporate HR Intern I (Summer 2027)](https://jobright.ai/jobs/info/6b1a1fe418e1c1bd2ce4b7e3?utm_campaign=1054&utm_source=git)** | Temple, Texas, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
