@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Magna International](http://www.magna.com/)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1b1106e958dcd0348871c1?utm_campaign=1054&utm_source=git)** | Clinton, Tennessee, United States | On Site | Jan 01 |
+| **[Deloitte](https://www2.deloitte.com)** | **[Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b37c09d2b2a00ec06fd001b?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | Hybrid | Jan 01 |
+| **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Houston](https://jobright.ai/jobs/info/6a8bdf404afae74a08351a5e?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Jan 01 |
+| **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b0749996c5083822fdc87ca?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Jan 01 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Internship - Salem, NH](https://jobright.ai/jobs/info/6aa885a3a77a53f5a1579e85?utm_campaign=1054&utm_source=git)** | Salem, NH, United States | On Site | Jan 01 |
 | **[Foremost Farms USA](http://www.foremostfarms.com/)** | **[Human Resources Analytics Internship (Summer 2027)](https://jobright.ai/jobs/info/6aa9db093387a3d9b67d7752?utm_campaign=1054&utm_source=git)** | Madison, WI, United States | On Site | Jan 01 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL TALENT DEVELOPMENT AGGREGATES Job Details / Cemex](https://jobright.ai/jobs/info/6b140aa5de6c72603b514036?utm_campaign=1054&utm_source=git)** | Scottsdale, AZ, United States | On Site | Jan 01 |
@@ -120,8 +124,8 @@ For a complete list, click the following sortable link below:
 | **[Granite Construction](https://www.graniteconstruction.com)** | **[Human Resources Intern (Spring/Summer 2027)](https://jobright.ai/jobs/info/6b1a0cad488581ad6430d86b?utm_campaign=1054&utm_source=git)** | Vista, CA, United States | On Site | Dec 31 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Compensation Internship (Work and Rewards) - New York - Summer 2027](https://jobright.ai/jobs/info/6b1a19e44d6c2f815f48a766?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 31 |
 | **[Lockton](https://global.lockton.com)** | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e170af954907d6570c5e?utm_campaign=1054&utm_source=git)** | Saint Louis, MO, United States | On Site | Dec 31 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
 | ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e1c4d356304a0268854f?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 31 |
+| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
 | ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595f74ac55253f5d77549?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[SGE Executive Recruiting Co-op with Drexel University](https://jobright.ai/jobs/info/6ae0e6a61f9d9308370a5779?utm_campaign=1054&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 31 |
 | **[TruAmerica Multifamily](https://www.truamerica.com/)** | **[People Operations and Technology, Associate Intern](https://jobright.ai/jobs/info/6b35fd8a54de026ba79fd74b?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[OTTO Engineering, Inc.](http://www.ottoexcellence.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6ae4ad9ad45dc30fb7d3118a?utm_campaign=1054&utm_source=git)** | Carpentersville, IL, United States | On Site | Dec 30 |
 | **[Northwestern Medicine](http://nm.org)** | **[Human Resources Undergraduate Intern Program - Summer 2027](https://jobright.ai/jobs/info/6b35480d54de026ba79fae74?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Human Resources Manager Internship](https://jobright.ai/jobs/info/6abc587373339662c77238f7?utm_campaign=1054&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte](https://jobright.ai/jobs/info/6a8bcda84afae74a0835184b?utm_campaign=1054&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 30 |
-| **[National Life Group](https://www.nationallife.com)** | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4b8372c01f6cd73318a?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
-| ↳ | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4e7372c01f6cd733190?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Dec 30 |
-| **[Haemonetics](http://www.haemonetics.com)** | **[Internship - Talent Development (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c5454de026ba79faa0b?utm_campaign=1054&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
