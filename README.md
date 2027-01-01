@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[BorgWarner](http://www.borgwarner.com)** | **[HR Intern](https://jobright.ai/jobs/info/6ac505120e027c0f3b3ac525?utm_campaign=1054&utm_source=git)** | Auburn Hills, MI, United States | On Site | Jan 01 |
 | **[Magna International](http://www.magna.com/)** | **[Recruiting Intern](https://jobright.ai/jobs/info/6b1b1106e958dcd0348871c1?utm_campaign=1054&utm_source=git)** | Clinton, Tennessee, United States | On Site | Jan 01 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b37c09d2b2a00ec06fd001b?utm_campaign=1054&utm_source=git)** | Calgary, AB, Canada | Hybrid | Jan 01 |
 | **[Piper Sandler](https://pipersandler.com)** | **[2027 Campus Recruiting - Investment Banking Summer Associate - Houston](https://jobright.ai/jobs/info/6a8bdf404afae74a08351a5e?utm_campaign=1054&utm_source=git)** | Houston, TX, United States | On Site | Jan 01 |
@@ -124,14 +125,13 @@ For a complete list, click the following sortable link below:
 | **[Granite Construction](https://www.graniteconstruction.com)** | **[Human Resources Intern (Spring/Summer 2027)](https://jobright.ai/jobs/info/6b1a0cad488581ad6430d86b?utm_campaign=1054&utm_source=git)** | Vista, CA, United States | On Site | Dec 31 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Compensation Internship (Work and Rewards) - New York - Summer 2027](https://jobright.ai/jobs/info/6b1a19e44d6c2f815f48a766?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 31 |
 | **[Lockton](https://global.lockton.com)** | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e170af954907d6570c5e?utm_campaign=1054&utm_source=git)** | Saint Louis, MO, United States | On Site | Dec 31 |
+| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595f74ac55253f5d77549?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
 | ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e1c4d356304a0268854f?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 31 |
 | ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595f74ac55253f5d77549?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[SGE Executive Recruiting Co-op with Drexel University](https://jobright.ai/jobs/info/6ae0e6a61f9d9308370a5779?utm_campaign=1054&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 31 |
 | **[TruAmerica Multifamily](https://www.truamerica.com/)** | **[People Operations and Technology, Associate Intern](https://jobright.ai/jobs/info/6b35fd8a54de026ba79fd74b?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[Wisconsin Community Services, Inc.](https://www.wiscs.org)** | **[UNPAID INTERN - Waukesha Day Report Center](https://jobright.ai/jobs/info/6afa6ff19501ee9620160a36?utm_campaign=1054&utm_source=git)** | Waukesha, WI, United States | On Site | Dec 30 |
-| **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Public Health nonprofit - Volunteer Recruiter](https://jobright.ai/jobs/info/6b35f32e54de026ba79fd647?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 30 |
-| ↳ | **[Intern - Volunteer Recruiter for Public Health Program](https://jobright.ai/jobs/info/6b35f329d57a28677af899f1?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 30 |
+| **[Conversations to Remember](https://conversationstoremember.org)** | **[Intern - Volunteer Recruiter for Public Health Program](https://jobright.ai/jobs/info/6b35f329d57a28677af899f1?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 30 |
 | ↳ | **[Public Health Intern/volunteer - Volunteer Recruiter](https://jobright.ai/jobs/info/6b35f31554de026ba79fd629?utm_campaign=1054&utm_source=git)** | United States | Remote | Dec 30 |
 | **[Floridacentral Credit Union](https://www.floridacentralcu.com/)** | **[Intern Human Resources Coordinator - PT](https://jobright.ai/jobs/info/6b35f0bbd57a28677af898f6?utm_campaign=1054&utm_source=git)** | Tampa, FL, United States | On Site | Dec 30 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - BMV - Credential Management](https://jobright.ai/jobs/info/6b36a7f3d5e448a481eb8767?utm_campaign=1054&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 30 |
