@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[City of Atlanta](https://www.atlantaga.gov/)** | **[DWM Intern - 2027 College Student Summer Internship – Department of Human Resources](https://jobright.ai/jobs/info/6b3736eb58d1f68124154d08?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 31 |
+| **[Dollar Tree Stores](http://dollartree.com)** | **[Human Resources Intern – Compensation & Total Rewards](https://jobright.ai/jobs/info/6b373402dc2f7ffbf87da237?utm_campaign=1054&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Seven Research](https://sevenresearch.com)** | **[People Operations Associate - Intern](https://jobright.ai/jobs/info/6ad9680d54bbabbab070f418?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Stange Law Firm, PC](https://www.stangelawfirm.com/)** | **[Human Resource Intern (St. Louis, MO)](https://jobright.ai/jobs/info/6b371e414d43cd23618d02e4?utm_campaign=1054&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 31 |
 | ↳ | **[Recruiting Intern (Part Time) (St. Louis, MO)](https://jobright.ai/jobs/info/6b371e37d5e448a481eb9c13?utm_campaign=1054&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 31 |
@@ -100,10 +102,10 @@ For a complete list, click the following sortable link below:
 | **[Pompeian](http://pompeian.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6b3632704d43cd23618cd750?utm_campaign=1054&utm_source=git)** | Baltimore, Maryland, United States | On Site | Dec 31 |
 | **[Granite Construction](https://www.graniteconstruction.com)** | **[Human Resources Intern (Spring/Summer 2027)](https://jobright.ai/jobs/info/6b1a0cad488581ad6430d86b?utm_campaign=1054&utm_source=git)** | Vista, CA, United States | On Site | Dec 31 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Compensation Internship (Work and Rewards) - New York - Summer 2027](https://jobright.ai/jobs/info/6b1a19e44d6c2f815f48a766?utm_campaign=1054&utm_source=git)** | New York, NY, United States | Hybrid | Dec 31 |
-| **[Lockton](https://global.lockton.com)** | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e0ab72b96b1c436f1908?utm_campaign=1054&utm_source=git)** | Saint Louis, MO, United States | On Site | Dec 31 |
+| **[Lockton](https://global.lockton.com)** | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
+| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e1c4d356304a0268854f?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 31 |
 | ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595f74ac55253f5d77549?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e0ae69d7730385d6cc2d?utm_campaign=1054&utm_source=git)** | Chicago, IL, United States | On Site | Dec 31 |
-| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6ac595488ff3fb9b3bc8a57e?utm_campaign=1054&utm_source=git)** | Nashville, TN, United States | On Site | Dec 31 |
+| ↳ | **[People Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e170af954907d6570c5e?utm_campaign=1054&utm_source=git)** | Saint Louis, MO, United States | On Site | Dec 31 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[SGE Executive Recruiting Co-op with Drexel University](https://jobright.ai/jobs/info/6ae0e6a61f9d9308370a5779?utm_campaign=1054&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 31 |
 | **[TruAmerica Multifamily](https://www.truamerica.com/)** | **[People Operations and Technology, Associate Intern](https://jobright.ai/jobs/info/6b35fd8a54de026ba79fd74b?utm_campaign=1054&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[Wisconsin Community Services, Inc.](https://www.wiscs.org)** | **[UNPAID INTERN - Waukesha Day Report Center](https://jobright.ai/jobs/info/6afa6ff19501ee9620160a36?utm_campaign=1054&utm_source=git)** | Waukesha, WI, United States | On Site | Dec 30 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[REGENXBIO](http://regenxbio.com)** | **[People Intern](https://jobright.ai/jobs/info/6abd05478ff3fb9b3bc6e0cd?utm_campaign=1054&utm_source=git)** | Rockville, MD, United States | Hybrid | Dec 30 |
 | **[Heaven Hill Brands](http://www.heavenhill.com/)** | **[Employee Experience Internship](https://jobright.ai/jobs/info/6b12e9988871bada0e27d638?utm_campaign=1054&utm_source=git)** | Louisville, KY, United States | On Site | Dec 30 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Graduate Internship Program](https://jobright.ai/jobs/info/6af63aa680054650a5e7d416?utm_campaign=1054&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
-| **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - North Carolina & Virginia Region 2026 – 2027](https://jobright.ai/jobs/info/6b070f3e6c5083822fdc652d?utm_campaign=1054&utm_source=git)** | Asheville, NC, United States | On Site | Dec 30 |
-| ↳ | **[Safety Internship Program - New Jersey Region 2026 – 2027](https://jobright.ai/jobs/info/6b070f91fbcb892eea5dfde5?utm_campaign=1054&utm_source=git)** | Little Falls, NJ, United States | On Site | Dec 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
