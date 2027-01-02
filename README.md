@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vermeer Corporation](https://borestore.com/)** | **[Bilingual Human Resources Intern (Spanish/English)](https://jobright.ai/jobs/info/6af76a223ba46d7b6c1667fd?utm_campaign=1054&utm_source=git)** | Pella, IA, United States | On Site | Jan 02 |
 | **[OPmobility](https://www.opmobility.com)** | **[SITE HR INTERNSHIP](https://jobright.ai/jobs/info/6ae34451d45dc30fb7d280d2?utm_campaign=1054&utm_source=git)** | Chattanooga, TN, United States | On Site | Jan 02 |
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer Intern 2027 - Corporate Platform, Corporate Compensation Pod](https://jobright.ai/jobs/info/6b1c9786ca2a1f46a5945651?utm_campaign=1054&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Jan 02 |
 | **[UPS](http://www.ups.com)** | **[MHR Summer 2027 Intern - Health & Safety](https://jobright.ai/jobs/info/6ae3901dd45dc30fb7d2a9b0?utm_campaign=1054&utm_source=git)** | Atlanta, GA, United States | On Site | Jan 02 |
@@ -82,7 +83,7 @@ For a complete list, click the following sortable link below:
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[2027 Summer Internship](https://jobright.ai/jobs/info/6a725b9271acd469eeda7aa5?utm_campaign=1054&utm_source=git)** | Taylor, TX, United States | On Site | Jan 01 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[Employee & Community Engagement Intern – Summer 2027, Full Time/Paid/12 Weeks](https://jobright.ai/jobs/info/6b1aff335eb9f35750a98e21?utm_campaign=1054&utm_source=git)** | Oak Brook, IL, United States | On Site | Jan 01 |
 | **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Human Resources](https://jobright.ai/jobs/info/6b1b1fa8cff1146cbfb49dfd?utm_campaign=1054&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Jan 01 |
-| **[Avient Corporation](https://www.avient.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6a8c9670d34f700f87fd17d4?utm_campaign=1054&utm_source=git)** | Avon Lake, OH, United States | On Site | Jan 01 |
+| **[Avient Corporation](https://www.avient.com)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6a8c95282f736c304f2a6ad3?utm_campaign=1054&utm_source=git)** | Avon Lake, OH, United States | On Site | Jan 01 |
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Intern - Kenosha](https://jobright.ai/jobs/info/6aa9d2aa3387a3d9b67d7375?utm_campaign=1054&utm_source=git)** | Kenosha, WI, United States | On Site | Jan 01 |
 | **[National Life Group](https://www.nationallife.com)** | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4e7372c01f6cd733190?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Jan 01 |
 | ↳ | **[People Center Intern – Summer 2027](https://jobright.ai/jobs/info/6ac3f4b8372c01f6cd73318a?utm_campaign=1054&utm_source=git)** | Addison, TX, United States | On Site | Jan 01 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Encore](https://www.encoreglobal.com/)** | **[Human Resources Intern - Summer 2027](https://jobright.ai/jobs/info/6b18439ecba916cb1a63551a?utm_campaign=1054&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 31 |
 | **[Axalta](https://www.axalta.com)** | **[2027 Business Intern Talent Pool (Finance, Marketing, Accounting, HR)](https://jobright.ai/jobs/info/6aa852a2930bff471a2a67bc?utm_campaign=1054&utm_source=git)** | Greater Philadelphia, United States | On Site | Dec 31 |
 | **[Voya Financial](https://www.voya.com/)** | **[Summer 2027 Employee Benefits Intern](https://jobright.ai/jobs/info/6aa431541d92e2d05d113bec?utm_campaign=1054&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 31 |
-| **[Fast Enterprises, LLC](http://www.fastenterprises.com)** | **[Human Resources Intern](https://jobright.ai/jobs/info/6aeb6f6382f0ac0774439b3a?utm_campaign=1054&utm_source=git)** | Centennial, CO, United States | On Site | Dec 31 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
